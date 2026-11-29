@@ -2,14 +2,11 @@ package com.sphericalchickens.aoc2018.day20
 
 import com.sphericalchickens.utils.check
 import com.sphericalchickens.utils.formatDuration
-import com.sphericalchickens.utils.println
 import com.sphericalchickens.utils.readInputText
 import kotlin.time.measureTimedValue
 
 /**
  * # Advent of Code 2018, Day 20: A Regular Map
- *
- * Placeholder template for Day 20.
  */
 fun main() {
     // --- Verification ---
@@ -41,133 +38,116 @@ fun main() {
 // ---------------------------------------------------------------------------------------------
 
 fun part1(input: String): Int {
-    return 0
+    val m = regMap(input)
 
-    val r = input.trim().drop(1).dropLast(1)
-    val m = r.toMap()
+    val cost = bfs(m)
 
-    println("Part 1 m done!")
-
-    return bfs(m)
+    return cost
 }
 
 fun part2(input: String): Int {
-    // TODO: Implement Part 2
-    return 0
-}
+    val m = regMap(input)
 
-// ---------------------------------------------------------------------------------------------
-// Utilities & Test Functions
-// ---------------------------------------------------------------------------------------------
+    return expensiveRooms(m, threshold = 1000)
+}
 
 /**
  * Executes checks to validate the core logic against known test cases.
  */
 private fun runTests() {
-//    run {
-//        val testInput = """^WNE$"""
-//        val r = testInput.trim().drop(1).dropLast(1)
-//        val g = toRegexGraph(r)
-//        printGraph(g)
-//        val m = convertToMap(g)
-//        printMap(m)
-//    }
-
-//    run {
-//        val testInput = "^N(E|W)S$"
-//        val r = testInput.trim().drop(1).dropLast(1)
-//        val g = toRegexGraph(r)
-//        printGraph(g)
-//        val m = convertToMap(g)
-//        printMap(m)
-//    }
-
-//    run {
-//        val testInput = "^NSW(SEW(WW|EE)WES)EEE"
-//        val r = testInput.trim().drop(1).dropLast(1)
-//        val g = toRegexGraph(r)
-//        printGraph(g)
-//        val m = convertToMap(g)
-//        printMap(m)
-//    }
-
     run {
-//        val testInput = "^ENWWW(NEEE|SSE)$"
-//        val testInput = "^ENWWW(NEEE|SSE(EE|N))$"
-//        val testInput = "^W(N|S(E|N))$"
-        val testInput = "^W(N|S(E))$"
-        val r = testInput.trim().drop(1).dropLast(1)
+        val testInput = """^WNE$"""
 
-        val g = toRegexGraph(r)
-        printGraph(g)
-        val m = convertToMap(g)
-        printMap(m)
+        val expected = """
+            #####
+            #.|.#
+            #-###
+            #.|X#
+            #####
+        """.trimIndent().trim()
+
+        val m = mapToString(regMap(testInput)).trim()
+        check("map $testInput", expected == m)
     }
 
-    return
+    run {
+        val testInput = "^N(E|W)S$"
+
+        val expected = """
+            #######
+            #.|.|.#
+            #-#-#-#
+            #.#X#.#
+            #######
+        """.trimIndent().trim()
+
+        val m = mapToString(regMap(testInput)).trim()
+        check("map $testInput", expected == m)
+    }
+
+    run {
+        val testInput = "^ENWWW(NEEE|SSE(EE|N))$"
+
+        val expected = """
+            #########
+            #.|.|.|.#
+            #-#######
+            #.|.|.|.#
+            #-#####-#
+            #.#.#X|.#
+            #-#-#####
+            #.|.|.|.#
+            #########
+        """.trimIndent().trim()
+
+        val m = mapToString(regMap(testInput)).trim()
+        check("map $testInput", expected == m)
+    }
 
     run {
         val testInput = """^ENWWW(NEEE|SSE(EE|N))$"""
-//        val testInput = """^NEEE|SSE(EE|N)$"""
 
-        /*
-        ###########
-        #.|.#.|.#.#
-        #-###-#-#-#
-        #.|.|.#.#.#
-        #-#####-#-#
-        #.#.#X|.#.#
-        #-#-#####-#
-        #.#.|.|.|.#
-        #-###-###-#
-        #.|.|.#.|.#
-        ###########
-         */
+        val expected = """
+            #########
+            #.|.|.|.#
+            #-#######
+            #.|.|.|.#
+            #-#####-#
+            #.#.#X|.#
+            #-#-#####
+            #.|.|.|.#
+            #########
+        """.trimIndent().trim()
 
-        val r = testInput.trim().drop(1).dropLast(1)
-
-        val g = toRegexGraph(r)
-        printGraph(g)
-        val m = convertToMap(g)
-        printMap(m)
-
-//        val g = toRegexGraph(r)
-//        printGraph(g)
-//        val m = convertToMap(g)
-//        printMap(m)
-//        printGraph(g)
-
-//        val m = createMap(r, 0)
-//
-//        printMap(m)
-//
-//        val cost = bfs(m)
-//        check("cost $testInput", cost == 3)
-
-//        val m = r.toMap()
-//
-//        val cost = bfs(m)
-//        check("cost $testInput", cost == 10)
-
-//        val newCost = expandBfs(r)
-//        check("newCost $testInput", newCost == 10)
+        val m = mapToString(regMap(testInput)).trim()
+        check("map $testInput", expected == m)
     }
-
-    return
 
     run {
         val testInput = """^ENNWSWW(NEWS|)SSSEEN(WNSE|)EE(SWEN|)NNN$"""
-        val r = testInput.trim().drop(1).dropLast(1)
-        val m = r.toMap()
 
-        val cost = bfs(m)
-        check("cost $testInput", cost == 18)
+        val expected = """
+            ###########
+            #.|.#.|.#.#
+            #-###-#-#-#
+            #.|.|.#.#.#
+            #-#####-#-#
+            #.#.#X|.#.#
+            #-#-#####-#
+            #.#.|.|.|.#
+            #-###-###-#
+            #.|.|.#.|.#
+            ###########
+        """.trimIndent().trim()
+
+        val m = mapToString(regMap(testInput)).trim()
+        check("map $testInput", expected == m)
     }
 
     run {
         val testInput = """^ESSWWN(E|NNENN(EESS(WNSE|)SSS|WWWSSSSE(SW|NNNE)))$"""
-        val r = testInput.trim().drop(1).dropLast(1)
-        val m = r.toMap()
+
+        val m = regMap(testInput)
 
         val cost = bfs(m)
         check("cost $testInput", cost == 23)
@@ -175,307 +155,129 @@ private fun runTests() {
 
     run {
         val testInput = """^WSSEESWWWNW(S|NENNEEEENN(ESSSSW(NWSW|SSEN)|WSWWN(E|WWS(E|SS))))$"""
-        val r = testInput.trim().drop(1).dropLast(1)
-        val m = r.toMap()
+
+        val m = regMap(testInput)
 
         val cost = bfs(m)
         check("cost $testInput", cost == 31)
     }
 }
 
-fun printGraph(node: Node, indent: String = "") {
-    var n: Node? = node
-
-    while (n != null) {
-        when (n) {
-            is Leaf -> {
-                print(indent)
-                print(n)
-                println()
-            }
-            is Group -> {
-                val newIndent = "$indent  "
-                n.branches.forEach { printGraph(it, newIndent) }
-            }
-        }
-        n = n.next
-    }
-}
-
-fun convertToMap(root: Node, next: Node? = null): Map<Vector, Char> {
-    // converts from here to the end of the graph to a map centered around the origin
-    return when (root) {
-        is Leaf -> convertLeafToMap(root, next)
-        is Group -> convertGroupToMap(root, next)
-    }
-}
-
-fun convertGroupToMap(group: Group, next: Node? = null): Map<Vector, Char> {
-    print("Converting group to Map: ")
-    printGraph(group)
-
-    val existingMap = group.existingMap
-    if (existingMap != null) {
-        return existingMap
-    }
-
-    val map = mutableMapOf<Vector, Char>()
-
-    group.branches.forEach { branch ->
-        val branchMap = convertToMap(branch, group.next)
-        branchMap.forEach { (vector, ch) ->
-            map[vector] = ch
-        }
-
-        println("Newly combined map:")
-        printMap(map)
-        println()
-    }
-
-    println("Group as map: $group")
-    printMap(map)
-
-    return map
-}
-
-fun convertLeafToMap(leaf: Leaf, next: Node? = null): Map<Vector, Char> {
-    println("Converting Leaf to Map: $leaf")
-
-    val existingMap = leaf.existingMap
-    if (existingMap != null) {
-        return existingMap
-    }
-
-    val map = mutableMapOf<Vector, Char>()
-    var location = origin
-
-    map[location] = '.'
-
-    for (c in leaf.value) {
-        val heading = headingMap.getValue(c)
-        val door = location + heading
-        val room = door + heading
-        map[door] = if (c == 'N' || c == 'S') '-' else '|'
-        map[room] = '.'
-        location = room
-    }
-
-    println("Leaf as map: $leaf")
-    printMap(map)
-
-    (next ?: leaf.next)?.let { next ->
-        val nextMap = convertToMap(next)
-
-        println("nextMap")
-        printMap(nextMap)
-
-        nextMap.forEach { (vector, ch) ->
-            val offsetLocation = location + vector
-            map[offsetLocation] = ch
-        }
-
-        println("combined map")
-        printMap(nextMap)
-    }
-
-    println()
-
-    println("Leaf with next: $leaf")
-    printMap(map)
-
-    println()
-
-    return map
-}
-
-sealed interface Node {
-    var next: Node?
-    var existingMap: MutableMap<Vector, Char>?
-}
-
-class Leaf(val value: String, override var next: Node? = null): Node {
-    override var existingMap: MutableMap<Vector, Char>? = null
-
-    override fun toString(): String {
-        return "L: $value"
-    }
-}
-
-class Group(val branches: List<Node>): Node {
-    override var existingMap: MutableMap<Vector, Char>? = null
-    override var next: Node? = null
-}
-
-fun toRegexGraph(r: String): Node {
-    r.println()
-    val sb = StringBuilder()
-    val nodes = mutableListOf<Node>()
-
-    var index = 0
-    while (index < r.length) {
-        val c = r[index]
-        if (c == '(') {
-            var endOfGroup = index
-            var parenCount = 1
-            // We know the input is valid!
-            while (parenCount > 0) {
-                endOfGroup++
-                when (r[endOfGroup]) {
-                    ')' -> parenCount--
-                    '(' -> parenCount++
-                }
-            }
-
-            val groupNode = toRegexGraph(r.substring(index + 1, endOfGroup))
-            val rest = toRegexGraph(r.substring(endOfGroup + 1))
-
-            var n = groupNode
-            while (n.next != null) {
-                n = n.next!!
-            }
-
-            n.next = rest
-
-            if (nodes.isNotEmpty()) {
-                nodes.last().next = Leaf(sb.toString(), groupNode)
-                return nodes.first()
-            } else {
-                return Leaf(sb.toString(), groupNode)
-            }
-        }
-
-        if (c == ')') {
-            error("I am pretty sure we should never get here!")
-        }
-
-        if (c == '|') {
-            nodes.add(Leaf(sb.toString()))
-            sb.clear()
-        }
-
-        if (c in headingMap) {
-            sb.append(c)
-        }
-        index++
-    }
-
-    return if (nodes.isNotEmpty()) {
-        nodes.add(Leaf(sb.toString()))
-        Group(nodes)
-    } else {
-        Leaf(sb.toString())
-    }
-}
-
-fun parseGroup(substring: String): Group {
-    TODO("Not yet implemented")
-}
-
-private val maps = mutableMapOf<Int, Map<Vector, Char>>()
-
-fun createMap(regString: String, startIndex: Int): Map<Vector, Char> {
-    // Do we have a map for this?
-    if (startIndex in maps) {
-        return maps.getValue(startIndex)
-    }
-
-    val map = mutableMapOf<Vector, Char>()
-
-    // Each map should start at the origin
-    var current = origin
-
-    var index = startIndex
-    while (index < regString.length) {
-        val c = regString[index]
-
-        if (c == '(') {
-            val childMap = createMap(regString, index + 1)
-        }
-
-
-
-        val v = headingMap[c]
-        if (v == null) {
-            error("Sorry, you have not implemented $c, yet!")
-        } else {
-            // Add a door!
-            val door = current + v
-            val room = door + v
-            map[room] = '.'
-            map[door] = if (c == 'N' || c == 'S') '-' else '|'
-            current = room
-        }
-        index++
-    }
-
-    return map
-}
-
-class RegTreeNode(val value: String) {
-    val children = mutableListOf<RegTreeNode>()
+data class Vector(val x: Int, val y: Int) {
+    operator fun plus(v: Vector) = Vector(x + v.x, y + v.y)
+    operator fun minus(v: Vector) = Vector(x - v.x, y - v.y)
+    operator fun times(scaler: Int) = Vector(x * scaler, y * scaler)
 }
 
 private val origin = Vector(0, 0)
 
-private fun expandBfs(input: String): Int {
-    val queue = ArrayDeque<Pair<Vector, Int>>()
-    val visited = mutableSetOf<Pair<Vector, Int>>()
-    queue.add(origin to 0)
-    val costMap = mutableMapOf(origin to 0)
-    visited.add(origin to 0)
+val headingMap = mapOf(
+    'N' to Vector(0, -1),
+    'S' to Vector(0, 1),
+    'E' to Vector(1, 0),
+    'W' to Vector(-1, 0),
+)
 
-    val backStack = ArrayDeque<Pair<Vector, Int>>()
+val doorChar = mapOf(
+    'N' to '-',
+    'S' to '-',
+    'E' to '|',
+    'W' to '|',
+)
 
-    while (queue.isNotEmpty()) {
-        var (location, regIndex) = queue.removeFirst()
-        visited.add(location to regIndex)
+data class Frame(
+    val starts: Set<Vector>,
+    val ends: MutableSet<Vector>
+)
 
-        var costToNext = costMap.getValue(location) + 1
+fun regMap(input: String): Map<Vector, Char> {
+    val map = mutableMapOf(origin to '.')
 
-        var nextChar: Char? = input[regIndex]
-        var nextRegIndex = regIndex + 1
+    var current: Set<Vector> = setOf(origin)
+    val stack = ArrayDeque<Frame>()
 
-        when (nextChar) {
+    /*
+      Handle each character in a when (c):
+
+  • '(': Push a new frame with starts = current and an empty ends. (current stays as-is so the first branch starts
+  from there.)
+  • '|': Add all of current into stack.last().ends, then reset current = stack.last().starts.
+  • ')': Pop the top frame (stack.removeLast()), add all of current into its ends, and set current = frame.ends.
+  • in headingMap: For every position in current, record the door and next room in map
+  (the exact + heading / + heading * 2 logic you already wrote at
+  app/src/main/kotlin/com/sphericalchickens/aoc2018/day20/Day20.kt:302-305), and replace current with the set of newly
+  reached rooms.
+  • '^', '$': Ignore (or keep stripping them with drop(1).dropLast(1)).
+
+     */
+
+    for (c in input) {
+        when (c) {
             '(' -> {
-                // Remember our location in the backStack
-                backStack.addLast(location to costToNext)
-            }
-            ')' -> {
-                backStack.removeLast()
+                stack.add(Frame(current, mutableSetOf()))
             }
             '|' -> {
-                val (a, b) = backStack.last()
+                stack.last().ends += current
+                current = stack.last().starts
             }
-        }
-
-        if (nextChar == null) {
-            break
-        }
-
-        // Where do we go from here?
-        val heading = headingMap[nextChar]!!
-        val nextRoom = location + heading
-
-        // Have we been here before?
-        if (nextRoom in costMap) {
-            // We found a cheaper path.  That's fine!
-            if (costToNext < costMap[nextRoom]!!) {
-                costMap[nextRoom] = costToNext
+            ')' -> {
+                val e = stack.removeLast().also { it.ends += current }
+                current = e.ends
             }
-        } else {
-            if (nextRegIndex <= input.lastIndex) {
-                queue.add(nextRoom to nextRegIndex)
+            in headingMap -> {
+                val h = headingMap[c]!!
+                val h2 = h * 2
+                val dc = doorChar[c]!!
+                current = current.map { l ->
+                    map[l + h] = dc
+                    (l + h2).also {
+                        map[it] = '.'
+                    }
+                }.toSet()
             }
-            costMap[nextRoom] = costToNext
+            '^', '$' -> {}
+            else -> {
+                println("Unexpected character (${c.code}) `$c`")
+            }
         }
     }
 
-    return costMap.maxBy { it.value }.value
+    return map
+}
+
+private fun mapToString(map: Map<Vector, Char>): String {
+    val m2 = map.withDefault { '#' }
+    val maxX = map.entries.maxBy { it.key.x }.key.x + 1
+    val maxY = map.entries.maxBy { it.key.y }.key.y + 1
+
+    val minX = map.entries.minBy { it.key.x }.key.x - 1
+    val minY = map.entries.minBy { it.key.y }.key.y - 1
+
+    val sb = StringBuilder()
+    for (y in minY..maxY) {
+        for (x in minX..maxX) {
+            val l = Vector(x, y)
+            if (l == origin) {
+                sb.append('X')
+            } else {
+                sb.append(m2.getValue(Vector(x, y)))
+            }
+        }
+        sb.append('\n')
+    }
+    return sb.toString()
 }
 
 private fun bfs(map: Map<Vector, Char>): Int {
     // find the highest cost room
+    return bfsCosts(map).maxBy { it.value }.value
+}
 
+private fun expensiveRooms(map: Map<Vector, Char>, threshold: Int): Int {
+    return bfsCosts(map).filter { it.value >= threshold }.count()
+}
+
+private fun bfsCosts(map: Map<Vector, Char>): MutableMap<Vector, Int> {
     val m2 = map.withDefault { '#' }
     //    val undiscoveredRooms = map.entries.filter { it.value == '.' }.map { it.key }.toMutableSet()
     val roomCosts = mutableMapOf<Vector, Int>()
@@ -502,108 +304,7 @@ private fun bfs(map: Map<Vector, Char>): Int {
         }
     }
 
-    return roomCosts.maxBy { it.value }.value
+    return roomCosts
 }
 
 private fun Char.isDoor() = (this == '-' || this == '|')
-
-private fun printMap(map: Map<Vector, Char>) {
-    val m2 = map.withDefault { '#' }
-    val maxX = map.entries.maxBy { it.key.x }.key.x + 1
-    val maxY = map.entries.maxBy { it.key.y }.key.y + 1
-
-    val minX = map.entries.minBy { it.key.x }.key.x - 1
-    val minY = map.entries.minBy { it.key.y }.key.y - 1
-
-    val sb = StringBuilder()
-    for (y in minY..maxY) {
-        for (x in minX..maxX) {
-            val l = Vector(x, y)
-            if (l == origin) {
-                sb.append('+')
-            } else {
-                sb.append(m2.getValue(Vector(x, y)))
-            }
-        }
-        sb.append('\n')
-    }
-    println(sb.toString())
-}
-
-data class Vector(val x: Int, val y: Int) {
-    operator fun plus(v: Vector) = Vector(x + v.x, y + v.y)
-    operator fun minus(v: Vector) = Vector(x - v.x, y - v.y)
-    operator fun times(scaler: Int) = Vector(x * scaler, y * scaler)
-}
-
-val headingMap = mapOf(
-    'N' to Vector(0, -1),
-    'S' to Vector(0, 1),
-    'E' to Vector(1, 0),
-    'W' to Vector(-1, 0),
-)
-
-private fun String.toMap(location : Vector = Vector(0, 0)): Map<Vector, Char> {
-    val map = mutableMapOf<Vector, Char>()
-
-    var current = location
-
-    map[current] = '.'
-
-    var index = 0
-    while (index < length) {
-        if (this[index] == '(') {
-            // Split by '|'?
-            // first, we need to find the end of this set
-            var pCount = 1
-            var index2 = index
-
-            // Should guard against running past the end of the array, but...
-            val bounds = mutableListOf(index + 1)
-
-            while (pCount != 0) {
-                index2++
-                val c = this[index2]
-                if (c == ')') pCount--
-                if (c == '(') pCount++
-                if (c == '|' && pCount == 1) {
-                    bounds.add(index2)
-                }
-            }
-
-            bounds.add(index2)
-
-            val beginnings = bounds.windowed(2, 1).map {
-                this.substring(it[0], it[1]).trim('|')
-            }
-
-//            beginnings.joinToString(separator = ", ", prefix = "[", postfix = "]").println()
-            val rest = this.substring(index2 + 1)
-
-            val submaps = beginnings.map {
-                (it + rest).toMap(current)
-            }
-
-            submaps.forEach { submap ->
-                map += submap
-            }
-
-            break
-        } else {
-            val v = headingMap[this[index]]
-            if (v == null) {
-                error("Sorry, you have not this[index], yet!")
-            } else {
-                // Add a door!
-                val door = current + v
-                val room = door + v
-                map[room] = '.'
-                map[door] = if (this[index] == 'N' || this[index] == 'S') '-' else '|'
-                current = room
-            }
-            index++
-        }
-    }
-
-    return map
-}

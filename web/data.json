@@ -1,7 +1,7 @@
 {
   "stats": {
-    "totalStars": 467,
-    "totalCompletedDays": 226,
+    "totalStars": 469,
+    "totalCompletedDays": 227,
     "totalDays": 262,
     "yearsCount": 11,
     "yearStats": {
@@ -21,7 +21,7 @@
         "maxDays": 25
       },
       "2018": {
-        "stars": 36,
+        "stars": 38,
         "maxStars": 50,
         "maxDays": 25
       },
@@ -1719,8 +1719,8 @@
       "part1Complete": true,
       "part2Complete": true,
       "ktPart1": true,
-      "ktPart2": false,
-      "setup": "[< Day 15](../day15/README.md) | [AoC 2018](../README.md) | [Day 17 >](../day17/README.md)\n\n[View Problem on Advent of Code](https://adventofcode.com/2018/day/16)\n\n\nChronal Classification - Day 16 of Advent of Code 2018.",
+      "ktPart2": true,
+      "setup": "[< Day 15](../day15/README.md) | [AoC 2018](../README.md) | [Day 17 >](../day17/README.md)\n\n[View Problem on Advent of Code](https://adventofcode.com/2018/day/16)\n\n\nModel the wrist device's four-register CPU and its 16 operations (`addr`, `addi`, `mulr`, `muli`, `banr`, `bani`, `borr`, `bori`, `setr`, `seti`, `gtir`, `gtri`, `gtrr`, `eqir`, `eqri`, `eqrr`), then deduce the numeric opcode mapping from captured register state samples.",
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2018/day16/Day16.kt",
@@ -1773,7 +1773,7 @@
       "part1Complete": false,
       "part2Complete": false,
       "ktPart1": true,
-      "ktPart2": false,
+      "ktPart2": true,
       "setup": "[< Day 18](../day18/README.md) | [AoC 2018](../README.md) | [Day 20 >](../day20/README.md)\n\n[View Problem on Advent of Code](https://adventofcode.com/2018/day/19)\n\n\nGo With The Flow - Day 19 of Advent of Code 2018.",
       "part1Synopsis": "",
       "part2Synopsis": "",
@@ -1786,13 +1786,13 @@
       "day": 20,
       "dayPadded": "20",
       "title": "Day 20",
-      "status": "unsolved",
-      "symbol": "\u2b55",
-      "part1Complete": false,
-      "part2Complete": false,
+      "status": "complete",
+      "symbol": "\u2b50",
+      "part1Complete": true,
+      "part2Complete": true,
       "ktPart1": true,
-      "ktPart2": false,
-      "setup": "[< Day 19](../day19/README.md) | [AoC 2018](../README.md) | [Day 21 >](../day21/README.md)\n\n[View Problem on Advent of Code](https://adventofcode.com/2018/day/20)\n\n\nA Regular Map - Day 20 of Advent of Code 2018.",
+      "ktPart2": true,
+      "setup": "[< Day 19](../day19/README.md) | [AoC 2018](../README.md) | [Day 21 >](../day21/README.md)\n\n[View Problem on Advent of Code](https://adventofcode.com/2018/day/20)\n\n\nParse a regular expression describing all cardinal routes (`N`, `S`, `E`, `W`) with nested branching (`(A|B)`) through the North Pole facility and reconstruct the full map of rooms and doors.",
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2018/day20/Day20.kt",

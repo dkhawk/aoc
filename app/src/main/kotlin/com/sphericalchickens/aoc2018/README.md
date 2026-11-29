@@ -26,7 +26,7 @@ Here you can find the solutions, explanations, and art for each day.
 | 17 | Reservoir Research | 25ms | 10ms | 35ms | [Readme](day17/README.md) / [Code](day17/Day17.kt) |
 | 18 | Settlers of The North Pole | N/A | N/A | N/A | [Readme](day18/README.md) / [Code](day18/Day18.kt) |
 | 19 | Go With The Flow | N/A | N/A | N/A | [Readme](day19/README.md) / [Code](day19/Day19.kt) |
-| 20 | A Regular Map | N/A | N/A | N/A | [Readme](day20/README.md) / [Code](day20/Day20.kt) |
+| 20 | A Regular Map | 22ms | 12ms | 34ms | [Readme](day20/README.md) / [Code](day20/Day20.kt) |
 | 21 | Chronal Conversion | N/A | N/A | N/A | [Readme](day21/README.md) / [Code](day21/Day21.kt) |
 | 22 | Mode Maze | N/A | N/A | N/A | [Readme](day22/README.md) / [Code](day22/Day22.kt) |
 | 23 | Experimental Emergency Teleportation | N/A | N/A | N/A | [Readme](day23/README.md) / [Code](day23/Day23.kt) |

@@ -18,10 +18,10 @@ PROJECT_ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), ".."))
 KOTLIN_BASE = os.path.join(PROJECT_ROOT, "app", "src", "main", "kotlin", "com", "sphericalchickens")
 PROBLEMS_BASE = os.path.join(PROJECT_ROOT, "problems")
 
-YEARS = [2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]
+YEARS = [2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]
 
 def get_max_days(year):
-    if year == 2025:
+    if year >= 2025:
         return 12
     return 25
 
@@ -210,7 +210,7 @@ def generate_readme_calendar():
     
     content = f"""# advent-of-code [🐔](spherical_chickens.md)
 
-Welcome to the unified **Advent of Code** multi-year repository (2015–2025).
+Welcome to the unified **Advent of Code** multi-year repository ({YEARS[0]}–{YEARS[-1]}).
 
 Total Stars Collected: ⭐ **{total_stars}**
 

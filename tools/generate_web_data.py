@@ -15,10 +15,10 @@ KOTLIN_BASE = os.path.join(PROJECT_ROOT, "app", "src", "main", "kotlin", "com", 
 PROBLEMS_BASE = os.path.join(PROJECT_ROOT, "problems")
 OFFICIAL_STATS_FILE = os.path.join(os.path.dirname(__file__), "official_stats.json")
 
-YEARS = [2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025]
+YEARS = [2015, 2016, 2017, 2018, 2019, 2020, 2021, 2022, 2023, 2024, 2025, 2026]
 
 def get_max_days(year):
-    if year == 2025:
+    if year >= 2025:
         return 12
     return 25
 
@@ -193,7 +193,7 @@ def generate_data():
         y_info = official_stats.get("years", {}).get(str(y), {})
         year_stats[y] = {
             "stars": y_info.get("stars", 0),
-            "maxStars": y_info.get("maxStars", 50),
+            "maxStars": y_info.get("maxStars", get_max_days(y) * 2),
             "maxDays": get_max_days(y)
         }
 

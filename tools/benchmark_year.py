@@ -23,7 +23,7 @@ KOTLIN_BASE = os.path.join(PROJECT_ROOT, "app", "src", "main", "kotlin", "com", 
 PROBLEMS_BASE = os.path.join(PROJECT_ROOT, "problems")
 
 def get_max_days(year):
-    return 12 if year == 2025 else 25
+    return 12 if year >= 2025 else 25
 
 def to_ms(val, unit):
     v = float(val)

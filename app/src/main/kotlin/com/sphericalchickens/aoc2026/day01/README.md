@@ -1,4 +1,4 @@
-[< AoC 2026](../README.md)
+[< AoC 2026](../README.md) | [Day 02 >](../day02/README.md)
 
 [View Problem on Advent of Code](https://adventofcode.com/2026/day/1)
 
@@ -38,8 +38,8 @@ fun part2(input: List<String>): Long {
 
 | Part | Runtime |
 |:---:|:---:|
-| Part 1 | 1.0ms |
-| Part 2 | <1ms |
-| **Total** | **1.0ms** |
+| Part 1 | 2.7ms |
+| Part 2 | 1.0ms |
+| **Total** | **3.7ms** |
 
 <img src="day01_art.png" width="400" alt="Day 1 Art" />

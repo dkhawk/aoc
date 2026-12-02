@@ -1,7 +1,7 @@
 {
   "stats": {
-    "totalStars": 471,
-    "totalCompletedDays": 228,
+    "totalStars": 473,
+    "totalCompletedDays": 229,
     "totalDays": 274,
     "yearsCount": 12,
     "yearStats": {
@@ -61,7 +61,7 @@
         "maxDays": 12
       },
       "2026": {
-        "stars": 2,
+        "stars": 4,
         "maxStars": 24,
         "maxDays": 12
       }
@@ -4823,7 +4823,7 @@
       "part2Complete": true,
       "ktPart1": true,
       "ktPart2": true,
-      "setup": "[< AoC 2026](../README.md)\n\n[View Problem on Advent of Code](https://adventofcode.com/2026/day/1)\n\n\nBad weather has grounded the North Pole's planes, so the Elves turn to their backup plan: a giant Christmas train hidden inside a dusty old rail shed. Before the train can depart to gather supplies by December 12th, the Elves need to load six remaining types of items from crates, tanks, boxes, and bins labeled only with numeric container IDs.\n\nYou are given a list of container ID numbers representing every container in the shed.",
+      "setup": "[< AoC 2026](../README.md) | [Day 02 >](../day02/README.md)\n\n[View Problem on Advent of Code](https://adventofcode.com/2026/day/1)\n\n\nBad weather has grounded the North Pole's planes, so the Elves turn to their backup plan: a giant Christmas train hidden inside a dusty old rail shed. Before the train can depart to gather supplies by December 12th, the Elves need to load six remaining types of items from crates, tanks, boxes, and bins labeled only with numeric container IDs.\n\nYou are given a list of container ID numbers representing every container in the shed.",
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2026/day01/Day01.kt",
@@ -4835,17 +4835,17 @@
       "day": 2,
       "dayPadded": "02",
       "title": "Day 2",
-      "status": "unsolved",
-      "symbol": "\u2b55",
-      "part1Complete": false,
-      "part2Complete": false,
-      "ktPart1": false,
-      "ktPart2": false,
-      "setup": "Problem description pending. Run `python3 tools/fetch_problems.py` to download local records.",
+      "status": "complete",
+      "symbol": "\u2b50",
+      "part1Complete": true,
+      "part2Complete": true,
+      "ktPart1": true,
+      "ktPart2": true,
+      "setup": "[< Day 01](../day01/README.md) | [AoC 2026 >](../README.md)\n\n[View Problem on Advent of Code](https://adventofcode.com/2026/day/2)\n\n\nThe Christmas train reaches its first stop: a thunder-collecting farm where Elves are tinkering with a farm robot that follows a repeating six-color sequence of waypoints — **red** (`r`), **orange** (`o`), **yellow** (`y`), **green** (`g`), **blue** (`b`), and **violet** (`v`) — starting from a red waypoint.\n\nYou are given the robot's waypoint program as a single string of color characters. Each instruction sends the robot forward to the very next waypoint of that color.",
       "part1Synopsis": "",
       "part2Synopsis": "",
-      "ktPath": null,
-      "probPath": null,
+      "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2026/day02/Day02.kt",
+      "probPath": "problems/2026/day02.md",
       "aocUrl": "https://adventofcode.com/2026/day/2"
     },
     {

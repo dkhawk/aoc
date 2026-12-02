@@ -58,16 +58,17 @@ private const val DOUBLED_WAYPOINT_CYCLE = WAYPOINT_CYCLE + WAYPOINT_CYCLE
  */
 private const val MAX_DISTANCE_ORDER = "rvbgyo"
 
+private val cachedDistances = mutableMapOf<Pair<Char, Char>, Int>()
+
 /**
  * Computes the forward distance from [from] to the very next [to] waypoint in [WAYPOINT_CYCLE].
  */
 private fun distanceBetween(from: Char, to: Char): Int {
-    val skippedWaypoints = DOUBLED_WAYPOINT_CYCLE
-        .substringAfter(from)
-        .substringBefore(to)
-
-    // Add 1 to account for landing on the destination waypoint itself.
-    return skippedWaypoints.length + 1
+    return cachedDistances.getOrPut(from to to) {
+        DOUBLED_WAYPOINT_CYCLE
+            .substringAfter(from)
+            .substringBefore(to).length + 1
+    }
 }
 
 /**

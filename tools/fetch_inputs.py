@@ -109,17 +109,18 @@ def main():
     now_est = get_current_aoc_time()
 
     if "--today" in args:
-        if now_est.month == 12 and 1 <= now_est.day <= 25:
+        year_cap = max_days_for_year(now_est.year)
+        if now_est.month == 12 and 1 <= now_est.day <= year_cap:
             print(f"AoC Time: {now_est.strftime('%Y-%m-%d %H:%M:%S EST')} -> Fetching {now_est.year} Day {now_est.day}")
             fetch_input(now_est.year, now_est.day, cookie, force=force, retries=retries)
         else:
-            print(f"AoC Time: {now_est.strftime('%Y-%m-%d %H:%M:%S EST')} (Not currently December 1–25).")
+            print(f"AoC Time: {now_est.strftime('%Y-%m-%d %H:%M:%S EST')} (Not currently December 1–{year_cap}).")
             print("Use python3 tools/fetch_inputs.py <year> <day> to fetch a specific date, or --all-missing.")
         return
 
     if "--latest" in args:
         # Check current year down to 2015
-        target_year = now_est.year if now_est.month == 12 else (now_est.year if now_est.year <= 2025 else 2025)
+        target_year = now_est.year if now_est.month == 12 else now_est.year - 1
         year_cap = max_days_for_year(target_year)
         max_day = min(now_est.day, year_cap) if (target_year == now_est.year and now_est.month == 12) else year_cap
         print(f"Checking for latest inputs in {target_year} up to day {max_day}...")

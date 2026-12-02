@@ -184,7 +184,7 @@ def main():
     year = args.year or args.pos_year
 
     if args.unfinished:
-        years_to_check = [year] if year else [2015, 2016, 2018, 2019, 2021, 2022, 2023, 2024, 2025]
+        years_to_check = [year] if year else [2015, 2016, 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026]
         count = 0
         for y in years_to_check:
             max_d = max_days_for_year(y)
@@ -200,7 +200,7 @@ def main():
         return
 
     if args.missing:
-        years_to_check = [year] if year else [2015, 2016, 2018, 2019, 2021, 2022, 2023, 2024, 2025]
+        years_to_check = [year] if year else [2015, 2016, 2018, 2019, 2021, 2022, 2023, 2024, 2025, 2026]
         count = 0
         for y in years_to_check:
             max_d = max_days_for_year(y)

@@ -1,5 +1,5 @@
 {
-  "totalOfficialStars": 473,
+  "totalOfficialStars": 475,
   "years": {
     "2015": {
       "stars": 50,
@@ -341,13 +341,13 @@
       }
     },
     "2026": {
-      "stars": 4,
+      "stars": 6,
       "maxStars": 24,
       "days": 12,
       "dayStars": {
         "1": 2,
         "2": 2,
-        "3": 0,
+        "3": 2,
         "4": 0,
         "5": 0,
         "6": 0,

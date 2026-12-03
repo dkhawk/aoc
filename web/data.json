@@ -1,7 +1,7 @@
 {
   "stats": {
-    "totalStars": 473,
-    "totalCompletedDays": 229,
+    "totalStars": 475,
+    "totalCompletedDays": 230,
     "totalDays": 274,
     "yearsCount": 12,
     "yearStats": {
@@ -61,7 +61,7 @@
         "maxDays": 12
       },
       "2026": {
-        "stars": 4,
+        "stars": 6,
         "maxStars": 24,
         "maxDays": 12
       }
@@ -4841,7 +4841,7 @@
       "part2Complete": true,
       "ktPart1": true,
       "ktPart2": true,
-      "setup": "[< Day 01](../day01/README.md) | [AoC 2026 >](../README.md)\n\n[View Problem on Advent of Code](https://adventofcode.com/2026/day/2)\n\n\nThe Christmas train reaches its first stop: a thunder-collecting farm where Elves are tinkering with a farm robot that follows a repeating six-color sequence of waypoints — **red** (`r`), **orange** (`o`), **yellow** (`y`), **green** (`g`), **blue** (`b`), and **violet** (`v`) — starting from a red waypoint.\n\nYou are given the robot's waypoint program as a single string of color characters. Each instruction sends the robot forward to the very next waypoint of that color.",
+      "setup": "[< Day 01](../day01/README.md) | [AoC 2026](../README.md) | [Day 03 >](../day03/README.md)\n\n[View Problem on Advent of Code](https://adventofcode.com/2026/day/2)\n\n\nThe Christmas train reaches its first stop: a thunder-collecting farm where Elves are tinkering with a farm robot that follows a repeating six-color sequence of waypoints \u2014 **red** (`r`), **orange** (`o`), **yellow** (`y`), **green** (`g`), **blue** (`b`), and **violet** (`v`) \u2014 starting from a red waypoint.\n\nYou are given the robot's waypoint program as a single string of color characters. Each instruction sends the robot forward to the very next waypoint of that color.",
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2026/day02/Day02.kt",
@@ -4853,17 +4853,17 @@
       "day": 3,
       "dayPadded": "03",
       "title": "Day 3",
-      "status": "unsolved",
-      "symbol": "\u2b55",
-      "part1Complete": false,
-      "part2Complete": false,
-      "ktPart1": false,
-      "ktPart2": false,
-      "setup": "Problem description pending. Run `python3 tools/fetch_problems.py` to download local records.",
+      "status": "complete",
+      "symbol": "\u2b50",
+      "part1Complete": true,
+      "part2Complete": true,
+      "ktPart1": true,
+      "ktPart2": true,
+      "setup": "[< Day 02](../day02/README.md) | [AoC 2026 >](../README.md)\n\n[View Problem on Advent of Code](https://adventofcode.com/2026/day/3)\n\n\nThe Christmas train stops at a large, misty forest where the Elves are gathering high-quality **petrichor**. To tell whether this grove is natural or artificially planted, the Elves hand you a 2D map of trees (`#`) and ground (`.`) and ask you to count how many sets of four trees form the four corners of a square.",
       "part1Synopsis": "",
       "part2Synopsis": "",
-      "ktPath": null,
-      "probPath": null,
+      "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2026/day03/Day03.kt",
+      "probPath": "problems/2026/day03.md",
       "aocUrl": "https://adventofcode.com/2026/day/3"
     },
     {

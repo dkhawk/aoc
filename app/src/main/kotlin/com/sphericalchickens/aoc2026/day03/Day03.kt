@@ -10,8 +10,9 @@ import kotlin.time.measureTimedValue
 /**
  * # Advent of Code 2026, Day 3: Foggy Forest
  *
- * Given a grid map of trees (`#`) and ground (`.`), count how many times four trees occur
- * at the four corners of a grid-aligned square.
+ * Given a grid map of trees (`#`) and ground (`.`), count how many sets of four trees form
+ * the corners of a square—first restricting to grid-aligned squares (Part 1), then counting
+ * squares at any rotation (Part 2).
  */
 fun main() {
     // --- Verification ---
@@ -42,13 +43,21 @@ fun main() {
 // Core Logic
 // ---------------------------------------------------------------------------------------------
 
+/**
+ * Counts grid-aligned squares whose four corners all contain trees (`#`).
+ *
+ * Every grid-aligned square has a unique top horizontal edge. Because [toGrid] iterates in
+ * row-major order, each row's tree list is already sorted left-to-right (`a.x < b.x`), so
+ * iterating unordered pairs `(a, b)` per row visits each candidate top edge exactly once.
+ */
 fun part1(input: List<String>): Int {
     val g = input.toGrid()
     val hashes = g.filter { it.value == '#' }.keys
     val rows = hashes.groupBy { it.y }
 
-    return rows.map { (i, vectors) ->
-        vectors.pairwiseCombinations().filter {(a, b) ->
+    return rows.map { (_, vectors) ->
+        vectors.pairwiseCombinations().filter { (a, b) ->
+            // Project the top-edge width downward to locate the two bottom corners.
             val delta = b.x - a.x
             val v1 = Vector(a.x, a.y + delta)
             val v2 = Vector(a.x + delta, a.y + delta)
@@ -58,6 +67,10 @@ fun part1(input: List<String>): Int {
     }.sum()
 }
 
+/**
+ * Lazily yields every distinct unordered pair `(this[i], this[j])` with `i < j`,
+ * preserving the list's relative ordering within each pair.
+ */
 fun <T> List<T>.pairwiseCombinations(): Sequence<Pair<T, T>> = sequence {
     for (i in 0 until size - 1) {
         for (j in i + 1 until size) {
@@ -66,27 +79,37 @@ fun <T> List<T>.pairwiseCombinations(): Sequence<Pair<T, T>> = sequence {
     }
 }
 
-
+/**
+ * Counts all squares (both grid-aligned and rotated) whose four corners contain trees (`#`).
+ *
+ * Every square has four clockwise edge vectors that are 90° rotations of one another:
+ * `(dx, dy)`, `(-dy, dx)`, `(-dx, -dy)`, and `(dy, -dx)`. Exactly one of these four vectors
+ * falls in the half-open quadrant `dx > 0 && dy >= 0`. Restricting candidate second corners
+ * to `x > location.x && y >= location.y` therefore identifies each square by a single canonical
+ * edge, preventing double-counting without needing a seen-set.
+ */
 fun part2(input: List<String>): Int {
     val g = input.toGrid()
     val hashes = g.filter { it.value == '#' }.keys
 
     return hashes.sumOf { location ->
+        // Restrict to the single canonical edge vector (dx > 0, dy >= 0) per square.
         val candidates = hashes.filter { (x, y) -> x > location.x && y >= location.y }
 
         candidates.count { c ->
             val delta = c - location
 
-            // Rotation around the second corner
+            // Rotate edge vector 90° clockwise in screen coordinates (x right, y down)
+            // to step from the second corner to the third corner.
             val r1 = Vector(-delta.y, delta.x)
 
-            // Rotation around the third corner
+            // Rotate another 90° clockwise to step from the third corner to the fourth corner.
             val r2 = Vector(-r1.y, r1.x)
 
             // Third corner
             val c3 = c + r1
 
-            // Fourth corner
+            // Fourth corner (equivalently `location + r1`)
             val c4 = c3 + r2
 
             g[c3] == '#' && g[c4] == '#'
@@ -185,7 +208,7 @@ private fun runTests() {
 
     check("Part 1: 1 square (corners)", part1(oneSquareCorners) == 1)
     check("Part 1: 1 square (offset)", part1(oneSquareOffset) == 1)
-    check("Part 1: 1 square (smal)", part1(oneSquareSmall) == 1)
+    check("Part 1: 1 square (small)", part1(oneSquareSmall) == 1)
     check("Part 1: 1 square (with noise)", part1(oneSquareWithNoise) == 1)
     check("Part 1: 2 squares (concentric)", part1(twoSquaresConcentric) == 2)
     check("Part 1: 2 squares (shared corner)", part1(twoSquaresSharedCorner) == 2)

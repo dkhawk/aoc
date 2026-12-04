@@ -1,4 +1,4 @@
-[< Day 02](../day02/README.md) | [AoC 2026 >](../README.md)
+[< Day 02](../day02/README.md) | [AoC 2026](../README.md) | [Day 04 >](../day04/README.md)
 
 [View Problem on Advent of Code](https://adventofcode.com/2026/day/3)
 
@@ -62,8 +62,8 @@ fun part2(input: List<String>): Int {
 
 | Part | Runtime |
 |:---:|:---:|
-| Part 1 | 7.0ms |
-| Part 2 | 66ms |
-| **Total** | **73ms** |
+| Part 1 | 7.7ms |
+| Part 2 | 59ms |
+| **Total** | **67ms** |
 
 <img src="day03_art.png" width="400" alt="Day 3 Art" />

@@ -8,7 +8,8 @@ import kotlin.time.measureTimedValue
 /**
  * # Advent of Code 2020, Day 2: Password Philosophy
  *
- * Placeholder template for Day 2.
+ * Validates password database entries under sled-rental character-count rules (Part 1) and
+ * Toboggan corporate 1-based positional rules (Part 2).
  */
 fun main() {
     // --- Verification ---
@@ -40,13 +41,34 @@ fun main() {
 // ---------------------------------------------------------------------------------------------
 
 fun part1(input: List<String>): Int {
-    // TODO: Implement Part 1 — count passwords where the policy letter occurs within min..max times.
-    return 0
+    return input.count { line ->
+        line.validate()
+    }
+}
+
+private fun String.validate() : Boolean {
+    val (rule, password) = this.split(": ").map { it.trim() }
+    val start = rule.substringBefore('-').toInt()
+    val end = rule.substringAfter('-').substringBefore(' ').toInt()
+    val letter = rule.last()
+
+    val n = password.count { it == letter }
+    return n in start..end
+}
+
+private fun String.validate2() : Boolean {
+    val (rule, password) = this.split(": ").map { it.trim() }
+    val start = rule.substringBefore('-').toInt()
+    val end = rule.substringAfter('-').substringBefore(' ').toInt()
+    val letter = rule.last()
+
+    return (password[start - 1] == letter) xor (password[end - 1] == letter)
 }
 
 fun part2(input: List<String>): Int {
-    // TODO: Implement Part 2 — count passwords where the policy letter occurs at exactly one of the two 1-based positions.
-    return 0
+    return input.count { line ->
+        line.validate2()
+    }
 }
 
 // ---------------------------------------------------------------------------------------------

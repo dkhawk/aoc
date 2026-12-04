@@ -8,7 +8,8 @@ import kotlin.time.measureTimedValue
 /**
  * # Advent of Code 2020, Day 1: Report Repair
  *
- * Placeholder template for Day 1.
+ * Finds the two entries (Part 1) and three entries (Part 2) in an expense report that sum to 2020
+ * and returns their product.
  */
 fun main() {
     // --- Verification ---
@@ -40,13 +41,34 @@ fun main() {
 // ---------------------------------------------------------------------------------------------
 
 fun part1(input: List<String>): Long {
-    // TODO: Implement Part 1 — find the two entries that sum to 2020 and multiply them.
-    return 0L
+    val numbers = input.map { it.toInt() }.toSet()
+
+    val target = 2020
+
+    return findSumPair(numbers, target)!!.let { a -> a.toLong() * (target - a) }
+}
+
+private fun findSumPair(numbers: Set<Int>, target: Int): Int? {
+    return numbers.firstOrNull() { n ->
+        n != target / 2 && (target - n) in numbers
+    }
 }
 
 fun part2(input: List<String>): Long {
-    // TODO: Implement Part 2 — find the three entries that sum to 2020 and multiply them.
-    return 0L
+    val numbers = input.map { it.toInt() }.toSet()
+
+    for (a in numbers) {
+        val t = 2020 - a
+
+        val c = findSumPair(numbers, t)
+
+        if (c != null) {
+            val b = t - c
+            return a.toLong() * b * c
+        }
+    }
+
+    error("No solution found")
 }
 
 // ---------------------------------------------------------------------------------------------

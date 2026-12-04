@@ -62,7 +62,7 @@ fun part2(input: String): Int {
 | Part | Runtime |
 |:---:|:---:|
 | Part 1 | 1.0ms |
-| Part 2 | <1ms |
-| **Total** | **1.0ms** |
+| Part 2 | 0.3ms |
+| **Total** | **1.3ms** |
 
 <img src="day02_art.png" width="400" alt="Day 2 Art" />

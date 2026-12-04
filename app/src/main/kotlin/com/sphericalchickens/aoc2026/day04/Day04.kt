@@ -114,13 +114,13 @@ private fun runTests() {
 private fun shortestPattern(barcode: String): Int {
     return barcode.indices.first { idx ->
         (0..idx).all { offset ->
-            var target: Char? = null
+            var target = '?'
 
             (offset..barcode.lastIndex step (idx + 1)).all { x ->
                 val c = barcode[x]
                 when {
                     c == '?' -> true
-                    target == null -> { target = c; true }
+                    target == '?' -> { target = c; true }
                     else -> { target == barcode[x] }
                 }
             }

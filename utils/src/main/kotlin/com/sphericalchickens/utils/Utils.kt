@@ -134,3 +134,15 @@ fun buildGridNoFilter(input: List<String>): Map<Vector, Char> {
         }.flatten()
     }
 }
+
+/**
+ * Lazily yields every distinct unordered pair `(this[i], this[j])` with `i < j`,
+ * preserving the list's relative ordering within each pair.
+ */
+fun <T> List<T>.pairwiseCombinations(): Sequence<Pair<T, T>> = sequence {
+    for (i in 0 until size - 1) {
+        for (j in i + 1 until size) {
+            yield(this@pairwiseCombinations[i] to this@pairwiseCombinations[j])
+        }
+    }
+}

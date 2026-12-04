@@ -327,7 +327,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2015/day13/Day13.kt",
-      "probPath": "problems/2015/day13.md",
+      "probPath": null,
       "aocUrl": "https://adventofcode.com/2015/day/13"
     },
     {
@@ -345,7 +345,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2015/day14/Day14.kt",
-      "probPath": "problems/2015/day14.md",
+      "probPath": null,
       "aocUrl": "https://adventofcode.com/2015/day/14"
     },
     {
@@ -363,7 +363,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2015/day15/Day15.kt",
-      "probPath": "problems/2015/day15.md",
+      "probPath": null,
       "aocUrl": "https://adventofcode.com/2015/day/15"
     },
     {
@@ -381,7 +381,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2015/day16/Day16.kt",
-      "probPath": "problems/2015/day16.md",
+      "probPath": null,
       "aocUrl": "https://adventofcode.com/2015/day/16"
     },
     {
@@ -399,7 +399,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2015/day17/Day17.kt",
-      "probPath": "problems/2015/day17.md",
+      "probPath": null,
       "aocUrl": "https://adventofcode.com/2015/day/17"
     },
     {
@@ -417,7 +417,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2015/day18/Day18.kt",
-      "probPath": "problems/2015/day18.md",
+      "probPath": null,
       "aocUrl": "https://adventofcode.com/2015/day/18"
     },
     {
@@ -435,7 +435,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2015/day19/Day19.kt",
-      "probPath": "problems/2015/day19.md",
+      "probPath": null,
       "aocUrl": "https://adventofcode.com/2015/day/19"
     },
     {
@@ -453,7 +453,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2015/day20/Day20.kt",
-      "probPath": "problems/2015/day20.md",
+      "probPath": null,
       "aocUrl": "https://adventofcode.com/2015/day/20"
     },
     {
@@ -471,7 +471,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2015/day21/Day21.kt",
-      "probPath": "problems/2015/day21.md",
+      "probPath": null,
       "aocUrl": "https://adventofcode.com/2015/day/21"
     },
     {
@@ -489,7 +489,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2015/day22/Day22.kt",
-      "probPath": "problems/2015/day22.md",
+      "probPath": null,
       "aocUrl": "https://adventofcode.com/2015/day/22"
     },
     {
@@ -507,7 +507,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2015/day23/Day23.kt",
-      "probPath": "problems/2015/day23.md",
+      "probPath": null,
       "aocUrl": "https://adventofcode.com/2015/day/23"
     },
     {
@@ -525,7 +525,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2015/day24/Day24.kt",
-      "probPath": "problems/2015/day24.md",
+      "probPath": null,
       "aocUrl": "https://adventofcode.com/2015/day/24"
     },
     {
@@ -543,7 +543,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2015/day25/Day25.kt",
-      "probPath": "problems/2015/day25.md",
+      "probPath": null,
       "aocUrl": "https://adventofcode.com/2015/day/25"
     },
     {
@@ -561,7 +561,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2016/day01/Day01.kt",
-      "probPath": "problems/2016/day01.md",
+      "probPath": null,
       "aocUrl": "https://adventofcode.com/2016/day/1"
     },
     {
@@ -867,7 +867,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2016/day18/Day18.kt",
-      "probPath": "problems/2016/day18.md",
+      "probPath": null,
       "aocUrl": "https://adventofcode.com/2016/day/18"
     },
     {
@@ -885,7 +885,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2016/day19/Day19.kt",
-      "probPath": "problems/2016/day19.md",
+      "probPath": null,
       "aocUrl": "https://adventofcode.com/2016/day/19"
     },
     {
@@ -903,7 +903,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2016/day20/Day20.kt",
-      "probPath": "problems/2016/day20.md",
+      "probPath": null,
       "aocUrl": "https://adventofcode.com/2016/day/20"
     },
     {
@@ -921,7 +921,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2016/day21/Day21.kt",
-      "probPath": "problems/2016/day21.md",
+      "probPath": null,
       "aocUrl": "https://adventofcode.com/2016/day/21"
     },
     {
@@ -939,7 +939,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2016/day22/Day22.kt",
-      "probPath": "problems/2016/day22.md",
+      "probPath": null,
       "aocUrl": "https://adventofcode.com/2016/day/22"
     },
     {
@@ -1749,7 +1749,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2018/day17/Day17.kt",
-      "probPath": "problems/2018/day17.md",
+      "probPath": null,
       "aocUrl": "https://adventofcode.com/2018/day/17"
     },
     {
@@ -1767,7 +1767,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2018/day18/Day18.kt",
-      "probPath": "problems/2018/day18.md",
+      "probPath": null,
       "aocUrl": "https://adventofcode.com/2018/day/18"
     },
     {
@@ -1785,7 +1785,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2018/day19/Day19.kt",
-      "probPath": "problems/2018/day19.md",
+      "probPath": null,
       "aocUrl": "https://adventofcode.com/2018/day/19"
     },
     {
@@ -1803,7 +1803,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2018/day20/Day20.kt",
-      "probPath": "problems/2018/day20.md",
+      "probPath": null,
       "aocUrl": "https://adventofcode.com/2018/day/20"
     },
     {
@@ -1821,7 +1821,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2018/day21/Day21.kt",
-      "probPath": "problems/2018/day21.md",
+      "probPath": null,
       "aocUrl": "https://adventofcode.com/2018/day/21"
     },
     {
@@ -1839,7 +1839,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2018/day22/Day22.kt",
-      "probPath": "problems/2018/day22.md",
+      "probPath": null,
       "aocUrl": "https://adventofcode.com/2018/day/22"
     },
     {
@@ -1857,7 +1857,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2018/day23/Day23.kt",
-      "probPath": "problems/2018/day23.md",
+      "probPath": null,
       "aocUrl": "https://adventofcode.com/2018/day/23"
     },
     {
@@ -1875,7 +1875,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2018/day24/Day24.kt",
-      "probPath": "problems/2018/day24.md",
+      "probPath": null,
       "aocUrl": "https://adventofcode.com/2018/day/24"
     },
     {
@@ -1893,7 +1893,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2018/day25/Day25.kt",
-      "probPath": "problems/2018/day25.md",
+      "probPath": null,
       "aocUrl": "https://adventofcode.com/2018/day/25"
     },
     {
@@ -2355,13 +2355,13 @@
       "symbol": "\u2b50",
       "part1Complete": true,
       "part2Complete": true,
-      "ktPart1": false,
-      "ktPart2": false,
-      "setup": "Problem description pending. Run `python3 tools/fetch_problems.py` to download local records.",
+      "ktPart1": true,
+      "ktPart2": true,
+      "setup": "[< AoC 2020](../README.md) | [Day 02 >](../day02/README.md)\n\n[View Problem on Advent of Code](https://adventofcode.com/2020/day/1)\n\n\nAfter saving Christmas five years in a row, you're headed off to a tropical island vacation where the local currency is golden starfish coins. Before you depart, the accounting Elves ask you to repair your expense report by locating entries that sum to `2020` and multiplying them together.",
       "part1Synopsis": "",
       "part2Synopsis": "",
-      "ktPath": null,
-      "probPath": null,
+      "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2020/day01/Day01.kt",
+      "probPath": "problems/2020/day01.md",
       "aocUrl": "https://adventofcode.com/2020/day/1"
     },
     {
@@ -2373,13 +2373,13 @@
       "symbol": "\u2b50",
       "part1Complete": true,
       "part2Complete": true,
-      "ktPart1": false,
-      "ktPart2": false,
-      "setup": "Problem description pending. Run `python3 tools/fetch_problems.py` to download local records.",
+      "ktPart1": true,
+      "ktPart2": true,
+      "setup": "[< Day 01](../day01/README.md) | [AoC 2020](../README.md) | [Day 03 >](../day03/README.md)\n\n[View Problem on Advent of Code](https://adventofcode.com/2020/day/2)\n\n\nOn your way to the coastal airport by toboggan, the shopkeeper at the North Pole Toboggan Rental Shop can't log into their computer because the password database is corrupted. Each line pairs a policy `<start>-<end> <letter>` with a password string to validate.",
       "part1Synopsis": "",
       "part2Synopsis": "",
-      "ktPath": null,
-      "probPath": null,
+      "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2020/day02/Day02.kt",
+      "probPath": "problems/2020/day02.md",
       "aocUrl": "https://adventofcode.com/2020/day/2"
     },
     {
@@ -2391,13 +2391,13 @@
       "symbol": "\u2b50",
       "part1Complete": true,
       "part2Complete": true,
-      "ktPart1": false,
+      "ktPart1": true,
       "ktPart2": false,
-      "setup": "Problem description pending. Run `python3 tools/fetch_problems.py` to download local records.",
+      "setup": "[< Day 02](../day02/README.md) | [AoC 2020](../README.md) | [Day 04 >](../day04/README.md)\n\n[View Problem on Advent of Code](https://adventofcode.com/2020/day/3)\n\n\nOn the way to the airport by toboggan, you descend a repeating forested grid of open ground (`.`) and trees (`#`) along fixed slopes `(right, down)`.\n\n## Performance\n\n| Part | Runtime |\n|:---:|:---:|\n| Part 1 | N/A |\n| Part 2 | N/A |\n| **Total** | **N/A** |",
       "part1Synopsis": "",
       "part2Synopsis": "",
-      "ktPath": null,
-      "probPath": null,
+      "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2020/day03/Day03.kt",
+      "probPath": "problems/2020/day03.md",
       "aocUrl": "https://adventofcode.com/2020/day/3"
     },
     {
@@ -2409,13 +2409,13 @@
       "symbol": "\u2b50",
       "part1Complete": true,
       "part2Complete": true,
-      "ktPart1": false,
+      "ktPart1": true,
       "ktPart2": false,
-      "setup": "Problem description pending. Run `python3 tools/fetch_problems.py` to download local records.",
+      "setup": "[< Day 03](../day03/README.md) | [AoC 2020](../README.md) | [Day 05 >](../day05/README.md)\n\n[View Problem on Advent of Code](https://adventofcode.com/2020/day/4)\n\n\nAirport passport scanners process blank-line-separated batches of `key:value` fields (`byr`, `iyr`, `eyr`, `hgt`, `hcl`, `ecl`, `pid`, and optional `cid`).\n\n## Performance\n\n| Part | Runtime |\n|:---:|:---:|\n| Part 1 | N/A |\n| Part 2 | N/A |\n| **Total** | **N/A** |",
       "part1Synopsis": "",
       "part2Synopsis": "",
-      "ktPath": null,
-      "probPath": null,
+      "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2020/day04/Day04.kt",
+      "probPath": "problems/2020/day04.md",
       "aocUrl": "https://adventofcode.com/2020/day/4"
     },
     {
@@ -2427,13 +2427,13 @@
       "symbol": "\u2b50",
       "part1Complete": true,
       "part2Complete": true,
-      "ktPart1": false,
+      "ktPart1": true,
       "ktPart2": false,
-      "setup": "Problem description pending. Run `python3 tools/fetch_problems.py` to download local records.",
+      "setup": "[< Day 04](../day04/README.md) | [AoC 2020](../README.md) | [Day 06 >](../day06/README.md)\n\n[View Problem on Advent of Code](https://adventofcode.com/2020/day/5)\n\n\nBoarding passes encode aircraft seats using 10-character binary space partitioning codes (`F`/`B` for 128 rows, `L`/`R` for 8 columns), with seat ID `row * 8 + col`.\n\n## Performance\n\n| Part | Runtime |\n|:---:|:---:|\n| Part 1 | N/A |\n| Part 2 | N/A |\n| **Total** | **N/A** |",
       "part1Synopsis": "",
       "part2Synopsis": "",
-      "ktPath": null,
-      "probPath": null,
+      "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2020/day05/Day05.kt",
+      "probPath": "problems/2020/day05.md",
       "aocUrl": "https://adventofcode.com/2020/day/5"
     },
     {
@@ -2445,13 +2445,13 @@
       "symbol": "\u2b50",
       "part1Complete": true,
       "part2Complete": true,
-      "ktPart1": false,
+      "ktPart1": true,
       "ktPart2": false,
-      "setup": "Problem description pending. Run `python3 tools/fetch_problems.py` to download local records.",
+      "setup": "[< Day 05](../day05/README.md) | [AoC 2020](../README.md) | [Day 07 >](../day07/README.md)\n\n[View Problem on Advent of Code](https://adventofcode.com/2020/day/6)\n\n\nPassengers fill out 26-question customs forms (`a`\u2013`z`) grouped by blank lines, tallying answers per group.\n\n## Performance\n\n| Part | Runtime |\n|:---:|:---:|\n| Part 1 | N/A |\n| Part 2 | N/A |\n| **Total** | **N/A** |",
       "part1Synopsis": "",
       "part2Synopsis": "",
-      "ktPath": null,
-      "probPath": null,
+      "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2020/day06/Day06.kt",
+      "probPath": "problems/2020/day06.md",
       "aocUrl": "https://adventofcode.com/2020/day/6"
     },
     {
@@ -2463,13 +2463,13 @@
       "symbol": "\u2b50",
       "part1Complete": true,
       "part2Complete": true,
-      "ktPart1": false,
+      "ktPart1": true,
       "ktPart2": false,
-      "setup": "Problem description pending. Run `python3 tools/fetch_problems.py` to download local records.",
+      "setup": "[< Day 06](../day06/README.md) | [AoC 2020](../README.md) | [Day 08 >](../day08/README.md)\n\n[View Problem on Advent of Code](https://adventofcode.com/2020/day/7)\n\n\nAirport luggage regulations specify color-coded bag containment rules forming a directed weighted DAG centered around a `shiny gold` bag.\n\n## Performance\n\n| Part | Runtime |\n|:---:|:---:|\n| Part 1 | N/A |\n| Part 2 | N/A |\n| **Total** | **N/A** |",
       "part1Synopsis": "",
       "part2Synopsis": "",
-      "ktPath": null,
-      "probPath": null,
+      "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2020/day07/Day07.kt",
+      "probPath": "problems/2020/day07.md",
       "aocUrl": "https://adventofcode.com/2020/day/7"
     },
     {
@@ -2481,13 +2481,13 @@
       "symbol": "\u2b50",
       "part1Complete": true,
       "part2Complete": true,
-      "ktPart1": false,
+      "ktPart1": true,
       "ktPart2": false,
-      "setup": "Problem description pending. Run `python3 tools/fetch_problems.py` to download local records.",
+      "setup": "[< Day 07](../day07/README.md) | [AoC 2020](../README.md) | [Day 09 >](../day09/README.md)\n\n[View Problem on Advent of Code](https://adventofcode.com/2020/day/8)\n\n\nA passenger's handheld console is stuck in an infinite boot loop running a three-instruction assembly language (`acc`, `jmp`, `nop`).\n\n## Performance\n\n| Part | Runtime |\n|:---:|:---:|\n| Part 1 | N/A |\n| Part 2 | N/A |\n| **Total** | **N/A** |",
       "part1Synopsis": "",
       "part2Synopsis": "",
-      "ktPath": null,
-      "probPath": null,
+      "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2020/day08/Day08.kt",
+      "probPath": "problems/2020/day08.md",
       "aocUrl": "https://adventofcode.com/2020/day/8"
     },
     {
@@ -2499,13 +2499,13 @@
       "symbol": "\u2b50",
       "part1Complete": true,
       "part2Complete": true,
-      "ktPart1": false,
+      "ktPart1": true,
       "ktPart2": false,
-      "setup": "Problem description pending. Run `python3 tools/fetch_problems.py` to download local records.",
+      "setup": "[< Day 08](../day08/README.md) | [AoC 2020](../README.md) | [Day 10 >](../day10/README.md)\n\n[View Problem on Advent of Code](https://adventofcode.com/2020/day/9)\n\n\nAn aircraft seat data port emits an XMAS-encrypted stream of numbers where each entry after a 25-number preamble should equal the sum of two distinct entries in the preceding 25 numbers.\n\n## Performance\n\n| Part | Runtime |\n|:---:|:---:|\n| Part 1 | N/A |\n| Part 2 | N/A |\n| **Total** | **N/A** |",
       "part1Synopsis": "",
       "part2Synopsis": "",
-      "ktPath": null,
-      "probPath": null,
+      "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2020/day09/Day09.kt",
+      "probPath": "problems/2020/day09.md",
       "aocUrl": "https://adventofcode.com/2020/day/9"
     },
     {
@@ -2517,13 +2517,13 @@
       "symbol": "\u2b50",
       "part1Complete": true,
       "part2Complete": true,
-      "ktPart1": false,
+      "ktPart1": true,
       "ktPart2": false,
-      "setup": "Problem description pending. Run `python3 tools/fetch_problems.py` to download local records.",
+      "setup": "[< Day 09](../day09/README.md) | [AoC 2020 >](../README.md)\n\n[View Problem on Advent of Code](https://adventofcode.com/2020/day/10)\n\n\nConnect a bag of joltage adapters from the seat outlet (`0`) to your device (`max + 3`) where each step increases joltage by `1`, `2`, or `3` jolts.\n\n## Performance\n\n| Part | Runtime |\n|:---:|:---:|\n| Part 1 | N/A |\n| Part 2 | N/A |\n| **Total** | **N/A** |",
       "part1Synopsis": "",
       "part2Synopsis": "",
-      "ktPath": null,
-      "probPath": null,
+      "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2020/day10/Day10.kt",
+      "probPath": "problems/2020/day10.md",
       "aocUrl": "https://adventofcode.com/2020/day/10"
     },
     {
@@ -4737,7 +4737,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2025/day08/Day08.kt",
-      "probPath": "problems/2025/day08.md",
+      "probPath": null,
       "aocUrl": "https://adventofcode.com/2025/day/8"
     },
     {
@@ -4755,7 +4755,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2025/day09/Day09.kt",
-      "probPath": "problems/2025/day09.md",
+      "probPath": null,
       "aocUrl": "https://adventofcode.com/2025/day/9"
     },
     {
@@ -4773,7 +4773,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2025/day10/Day10.kt",
-      "probPath": "problems/2025/day10.md",
+      "probPath": null,
       "aocUrl": "https://adventofcode.com/2025/day/10"
     },
     {
@@ -4791,7 +4791,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2025/day11/Day11.kt",
-      "probPath": "problems/2025/day11.md",
+      "probPath": null,
       "aocUrl": "https://adventofcode.com/2025/day/11"
     },
     {
@@ -4809,7 +4809,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2025/day12/Day12.kt",
-      "probPath": "problems/2025/day12.md",
+      "probPath": null,
       "aocUrl": "https://adventofcode.com/2025/day/12"
     },
     {
@@ -4875,12 +4875,12 @@
       "symbol": "\u2b55",
       "part1Complete": false,
       "part2Complete": false,
-      "ktPart1": false,
+      "ktPart1": true,
       "ktPart2": false,
       "setup": "Problem description pending. Run `python3 tools/fetch_problems.py` to download local records.",
       "part1Synopsis": "",
       "part2Synopsis": "",
-      "ktPath": null,
+      "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2026/day04/Day04.kt",
       "probPath": null,
       "aocUrl": "https://adventofcode.com/2026/day/4"
     },
@@ -4893,12 +4893,12 @@
       "symbol": "\u2b55",
       "part1Complete": false,
       "part2Complete": false,
-      "ktPart1": false,
+      "ktPart1": true,
       "ktPart2": false,
       "setup": "Problem description pending. Run `python3 tools/fetch_problems.py` to download local records.",
       "part1Synopsis": "",
       "part2Synopsis": "",
-      "ktPath": null,
+      "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2026/day05/Day05.kt",
       "probPath": null,
       "aocUrl": "https://adventofcode.com/2026/day/5"
     },
@@ -4911,12 +4911,12 @@
       "symbol": "\u2b55",
       "part1Complete": false,
       "part2Complete": false,
-      "ktPart1": false,
+      "ktPart1": true,
       "ktPart2": false,
       "setup": "Problem description pending. Run `python3 tools/fetch_problems.py` to download local records.",
       "part1Synopsis": "",
       "part2Synopsis": "",
-      "ktPath": null,
+      "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2026/day06/Day06.kt",
       "probPath": null,
       "aocUrl": "https://adventofcode.com/2026/day/6"
     },
@@ -4929,12 +4929,12 @@
       "symbol": "\u2b55",
       "part1Complete": false,
       "part2Complete": false,
-      "ktPart1": false,
+      "ktPart1": true,
       "ktPart2": false,
       "setup": "Problem description pending. Run `python3 tools/fetch_problems.py` to download local records.",
       "part1Synopsis": "",
       "part2Synopsis": "",
-      "ktPath": null,
+      "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2026/day07/Day07.kt",
       "probPath": null,
       "aocUrl": "https://adventofcode.com/2026/day/7"
     },
@@ -4947,12 +4947,12 @@
       "symbol": "\u2b55",
       "part1Complete": false,
       "part2Complete": false,
-      "ktPart1": false,
+      "ktPart1": true,
       "ktPart2": false,
       "setup": "Problem description pending. Run `python3 tools/fetch_problems.py` to download local records.",
       "part1Synopsis": "",
       "part2Synopsis": "",
-      "ktPath": null,
+      "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2026/day08/Day08.kt",
       "probPath": null,
       "aocUrl": "https://adventofcode.com/2026/day/8"
     },
@@ -4965,12 +4965,12 @@
       "symbol": "\u2b55",
       "part1Complete": false,
       "part2Complete": false,
-      "ktPart1": false,
+      "ktPart1": true,
       "ktPart2": false,
       "setup": "Problem description pending. Run `python3 tools/fetch_problems.py` to download local records.",
       "part1Synopsis": "",
       "part2Synopsis": "",
-      "ktPath": null,
+      "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2026/day09/Day09.kt",
       "probPath": null,
       "aocUrl": "https://adventofcode.com/2026/day/9"
     },
@@ -4983,12 +4983,12 @@
       "symbol": "\u2b55",
       "part1Complete": false,
       "part2Complete": false,
-      "ktPart1": false,
+      "ktPart1": true,
       "ktPart2": false,
       "setup": "Problem description pending. Run `python3 tools/fetch_problems.py` to download local records.",
       "part1Synopsis": "",
       "part2Synopsis": "",
-      "ktPath": null,
+      "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2026/day10/Day10.kt",
       "probPath": null,
       "aocUrl": "https://adventofcode.com/2026/day/10"
     },
@@ -5001,12 +5001,12 @@
       "symbol": "\u2b55",
       "part1Complete": false,
       "part2Complete": false,
-      "ktPart1": false,
+      "ktPart1": true,
       "ktPart2": false,
       "setup": "Problem description pending. Run `python3 tools/fetch_problems.py` to download local records.",
       "part1Synopsis": "",
       "part2Synopsis": "",
-      "ktPath": null,
+      "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2026/day11/Day11.kt",
       "probPath": null,
       "aocUrl": "https://adventofcode.com/2026/day/11"
     },
@@ -5019,12 +5019,12 @@
       "symbol": "\u2b55",
       "part1Complete": false,
       "part2Complete": false,
-      "ktPart1": false,
+      "ktPart1": true,
       "ktPart2": false,
       "setup": "Problem description pending. Run `python3 tools/fetch_problems.py` to download local records.",
       "part1Synopsis": "",
       "part2Synopsis": "",
-      "ktPath": null,
+      "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2026/day12/Day12.kt",
       "probPath": null,
       "aocUrl": "https://adventofcode.com/2026/day/12"
     }

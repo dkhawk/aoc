@@ -3,6 +3,7 @@ package com.sphericalchickens.aoc2026.day03
 import com.sphericalchickens.utils.Vector
 import com.sphericalchickens.utils.check
 import com.sphericalchickens.utils.formatDuration
+import com.sphericalchickens.utils.pairwiseCombinations
 import com.sphericalchickens.utils.readInputLines
 import com.sphericalchickens.utils.toGrid
 import kotlin.time.measureTimedValue
@@ -56,27 +57,15 @@ fun part1(input: List<String>): Int {
     val rows = hashes.groupBy { it.y }
 
     return rows.map { (_, vectors) ->
-        vectors.pairwiseCombinations().filter { (a, b) ->
+        vectors.pairwiseCombinations().count { (a, b) ->
             // Project the top-edge width downward to locate the two bottom corners.
             val delta = b.x - a.x
             val v1 = Vector(a.x, a.y + delta)
             val v2 = Vector(a.x + delta, a.y + delta)
 
             g[v1] == '#' && g[v2] == '#'
-        }.count()
-    }.sum()
-}
-
-/**
- * Lazily yields every distinct unordered pair `(this[i], this[j])` with `i < j`,
- * preserving the list's relative ordering within each pair.
- */
-fun <T> List<T>.pairwiseCombinations(): Sequence<Pair<T, T>> = sequence {
-    for (i in 0 until size - 1) {
-        for (j in i + 1 until size) {
-            yield(this@pairwiseCombinations[i] to this@pairwiseCombinations[j])
         }
-    }
+    }.sum()
 }
 
 /**

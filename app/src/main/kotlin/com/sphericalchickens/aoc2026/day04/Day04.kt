@@ -6,9 +6,11 @@ import com.sphericalchickens.utils.readInputLines
 import kotlin.time.measureTimedValue
 
 /**
- * # Advent of Code 2026, Day 4
+ * # Advent of Code 2026, Day 4: Perilous Pier
  *
- * Placeholder template for Day 4.
+ * Finds the shortest repeating instruction sequence that reproduces damaged container barcodes
+ * (with `?` wildcards)—first summing across individual lines (Part 1), then across the entire
+ * concatenated document treated as a single barcode (Part 2).
  */
 fun main() {
     // --- Verification ---
@@ -18,7 +20,7 @@ fun main() {
 
     // --- Setup ---
     val puzzleInput = readInputLines("aoc2026/day04_input.txt")
-    println("\n--- Advent of Code 2026, Day 4 ---")
+    println("\n--- Advent of Code 2026, Day 4: Perilous Pier ---")
 
     // --- Part 1 ---
     val (part1Result, part1Duration) = measureTimedValue {
@@ -39,14 +41,16 @@ fun main() {
 // Core Logic
 // ---------------------------------------------------------------------------------------------
 
-fun part1(input: List<String>): Long {
-    // TODO: Implement Part 1
-    return 0L
+fun part1(input: List<String>): Int {
+    return input.sumOf { line ->
+        shortestPattern(line)
+    }
 }
 
-fun part2(input: List<String>): Long {
-    // TODO: Implement Part 2
-    return 0L
+
+fun part2(input: List<String>): Int {
+    val s = input.joinToString("")
+    return shortestPattern(s)
 }
 
 // ---------------------------------------------------------------------------------------------
@@ -54,14 +58,66 @@ fun part2(input: List<String>): Long {
 // ---------------------------------------------------------------------------------------------
 
 /**
- * Executes checks to validate the core logic against known test cases.
+ * Executes checks to validate the core logic against the problem statement examples.
  */
 private fun runTests() {
-    val testInput = """
-        sample
+    // Individual Part 1 examples:
+    // rgbrgbrgbr -> rgb (3)
+    // ?rv        -> vr  (2)
+    // o??v???y   -> ovyvo (5)
+    // ??bg?v??   -> bvbg (4)
+    // ??b?????   -> b (1)
+    // ???        -> any 1 color (1)
+
+    check("Shortest pattern: rgbrgbrgbr", 3, shortestPattern("rgbrgbrgbr"))
+    check("Shortest pattern: \"?rv\"", 2, shortestPattern("?rv"))
+
+    check("Part 1: rgbrgbrgbr", 3, part1(listOf("rgbrgbrgbr")))
+    check("Part 1: ???", 1, part1(listOf("???")))
+    check("Part 1: ?rv", 2, part1(listOf("?rv")))
+    check("Part 1: o??v???y", 5, part1(listOf("o??v???y")))
+    check("Part 1: ??bg?v??", 4, part1(listOf("??bg?v??")))
+    check("Part 1: ??b?????", 1, part1(listOf("??b?????")))
+
+    val exampleBarcodes = """
+        rgbrgbrgbr
+        ?rv
+        o??v???y
+        ??bg?v??
+        ??b?????
+        ???
     """.trimIndent().lines()
 
-    // Non-failing stub checks
-    check("Part 1 Sample", part1(testInput) == 0L)
-    check("Part 2 Sample", part2(testInput) == 0L)
+    // 3 + 2 + 5 + 4 + 1 + 1 = 16
+    check("Part 1: combined example total", 16, part1(exampleBarcodes))
+
+    val example2 = """
+        rro??
+        ?g
+        ?g???
+        ??r?????
+        ??g?
+        ??
+        yy?v?o
+        ???v
+        b?g??
+        ?y??v?or
+        ????r?o
+        ??
+        ?????
+        ?r??v?r
+    """.trimIndent().lines()
+
+    check("Part 2: combined example total", 16, part2(example2))
+}
+
+private fun shortestPattern(barcode: String): Int {
+    return barcode.indices.first { idx ->
+        val len = idx + 1
+        val words = barcode.windowed(len, len, partialWindows = true).toList()
+
+        words.first().indices.all { index ->
+            words.map { it.getOrNull(index) ?: '?' }.filter { it != '?' }.toSet().count() <= 1
+        }
+    } + 1
 }

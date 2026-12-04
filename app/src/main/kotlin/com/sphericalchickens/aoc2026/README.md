@@ -7,9 +7,10 @@ Here you can find the solutions, explanations, and art for each day.
 
 | Day | Title | Part 1 | Part 2 | Total | Links |
 |:---:|:---|:---:|:---:|:---:|:---|
-| 01 | Dusty Shed | 2.7ms | 1.0ms | 3.7ms | [Readme](day01/README.md) / [Code](day01/Day01.kt) |
+| 01 | Dusty Shed | 3.0ms | 1.0ms | 4.0ms | [Readme](day01/README.md) / [Code](day01/Day01.kt) |
 | 02 | Fulminating Farmland | 1.0ms | <1ms | 1.0ms | [Readme](day02/README.md) / [Code](day02/Day02.kt) |
-| 03 | Foggy Forest | 7.0ms | 66ms | 73ms | [Readme](day03/README.md) / [Code](day03/Day03.kt) |
+| 03 | Foggy Forest | 7.7ms | 59ms | 67ms | [Readme](day03/README.md) / [Code](day03/Day03.kt) |
+| 04 | Perilous Pier | 14ms | 26ms | 39ms | [Readme](day04/README.md) / [Code](day04/Day04.kt) |
 
 ## Gallery
 
@@ -17,4 +18,5 @@ Here you can find the solutions, explanations, and art for each day.
   <a href="day01/README.md"><img src="day01/day01_art.png" width="200" alt="Day 1 Art" /></a>
   <a href="day02/README.md"><img src="day02/day02_art.png" width="200" alt="Day 2 Art" /></a>
   <a href="day03/README.md"><img src="day03/day03_art.png" width="200" alt="Day 3 Art" /></a>
+  <a href="day04/README.md"><img src="day04/day04_art.png" width="200" alt="Day 4 Art" /></a>
 </p>

@@ -39,20 +39,16 @@ fun <K, V> Map<K, V>.printAsLines() {
     this.entries.printAsLines()
 }
 
-
-
-
-
 fun allHeadings8(): List<Vector> {
     return Heading8.entries.map { heading -> heading.vector }
 }
 
 fun mapToLocations(input: List<String>): List<Pair<Vector, Char>> {
-    return input.mapIndexed { y, line ->
+    return input.flatMapIndexed { y, line ->
         line.mapIndexed { x, c ->
             Vector(x, y) to c
         }
-    }.flatten()
+    }
 }
 
 data class Bounds(
@@ -115,11 +111,11 @@ fun Heading.toSymbol(): Char {
 
 fun buildGrid(input: List<String>): Map<Vector, Char> {
     return buildMap {
-        input.mapIndexed { y, line ->
+        input.flatMapIndexed { y, line ->
             line.mapIndexed { x, c ->
                 if (c != '.') put(Vector(x, y), c)
             }
-        }.flatten()
+        }
     }
 }
 
@@ -127,11 +123,11 @@ fun List<String>.toGrid() = buildGrid(this)
 
 fun buildGridNoFilter(input: List<String>): Map<Vector, Char> {
     return buildMap {
-        input.mapIndexed { y, line ->
+        input.flatMapIndexed { y, line ->
             line.mapIndexed { x, c ->
                 put(Vector(x, y), c)
             }
-        }.flatten()
+        }
     }
 }
 

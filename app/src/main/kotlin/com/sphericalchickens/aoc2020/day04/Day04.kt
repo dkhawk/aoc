@@ -8,7 +8,8 @@ import kotlin.time.measureTimedValue
 /**
  * # Advent of Code 2020, Day 4: Passport Processing
  *
- * Placeholder template for Day 4.
+ * Validates blank-line-separated passport batches for required field presence (Part 1, `cid`
+ * optional) and strict per-field formatting and range rules (Part 2).
  */
 fun main() {
     // --- Verification ---
@@ -40,15 +41,72 @@ fun main() {
 // Core Logic
 // ---------------------------------------------------------------------------------------------
 
+val requiredFields = "ecl pid eyr hcl byr iyr hgt".split(" ").toSet()
+
 fun part1(input: String): Int {
-    // TODO: Implement Part 1 — count passports having all 7 required fields (cid optional).
-    return 0
+    return input.split("\n\n").map { record ->
+        record.replace('\n', ' ')
+            .split(' ')
+            .map { it.substringBefore(':') }
+            .filter { it != "cid" }
+            .toSet()
+    }.count { it == requiredFields }
 }
 
 fun part2(input: String): Int {
-    // TODO: Implement Part 2 — count passports where all 7 required fields are present and valid.
-    return 0
+    return input.split("\n\n").map { record ->
+        record.replace('\n', ' ')
+            .trim()
+            .split(' ')
+            .filterNot { it.startsWith("cid:") }
+            .associate {
+                it.split(':').toPair()
+            }
+    }.count { validate(it) }
 }
+
+fun validate(passport: Map<String, String>): Boolean {
+    val extraKeys = passport.keys - requiredFields
+
+    if (extraKeys.isNotEmpty()) {
+        error("Extra keys: ${passport.keys - requiredFields}")
+    }
+
+    if ((requiredFields - passport.keys).isNotEmpty()) {
+        return false
+    }
+
+    return validateBirthYear(passport["byr"]!!)
+            && validateIssueYear(passport["iyr"]!!)
+            && validateExpYear(passport["eyr"]!!)
+            && validateHeight(passport["hgt"]!!)
+            && validateHairColor(passport["hcl"]!!)
+            && validateEyeColor(passport["ecl"]!!)
+            && validatePassportId(passport["pid"]!!)
+}
+
+fun validateBirthYear(input: String) = input.toInt() in 1920..2002
+fun validateIssueYear(input: String) = input.toInt() in 2010..2020
+fun validateExpYear(input: String) = input.toInt() in 2020..2030
+fun validatePassportId(input: String) = input.matches(Regex("[0-9]{9}"))
+
+val eyeColors = "amb blu brn gry grn hzl oth".split(" ").toSet()
+fun validateEyeColor(input: String) = input in eyeColors
+
+fun validateHairColor(input: String) = input.matches(Regex("#([0-9]|[a-f]){6}"))
+
+fun validateHeight(input: String) : Boolean {
+    // hgt (Height) - a number followed by either cm or in:
+    //    If cm, the number must be at least 150 and at most 193.
+    //    If in, the number must be at least 59 and at most 76.
+    return when (input.takeLast(2)) {
+        "in" -> input.substringBefore("in").toInt() in 59..76
+        "cm" -> input.substringBefore("cm").toInt() in 150..193
+        else -> false
+    }
+}
+
+fun List<String>.toPair() = this[0] to this[1]
 
 // ---------------------------------------------------------------------------------------------
 // Utilities & Test Functions
@@ -108,5 +166,28 @@ private fun runTests() {
     """.trimIndent()
 
     check("Part 2: all invalid passports rejected", 0, part2(invalidPassports))
+
+    for (passport in validPassports.split("\n\n")) {
+        check("Should be valid $passport", 1, part2(passport))
+    }
+
     check("Part 2: all valid passports accepted", 4, part2(validPassports))
+
+    check("byr", validateBirthYear("2002"))
+    check("byr", !validateBirthYear("2003"))
+
+    check("hgt", validateHeight("60in"))
+    check("hgt", validateHeight("190cm"))
+    check("hgt", !validateHeight("190in"))
+    check("hgt", !validateHeight("190"))
+
+    check("hcl", validateHairColor("#123abc"))
+    check("hcl", !validateHairColor("#123abz"))
+    check("hcl", !validateHairColor("123abc"))
+
+    check("ecl", validateEyeColor("brn"))
+    check("ecl", !validateEyeColor("wat"))
+
+    check("pid", validatePassportId("000000001"))
+    check("pid", !validatePassportId("0123456789"))
 }

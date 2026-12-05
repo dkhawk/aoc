@@ -1,6 +1,5 @@
 package com.sphericalchickens.utils
 
-
 import kotlin.math.abs
 import kotlin.math.pow
 import kotlin.math.sign
@@ -58,6 +57,10 @@ data class Vector(val x: Int = 0, val y: Int = 0) : Comparable<Vector> {
   fun neighbors8() = Heading8.values().map { heading -> this.advance(heading) }
   fun toHeading() = Heading.values().first { this == it.vector }
   fun headingTo(destination: Vector) = directionTo(destination).sign.toHeading()
+
+  companion object {
+    val Origin = Vector(0, 0)
+  }
 }
 
 fun Pair<Int, Int>.toVector() = Vector(first, second)

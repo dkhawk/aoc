@@ -38,8 +38,8 @@ fun part2(input: List<String>): Long {
 
 | Part | Runtime |
 |:---:|:---:|
-| Part 1 | 3.0ms |
+| Part 1 | 2.7ms |
 | Part 2 | 1.0ms |
-| **Total** | **4.0ms** |
+| **Total** | **3.7ms** |
 
 <img src="day01_art.png" width="400" alt="Day 1 Art" />

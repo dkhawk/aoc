@@ -8,16 +8,22 @@ The Christmas train rolls up to the North Pole container port where the Elves ar
 
 ## Solution
 
-Both parts share `shortestPattern(barcode)`, which finds the smallest repeating period `len` (`1..barcode.length`) such that partitioning `barcode` into chunks of size `len` produces no color conflict in any residue column (ignoring `?` wildcards):
+Both parts share `shortestPattern(barcode)`, which finds the smallest repeating period `idx + 1` by scanning each residue column via a strided progression (`offset..barcode.lastIndex step (idx + 1)`) and failing fast on the first color conflict (ignoring `?` wildcards):
 
 ```kotlin
 private fun shortestPattern(barcode: String): Int {
     return barcode.indices.first { idx ->
-        val len = idx + 1
-        val words = barcode.windowed(len, len, partialWindows = true).toList()
+        (0..idx).all { offset ->
+            var target = '?'
 
-        words.first().indices.all { index ->
-            words.map { it.getOrNull(index) ?: '?' }.filter { it != '?' }.toSet().count() <= 1
+            (offset..barcode.lastIndex step (idx + 1)).all { x ->
+                val c = barcode[x]
+                when {
+                    c == '?' -> true
+                    target == '?' -> { target = c; true }
+                    else -> { target == barcode[x] }
+                }
+            }
         }
     } + 1
 }
@@ -50,8 +56,8 @@ fun part2(input: List<String>): Int {
 
 | Part | Runtime |
 |:---:|:---:|
-| Part 1 | 14ms |
-| Part 2 | 26ms |
-| **Total** | **39ms** |
+| Part 1 | 4.0ms |
+| Part 2 | 1.7ms |
+| **Total** | **5.7ms** |
 
 <img src="day04_art.png" width="400" alt="Day 4 Art" />

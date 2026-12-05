@@ -63,7 +63,7 @@ fun part2(input: List<String>): Int {
 | Part | Runtime |
 |:---:|:---:|
 | Part 1 | 7.7ms |
-| Part 2 | 59ms |
-| **Total** | **67ms** |
+| Part 2 | 75ms |
+| **Total** | **82ms** |
 
 <img src="day03_art.png" width="400" alt="Day 3 Art" />

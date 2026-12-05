@@ -113,11 +113,40 @@ private fun runTests() {
 
 private fun shortestPattern(barcode: String): Int {
     return barcode.indices.first { idx ->
-        val len = idx + 1
-        val words = barcode.windowed(len, len, partialWindows = true).toList()
+        (0..idx).all { offset ->
+            var target = '?'
 
-        words.first().indices.all { index ->
-            words.map { it.getOrNull(index) ?: '?' }.filter { it != '?' }.toSet().count() <= 1
+            (offset..barcode.lastIndex step (idx + 1)).all { x ->
+                val c = barcode[x]
+                when {
+                    c == '?' -> true
+                    target == '?' -> { target = c; true }
+                    else -> { target == barcode[x] }
+                }
+            }
         }
     } + 1
 }
+
+//private fun shortestPattern(barcode: String): Int {
+//    return barcode.indices.first { idx ->
+//        (0..idx).all { offset ->
+//            val indices = offset..barcode.lastIndex step (idx + 1)
+//            val target = indices.firstOrNull { barcode[it] != '?' }?.let(barcode::get)
+//
+//            target == null || indices.all { barcode[it] == '?' || barcode[it] == target }
+//        }
+//    } + 1
+//}
+
+//private fun shortestPattern(barcode: String): Int {
+//    return barcode.indices.first { idx ->
+//        (0..idx).all { offset ->
+//            (offset..barcode.lastIndex step (idx + 1))
+//                .map { barcode[it] }
+//                .filter { it != '?' }
+//                .zipWithNext()
+//                .all { (a, b) -> a == b }
+//        }
+//    } + 1
+//}

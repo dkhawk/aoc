@@ -1,7 +1,7 @@
 {
   "stats": {
-    "totalStars": 477,
-    "totalCompletedDays": 231,
+    "totalStars": 479,
+    "totalCompletedDays": 232,
     "totalDays": 274,
     "yearsCount": 12,
     "yearStats": {
@@ -61,7 +61,7 @@
         "maxDays": 12
       },
       "2026": {
-        "stars": 8,
+        "stars": 10,
         "maxStars": 24,
         "maxDays": 12
       }
@@ -327,7 +327,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2015/day13/Day13.kt",
-      "probPath": null,
+      "probPath": "problems/2015/day13.md",
       "aocUrl": "https://adventofcode.com/2015/day/13"
     },
     {
@@ -345,7 +345,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2015/day14/Day14.kt",
-      "probPath": null,
+      "probPath": "problems/2015/day14.md",
       "aocUrl": "https://adventofcode.com/2015/day/14"
     },
     {
@@ -363,7 +363,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2015/day15/Day15.kt",
-      "probPath": null,
+      "probPath": "problems/2015/day15.md",
       "aocUrl": "https://adventofcode.com/2015/day/15"
     },
     {
@@ -381,7 +381,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2015/day16/Day16.kt",
-      "probPath": null,
+      "probPath": "problems/2015/day16.md",
       "aocUrl": "https://adventofcode.com/2015/day/16"
     },
     {
@@ -399,7 +399,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2015/day17/Day17.kt",
-      "probPath": null,
+      "probPath": "problems/2015/day17.md",
       "aocUrl": "https://adventofcode.com/2015/day/17"
     },
     {
@@ -417,7 +417,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2015/day18/Day18.kt",
-      "probPath": null,
+      "probPath": "problems/2015/day18.md",
       "aocUrl": "https://adventofcode.com/2015/day/18"
     },
     {
@@ -435,7 +435,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2015/day19/Day19.kt",
-      "probPath": null,
+      "probPath": "problems/2015/day19.md",
       "aocUrl": "https://adventofcode.com/2015/day/19"
     },
     {
@@ -453,7 +453,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2015/day20/Day20.kt",
-      "probPath": null,
+      "probPath": "problems/2015/day20.md",
       "aocUrl": "https://adventofcode.com/2015/day/20"
     },
     {
@@ -471,7 +471,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2015/day21/Day21.kt",
-      "probPath": null,
+      "probPath": "problems/2015/day21.md",
       "aocUrl": "https://adventofcode.com/2015/day/21"
     },
     {
@@ -489,7 +489,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2015/day22/Day22.kt",
-      "probPath": null,
+      "probPath": "problems/2015/day22.md",
       "aocUrl": "https://adventofcode.com/2015/day/22"
     },
     {
@@ -507,7 +507,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2015/day23/Day23.kt",
-      "probPath": null,
+      "probPath": "problems/2015/day23.md",
       "aocUrl": "https://adventofcode.com/2015/day/23"
     },
     {
@@ -525,7 +525,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2015/day24/Day24.kt",
-      "probPath": null,
+      "probPath": "problems/2015/day24.md",
       "aocUrl": "https://adventofcode.com/2015/day/24"
     },
     {
@@ -543,7 +543,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2015/day25/Day25.kt",
-      "probPath": null,
+      "probPath": "problems/2015/day25.md",
       "aocUrl": "https://adventofcode.com/2015/day/25"
     },
     {
@@ -561,7 +561,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2016/day01/Day01.kt",
-      "probPath": null,
+      "probPath": "problems/2016/day01.md",
       "aocUrl": "https://adventofcode.com/2016/day/1"
     },
     {
@@ -867,7 +867,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2016/day18/Day18.kt",
-      "probPath": null,
+      "probPath": "problems/2016/day18.md",
       "aocUrl": "https://adventofcode.com/2016/day/18"
     },
     {
@@ -885,7 +885,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2016/day19/Day19.kt",
-      "probPath": null,
+      "probPath": "problems/2016/day19.md",
       "aocUrl": "https://adventofcode.com/2016/day/19"
     },
     {
@@ -903,7 +903,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2016/day20/Day20.kt",
-      "probPath": null,
+      "probPath": "problems/2016/day20.md",
       "aocUrl": "https://adventofcode.com/2016/day/20"
     },
     {
@@ -921,7 +921,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2016/day21/Day21.kt",
-      "probPath": null,
+      "probPath": "problems/2016/day21.md",
       "aocUrl": "https://adventofcode.com/2016/day/21"
     },
     {
@@ -939,7 +939,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2016/day22/Day22.kt",
-      "probPath": null,
+      "probPath": "problems/2016/day22.md",
       "aocUrl": "https://adventofcode.com/2016/day/22"
     },
     {
@@ -1749,7 +1749,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2018/day17/Day17.kt",
-      "probPath": null,
+      "probPath": "problems/2018/day17.md",
       "aocUrl": "https://adventofcode.com/2018/day/17"
     },
     {
@@ -1767,7 +1767,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2018/day18/Day18.kt",
-      "probPath": null,
+      "probPath": "problems/2018/day18.md",
       "aocUrl": "https://adventofcode.com/2018/day/18"
     },
     {
@@ -1785,7 +1785,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2018/day19/Day19.kt",
-      "probPath": null,
+      "probPath": "problems/2018/day19.md",
       "aocUrl": "https://adventofcode.com/2018/day/19"
     },
     {
@@ -1803,7 +1803,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2018/day20/Day20.kt",
-      "probPath": null,
+      "probPath": "problems/2018/day20.md",
       "aocUrl": "https://adventofcode.com/2018/day/20"
     },
     {
@@ -1821,7 +1821,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2018/day21/Day21.kt",
-      "probPath": null,
+      "probPath": "problems/2018/day21.md",
       "aocUrl": "https://adventofcode.com/2018/day/21"
     },
     {
@@ -1839,7 +1839,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2018/day22/Day22.kt",
-      "probPath": null,
+      "probPath": "problems/2018/day22.md",
       "aocUrl": "https://adventofcode.com/2018/day/22"
     },
     {
@@ -1857,7 +1857,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2018/day23/Day23.kt",
-      "probPath": null,
+      "probPath": "problems/2018/day23.md",
       "aocUrl": "https://adventofcode.com/2018/day/23"
     },
     {
@@ -1875,7 +1875,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2018/day24/Day24.kt",
-      "probPath": null,
+      "probPath": "problems/2018/day24.md",
       "aocUrl": "https://adventofcode.com/2018/day/24"
     },
     {
@@ -1893,7 +1893,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2018/day25/Day25.kt",
-      "probPath": null,
+      "probPath": "problems/2018/day25.md",
       "aocUrl": "https://adventofcode.com/2018/day/25"
     },
     {
@@ -2361,7 +2361,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2020/day01/Day01.kt",
-      "probPath": "problems/2020/day01.md",
+      "probPath": null,
       "aocUrl": "https://adventofcode.com/2020/day/1"
     },
     {
@@ -2379,7 +2379,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2020/day02/Day02.kt",
-      "probPath": "problems/2020/day02.md",
+      "probPath": null,
       "aocUrl": "https://adventofcode.com/2020/day/2"
     },
     {
@@ -2397,7 +2397,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2020/day03/Day03.kt",
-      "probPath": "problems/2020/day03.md",
+      "probPath": null,
       "aocUrl": "https://adventofcode.com/2020/day/3"
     },
     {
@@ -2415,7 +2415,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2020/day04/Day04.kt",
-      "probPath": "problems/2020/day04.md",
+      "probPath": null,
       "aocUrl": "https://adventofcode.com/2020/day/4"
     },
     {
@@ -2433,7 +2433,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2020/day05/Day05.kt",
-      "probPath": "problems/2020/day05.md",
+      "probPath": null,
       "aocUrl": "https://adventofcode.com/2020/day/5"
     },
     {
@@ -2451,7 +2451,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2020/day06/Day06.kt",
-      "probPath": "problems/2020/day06.md",
+      "probPath": null,
       "aocUrl": "https://adventofcode.com/2020/day/6"
     },
     {
@@ -2469,7 +2469,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2020/day07/Day07.kt",
-      "probPath": "problems/2020/day07.md",
+      "probPath": null,
       "aocUrl": "https://adventofcode.com/2020/day/7"
     },
     {
@@ -2487,7 +2487,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2020/day08/Day08.kt",
-      "probPath": "problems/2020/day08.md",
+      "probPath": null,
       "aocUrl": "https://adventofcode.com/2020/day/8"
     },
     {
@@ -2505,7 +2505,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2020/day09/Day09.kt",
-      "probPath": "problems/2020/day09.md",
+      "probPath": null,
       "aocUrl": "https://adventofcode.com/2020/day/9"
     },
     {
@@ -2523,277 +2523,277 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2020/day10/Day10.kt",
-      "probPath": "problems/2020/day10.md",
+      "probPath": null,
       "aocUrl": "https://adventofcode.com/2020/day/10"
     },
     {
       "year": 2020,
       "day": 11,
       "dayPadded": "11",
-      "title": "Seating System",
+      "title": "Day 11",
       "status": "complete",
       "symbol": "\u2b50",
       "part1Complete": true,
       "part2Complete": true,
       "ktPart1": false,
       "ktPart2": false,
-      "setup": "Your plane lands with plenty of time to spare. The final leg of your journey is a ferry that goes directly to the tropical island where you can finally start your vacation. As you reach the waiting area to board the ferry, you realize you're so early, nobody else has even arrived yet!\n\nBy modeling the process people use to choose (or abandon) their seat in the waiting area, you're pretty sure you can predict the best place to sit. You make a quick map of the seat layout (your puzzle input).\n\nThe seat layout fits neatly on a grid. Each position is either floor (`.`), an empty seat (`L`), or an occupied seat (`#`). For example, the initial seat layout might look like this:\n\n```\nL.LL.LL.LL\nLLLLLLL.LL\nL.L.L..L..\nLLLL.LL.LL\nL.LL.LL.LL\nL.LLLLL.LL\n..L.L.....\nLLLLLLLLLL\nL.LLLLLL.L\nL.LLLLL.LL\n\n```\n\nNow, you just need to model the people who will be arriving shortly. Fortunately, people are entirely predictable and always follow a simple set of rules. All decisions are based on the **number of occupied seats** adjacent to a given seat (one of the eight positions immediately up, down, left, right, or diagonal from the seat). The following rules are applied to every seat simultaneously:\n\n- If a seat is **empty** (`L`) and there are **no** occupied seats adjacent to it, the seat becomes **occupied**.\n\n- If a seat is **occupied** (`#`) and **four or more** seats adjacent to it are also occupied, the seat becomes **empty**.\n\n- Otherwise, the seat's state does not change.\n\nFloor (`.`) never changes; seats don't move, and nobody sits on the floor.\n\nAfter one round of these rules, every seat in the example layout becomes occupied:\n\n```\n#.##.##.##\n#######.##\n#.#.#..#..\n####.##.##\n#.##.##.##\n#.#####.##\n..#.#.....\n##########\n#.######.#\n#.#####.##\n\n```\n\nAfter a second round, the seats with four or more occupied adjacent seats become empty again:\n\n```\n#.LL.L#.##\n#LLLLLL.L#\nL.L.L..L..\n#LLL.LL.L#\n#.LL.LL.LL\n#.LLLL#.##\n..L.L.....\n#LLLLLLLL#\n#.LLLLLL.L\n#.#LLLL.##\n\n```\n\nThis process continues for three more rounds:\n\n```\n#.##.L#.##\n#L###LL.L#\nL.#.#..#..\n#L##.##.L#\n#.##.LL.LL\n#.###L#.##\n..#.#.....\n#L######L#\n#.LL###L.L\n#.#L###.##\n\n```\n\n```\n#.#L.L#.##\n#LLL#LL.L#\nL.L.L..#..\n#LLL.##.L#\n#.LL.LL.LL\n#.LL#L#.##\n..L.L.....\n#L#LLLL#L#\n#.LLLLLL.L\n#.#L#L#.##\n\n```\n\n```\n#.#L.L#.##\n#LLL#LL.L#\nL.#.L..#..\n#L##.##.L#\n#.#L.LL.LL\n#.#L#L#.##\n..L.L.....\n#L#L##L#L#\n#.LLLLLL.L\n#.#L#L#.##\n\n```\n\nAt this point, something interesting happens: the chaos stabilizes and further applications of these rules cause no seats to change state! Once people stop moving around, you count **`37`** occupied seats.\n\nSimulate your seating area by applying the seating rules repeatedly until no seats change state. **How many seats end up occupied?**\n\n---",
+      "setup": "Problem description pending. Run `python3 tools/fetch_problems.py` to download local records.",
       "part1Synopsis": "",
-      "part2Synopsis": "As soon as people start to arrive, you realize your mistake. People don't just care about adjacent seats - they care about **the first seat they can see** in each of those eight directions!\n\nNow, instead of considering just the eight immediately adjacent seats, consider the **first seat** in each of those eight directions. For example, the empty seat below would see **eight** occupied seats:\n\n```\n.......#.\n...#.....\n.#.......\n.........\n..#L....#\n....#....\n.........\n#........\n...#.....\n\n```\n\nThe leftmost empty seat below would only see **one** empty seat, but cannot see any of the occupied ones:\n\n```\n.............\n.L.L.#.#.#.#.\n.............\n\n```\n\nThe empty seat below would see **no** occupied seats:\n\n```\n.##.##.\n#.#.#.#\n##...##\n...L...\n##...##\n#.#.#.#\n.##.##.\n\n```\n\nAlso, people seem to be more tolerant than you expected: it now takes **five or more** visible occupied seats for an occupied seat to become empty (rather than **four or more** from the previous rules). The other rules still apply: empty seats that see no occupied seats become occupied, seats matching no rule don't change, and floor never changes.\n\nGiven the same starting layout as above, these new rules cause the seating area to shift around as follows:\n\n```\nL.LL.LL.LL\nLLLLLLL.LL\nL.L.L..L..\nLLLL.LL.LL\nL.LL.LL.LL\nL.LLLLL.LL\n..L.L.....\nLLLLLLLLLL\nL.LLLLLL.L\nL.LLLLL.LL\n\n```\n\n```\n#.##.##.##\n#######.##\n#.#.#..#..\n####.##.##\n#.##.##.##\n#.#####.##\n..#.#.....\n##########\n#.######.#\n#.#####.##\n\n```\n\n```\n#.LL.LL.L#\n#LLLLLL.LL\nL.L.L..L..\nLLLL.LL.LL\nL.LL.LL.LL\nL.LLLLL.LL\n..L.L.....\nLLLLLLLLL#\n#.LLLLLL.L\n#.LLLLL.L#\n\n```\n\n```\n#.L#.##.L#\n#L#####.LL\nL.#.#..#..\n##L#.##.##\n#.##.#L.##\n#.#####.#L\n..#.#.....\nLLL####LL#\n#.L#####.L\n#.L####.L#\n\n```\n\n```\n#.L#.L#.L#\n#LLLLLL.LL\nL.L.L..#..\n##LL.LL.L#\nL.LL.LL.L#\n#.LLLLL.LL\n..L.L.....\nLLLLLLLLL#\n#.LLLLL#.L\n#.L#LL#.L#\n\n```\n\n```\n#.L#.L#.L#\n#LLLLLL.LL\nL.L.L..#..\n##L#.#L.L#\nL.L#.#L.L#\n#.L####.LL\n..#.#.....\nLLL###LLL#\n#.LLLLL#.L\n#.L#LL#.L#\n\n```\n\n```\n#.L#.L#.L#\n#LLLLLL.LL\nL.L.L..#..\n##L#.#L.L#\nL.L#.LL.L#\n#.LLLL#.LL\n..#.L.....\nLLL###LLL#\n#.LLLLL#.L\n#.L#LL#.L#\n\n```\n\nAgain, at this point, people stop shifting around and the seating area reaches equilibrium. Once this occurs, you count **`26`** occupied seats.\n\nGiven the new visibility method and the rule change for occupied seats becoming empty, once equilibrium is reached, **how many seats end up occupied?**\n\n---\n\n## Your Accepted Answers\n- **Part 1:** `2489`\n- **Part 2:** `2180`",
+      "part2Synopsis": "",
       "ktPath": null,
-      "probPath": "problems/2020/day11.md",
+      "probPath": null,
       "aocUrl": "https://adventofcode.com/2020/day/11"
     },
     {
       "year": 2020,
       "day": 12,
       "dayPadded": "12",
-      "title": "Rain Risk",
+      "title": "Day 12",
       "status": "complete",
       "symbol": "\u2b50",
       "part1Complete": true,
       "part2Complete": true,
       "ktPart1": false,
       "ktPart2": false,
-      "setup": "Your ferry made decent progress toward the island, but the storm came in faster than anyone expected. The ferry needs to take **evasive actions**!\n\nUnfortunately, the ship's navigation computer seems to be malfunctioning; rather than giving a route directly to safety, it produced extremely circuitous instructions. When the captain uses the [PA system](https://en.wikipedia.org/wiki/Public_address_system) to ask if anyone can help, you quickly volunteer.\n\nThe navigation instructions (your puzzle input) consists of a sequence of single-character **actions** paired with integer input **values**. After staring at them for a few minutes, you work out what they probably mean:\n\n- Action **`N`** means to move **north** by the given value.\n\n- Action **`S`** means to move **south** by the given value.\n\n- Action **`E`** means to move **east** by the given value.\n\n- Action **`W`** means to move **west** by the given value.\n\n- Action **`L`** means to turn **left** the given number of degrees.\n\n- Action **`R`** means to turn **right** the given number of degrees.\n\n- Action **`F`** means to move **forward** by the given value in the direction the ship is currently facing.\n\nThe ship starts by facing **east**. Only the `L` and `R` actions change the direction the ship is facing. (That is, if the ship is facing east and the next instruction is `N10`, the ship would move north 10 units, but would still move east if the following action were `F`.)\n\nFor example:\n\n```\nF10\nN3\nF7\nR90\nF11\n\n```\n\nThese instructions would be handled as follows:\n\n- `F10` would move the ship 10 units east (because the ship starts by facing east) to **east 10, north 0**.\n\n- `N3` would move the ship 3 units north to **east 10, north 3**.\n\n- `F7` would move the ship another 7 units east (because the ship is still facing east) to **east 17, north 3**.\n\n- `R90` would cause the ship to turn right by 90 degrees and face **south**; it remains at **east 17, north 3**.\n\n- `F11` would move the ship 11 units south to **east 17, south 8**.\n\nAt the end of these instructions, the ship's [Manhattan distance](https://en.wikipedia.org/wiki/Manhattan_distance) (sum of the absolute values of its east/west position and its north/south position) from its starting position is `17 + 8` = **`25`**.\n\nFigure out where the navigation instructions lead. **What is the Manhattan distance between that location and the ship's starting position?**\n\n---",
+      "setup": "Problem description pending. Run `python3 tools/fetch_problems.py` to download local records.",
       "part1Synopsis": "",
-      "part2Synopsis": "Before you can give the destination to the captain, you realize that the actual action meanings were printed on the back of the instructions the whole time.\n\nAlmost all of the actions indicate how to move a **waypoint** which is relative to the ship's position:\n\n- Action **`N`** means to move the waypoint **north** by the given value.\n\n- Action **`S`** means to move the waypoint **south** by the given value.\n\n- Action **`E`** means to move the waypoint **east** by the given value.\n\n- Action **`W`** means to move the waypoint **west** by the given value.\n\n- Action **`L`** means to rotate the waypoint around the ship **left** (**counter-clockwise**) the given number of degrees.\n\n- Action **`R`** means to rotate the waypoint around the ship **right** (**clockwise**) the given number of degrees.\n\n- Action **`F`** means to move **forward** to the waypoint a number of times equal to the given value.\n\nThe waypoint starts **10 units east and 1 unit north** relative to the ship. The waypoint is relative to the ship; that is, if the ship moves, the waypoint moves with it.\n\nFor example, using the same instructions as above:\n\n- `F10` moves the ship to the waypoint 10 times (a total of **100 units east and 10 units north**), leaving the ship at **east 100, north 10**. The waypoint stays 10 units east and 1 unit north of the ship.\n\n- `N3` moves the waypoint 3 units north to **10 units east and 4 units north of the ship**. The ship remains at **east 100, north 10**.\n\n- `F7` moves the ship to the waypoint 7 times (a total of **70 units east and 28 units north**), leaving the ship at **east 170, north 38**. The waypoint stays 10 units east and 4 units north of the ship.\n\n- `R90` rotates the waypoint around the ship clockwise 90 degrees, moving it to **4 units east and 10 units south of the ship**. The ship remains at **east 170, north 38**.\n\n- `F11` moves the ship to the waypoint 11 times (a total of **44 units east and 110 units south**), leaving the ship at **east 214, south 72**. The waypoint stays 4 units east and 10 units south of the ship.\n\nAfter these operations, the ship's Manhattan distance from its starting position is `214 + 72` = **`286`**.\n\nFigure out where the navigation instructions actually lead. **What is the Manhattan distance between that location and the ship's starting position?**\n\n---\n\n## Your Accepted Answers\n- **Part 1:** `2879`\n- **Part 2:** `178986`",
+      "part2Synopsis": "",
       "ktPath": null,
-      "probPath": "problems/2020/day12.md",
+      "probPath": null,
       "aocUrl": "https://adventofcode.com/2020/day/12"
     },
     {
       "year": 2020,
       "day": 13,
       "dayPadded": "13",
-      "title": "Shuttle Search",
+      "title": "Day 13",
       "status": "complete",
       "symbol": "\u2b50",
       "part1Complete": true,
       "part2Complete": true,
       "ktPart1": false,
       "ktPart2": false,
-      "setup": "Your ferry can make it safely to a nearby port, but it won't get much further. When you call to book another ship, you discover that no ships embark from that port to your vacation island. You'll need to get from the port to the nearest airport.\n\nFortunately, a shuttle bus service is available to bring you from the sea port to the airport!  Each bus has an ID number that also indicates **how often the bus leaves for the airport**.\n\nBus schedules are defined based on a **timestamp** that measures the **number of minutes** since some fixed reference point in the past. At timestamp `0`, every bus simultaneously departed from the sea port. After that, each bus travels to the airport, then various other locations, and finally returns to the sea port to repeat its journey forever.\n\nThe time this loop takes a particular bus is also its ID number: the bus with ID `5` departs from the sea port at timestamps `0`, `5`, `10`, `15`, and so on. The bus with ID `11` departs at `0`, `11`, `22`, `33`, and so on. If you are there when the bus departs, you can ride that bus to the airport!\n\nYour notes (your puzzle input) consist of two lines.  The first line is your estimate of the **earliest timestamp you could depart on a bus**. The second line lists the bus IDs that are in service according to the shuttle company; entries that show `x` must be out of service, so you decide to ignore them.\n\nTo save time once you arrive, your goal is to figure out **the earliest bus you can take to the airport**. (There will be exactly one such bus.)\n\nFor example, suppose you have the following notes:\n\n```\n939\n7,13,x,x,59,x,31,19\n\n```\n\nHere, the earliest timestamp you could depart is `939`, and the bus IDs in service are `7`, `13`, `59`, `31`, and `19`. Near timestamp `939`, these bus IDs depart at the times marked `D`:\n\n```\ntime   bus 7   bus 13  bus 59  bus 31  bus 19\n929      .       .       .       .       .\n930      .       .       .       D       .\n931      D       .       .       .       D\n932      .       .       .       .       .\n933      .       .       .       .       .\n934      .       .       .       .       .\n935      .       .       .       .       .\n936      .       D       .       .       .\n937      .       .       .       .       .\n938      D       .       .       .       .\n**939      .       .       .       .       .**\n940      .       .       .       .       .\n941      .       .       .       .       .\n942      .       .       .       .       .\n943      .       .       .       .       .\n**944      .       .       D       .       .**\n945      D       .       .       .       .\n946      .       .       .       .       .\n947      .       .       .       .       .\n948      .       .       .       .       .\n949      .       D       .       .       .\n\n```\n\nThe earliest bus you could take is bus ID `59`. It doesn't depart until timestamp `944`, so you would need to wait `944 - 939 = 5` minutes before it departs. Multiplying the bus ID by the number of minutes you'd need to wait gives **`295`**.\n\n**What is the ID of the earliest bus you can take to the airport multiplied by the number of minutes you'll need to wait for that bus?**\n\n---",
+      "setup": "Problem description pending. Run `python3 tools/fetch_problems.py` to download local records.",
       "part1Synopsis": "",
-      "part2Synopsis": "The shuttle company is running a contest: one gold coin for anyone that can find the earliest timestamp such that the first bus ID departs at that time and each subsequent listed bus ID departs at that subsequent minute. (The first line in your input is no longer relevant.)\n\nFor example, suppose you have the same list of bus IDs as above:\n\n```\n7,13,x,x,59,x,31,19\n```\n\nAn `x` in the schedule means there are no constraints on what bus IDs must depart at that time.\n\nThis means you are looking for the earliest timestamp (called `t`) such that:\n\n- Bus ID `7` departs at timestamp `t`.\n\n- Bus ID `13` departs one minute after timestamp `t`.\n\n- There are no requirements or restrictions on departures at two or three minutes after timestamp `t`.\n\n- Bus ID `59` departs four minutes after timestamp `t`.\n\n- There are no requirements or restrictions on departures at five minutes after timestamp `t`.\n\n- Bus ID `31` departs six minutes after timestamp `t`.\n\n- Bus ID `19` departs seven minutes after timestamp `t`.\n\nThe only bus departures that matter are the listed bus IDs at their specific offsets from `t`. Those bus IDs can depart at other times, and other bus IDs can depart at those times.  For example, in the list above, because bus ID `19` must depart seven minutes after the timestamp at which bus ID `7` departs, bus ID `7` will always **also** be departing with bus ID `19` at seven minutes after timestamp `t`.\n\nIn this example, the earliest timestamp at which this occurs is **`1068781`**:\n\n```\ntime     bus 7   bus 13  bus 59  bus 31  bus 19\n1068773    .       .       .       .       .\n1068774    D       .       .       .       .\n1068775    .       .       .       .       .\n1068776    .       .       .       .       .\n1068777    .       .       .       .       .\n1068778    .       .       .       .       .\n1068779    .       .       .       .       .\n1068780    .       .       .       .       .\n**1068781**    **D**       .       .       .       .\n**1068782**    .       **D**       .       .       .\n**1068783**    .       .       .       .       .\n**1068784**    .       .       .       .       .\n**1068785**    .       .       **D**       .       .\n**1068786**    .       .       .       .       .\n**1068787**    .       .       .       **D**       .\n**1068788**    D       .       .       .       **D**\n1068789    .       .       .       .       .\n1068790    .       .       .       .       .\n1068791    .       .       .       .       .\n1068792    .       .       .       .       .\n1068793    .       .       .       .       .\n1068794    .       .       .       .       .\n1068795    D       D       .       .       .\n1068796    .       .       .       .       .\n1068797    .       .       .       .       .\n\n```\n\nIn the above example, bus ID `7` departs at timestamp `1068788` (seven minutes after `t`). This is fine; the only requirement on that minute is that bus ID `19` departs then, and it does.\n\nHere are some other examples:\n\n- The earliest timestamp that matches the list `17,x,13,19` is **`3417`**.\n\n- `67,7,59,61` first occurs at timestamp **`754018`**.\n\n- `67,x,7,59,61` first occurs at timestamp **`779210`**.\n\n- `67,7,x,59,61` first occurs at timestamp **`1261476`**.\n\n- `1789,37,47,1889` first occurs at timestamp **`1202161486`**.\n\nHowever, with so many bus IDs in your list, surely the actual earliest timestamp will be larger than `100000000000000`!\n\n**What is the earliest timestamp such that all of the listed bus IDs depart at offsets matching their positions in the list?**\n\n---\n\n## Your Accepted Answers\n- **Part 1:** `4135`\n- **Part 2:** `640856202464541`",
+      "part2Synopsis": "",
       "ktPath": null,
-      "probPath": "problems/2020/day13.md",
+      "probPath": null,
       "aocUrl": "https://adventofcode.com/2020/day/13"
     },
     {
       "year": 2020,
       "day": 14,
       "dayPadded": "14",
-      "title": "Docking Data",
+      "title": "Day 14",
       "status": "complete",
       "symbol": "\u2b50",
       "part1Complete": true,
       "part2Complete": true,
       "ktPart1": false,
       "ktPart2": false,
-      "setup": "As your ferry approaches the sea port, the captain asks for your help again. The computer system that runs this port isn't compatible with the docking program on the ferry, so the docking parameters aren't being correctly initialized in the docking program's memory.\n\nAfter a brief inspection, you discover that the sea port's computer system uses a strange [bitmask](https://en.wikipedia.org/wiki/Mask_(computing)) system in its initialization program. Although you don't have the correct decoder chip handy, you can emulate it in software!\n\nThe initialization program (your puzzle input) can either update the bitmask or write a value to memory.  Values and memory addresses are both 36-bit unsigned integers.  For example, ignoring bitmasks for a moment, a line like `mem[8] = 11` would write the value `11` to memory address `8`.\n\nThe bitmask is always given as a string of 36 bits, written with the most significant bit (representing `2^35`) on the left and the least significant bit (`2^0`, that is, the `1`s bit) on the right. The current bitmask is applied to values immediately before they are written to memory: a `0` or `1` overwrites the corresponding bit in the value, while an `X` leaves the bit in the value unchanged.\n\nFor example, consider the following program:\n\n```\nmask = XXXXXXXXXXXXXXXXXXXXXXXXXXXXX1XXXX0X\nmem[8] = 11\nmem[7] = 101\nmem[8] = 0\n\n```\n\nThis program starts by specifying a bitmask (`mask = ....`). The mask it specifies will overwrite two bits in every written value: the `2`s bit is overwritten with `0`, and the `64`s bit is overwritten with `1`.\n\nThe program then attempts to write the value `11` to memory address `8`. By expanding everything out to individual bits, the mask is applied as follows:\n\n```\nvalue:  000000000000000000000000000000001011  (decimal 11)\nmask:   XXXXXXXXXXXXXXXXXXXXXXXXXXXXX1XXXX0X\nresult: 00000000000000000000000000000**1**0010**0**1  (decimal 73)\n\n```\n\nSo, because of the mask, the value `73` is written to memory address `8` instead. Then, the program tries to write `101` to address `7`:\n\n```\nvalue:  000000000000000000000000000001100101  (decimal 101)\nmask:   XXXXXXXXXXXXXXXXXXXXXXXXXXXXX1XXXX0X\nresult: 00000000000000000000000000000**1**1001**0**1  (decimal 101)\n\n```\n\nThis time, the mask has no effect, as the bits it overwrote were already the values the mask tried to set. Finally, the program tries to write `0` to address `8`:\n\n```\nvalue:  000000000000000000000000000000000000  (decimal 0)\nmask:   XXXXXXXXXXXXXXXXXXXXXXXXXXXXX1XXXX0X\nresult: 00000000000000000000000000000**1**0000**0**0  (decimal 64)\n\n```\n\n`64` is written to address `8` instead, overwriting the value that was there previously.\n\nTo initialize your ferry's docking program, you need the sum of all values left in memory after the initialization program completes. (The entire 36-bit address space begins initialized to the value `0` at every address.) In the above example, only two values in memory are not zero - `101` (at address `7`) and `64` (at address `8`) - producing a sum of **`165`**.\n\nExecute the initialization program. **What is the sum of all values left in memory after it completes?** (Do not truncate the sum to 36 bits.)\n\n---",
+      "setup": "Problem description pending. Run `python3 tools/fetch_problems.py` to download local records.",
       "part1Synopsis": "",
-      "part2Synopsis": "For some reason, the sea port's computer system still can't communicate with your ferry's docking program. It must be using **version 2** of the decoder chip!\n\nA version 2 decoder chip doesn't modify the values being written at all.  Instead, it acts as a [memory address decoder](https://www.youtube.com/watch?v=PvfhANgLrm4). Immediately before a value is written to memory, each bit in the bitmask modifies the corresponding bit of the destination **memory address** in the following way:\n\n- If the bitmask bit is `0`, the corresponding memory address bit is **unchanged**.\n\n- If the bitmask bit is `1`, the corresponding memory address bit is **overwritten with `1`**.\n\n- If the bitmask bit is `X`, the corresponding memory address bit is **floating**.\n\nA **floating** bit is not connected to anything and instead fluctuates unpredictably. In practice, this means the floating bits will take on **all possible values**, potentially causing many memory addresses to be written all at once!\n\nFor example, consider the following program:\n\n```\nmask = 000000000000000000000000000000X1001X\nmem[42] = 100\nmask = 00000000000000000000000000000000X0XX\nmem[26] = 1\n\n```\n\nWhen this program goes to write to memory address `42`, it first applies the bitmask:\n\n```\naddress: 000000000000000000000000000000101010  (decimal 42)\nmask:    000000000000000000000000000000X1001X\nresult:  000000000000000000000000000000**X1**10**1X**\n\n```\n\nAfter applying the mask, four bits are overwritten, three of which are different, and two of which are **floating**. Floating bits take on every possible combination of values; with two floating bits, four actual memory addresses are written:\n\n```\n000000000000000000000000000000**0**1101**0**  (decimal 26)\n000000000000000000000000000000**0**1101**1**  (decimal 27)\n000000000000000000000000000000**1**1101**0**  (decimal 58)\n000000000000000000000000000000**1**1101**1**  (decimal 59)\n\n```\n\nNext, the program is about to write to memory address `26` with a different bitmask:\n\n```\naddress: 000000000000000000000000000000011010  (decimal 26)\nmask:    00000000000000000000000000000000X0XX\nresult:  00000000000000000000000000000001**X**0**XX**\n\n```\n\nThis results in an address with three floating bits, causing writes to **eight** memory addresses:\n\n```\n00000000000000000000000000000001**0**0**00**  (decimal 16)\n00000000000000000000000000000001**0**0**01**  (decimal 17)\n00000000000000000000000000000001**0**0**10**  (decimal 18)\n00000000000000000000000000000001**0**0**11**  (decimal 19)\n00000000000000000000000000000001**1**0**00**  (decimal 24)\n00000000000000000000000000000001**1**0**01**  (decimal 25)\n00000000000000000000000000000001**1**0**10**  (decimal 26)\n00000000000000000000000000000001**1**0**11**  (decimal 27)\n\n```\n\nThe entire 36-bit address space still begins initialized to the value 0 at every address, and you still need the sum of all values left in memory at the end of the program.  In this example, the sum is **`208`**.\n\nExecute the initialization program using an emulator for a version 2 decoder chip. **What is the sum of all values left in memory after it completes?**\n\n---\n\n## Your Accepted Answers\n- **Part 1:** `10050490168421`\n- **Part 2:** `2173858456958`",
+      "part2Synopsis": "",
       "ktPath": null,
-      "probPath": "problems/2020/day14.md",
+      "probPath": null,
       "aocUrl": "https://adventofcode.com/2020/day/14"
     },
     {
       "year": 2020,
       "day": 15,
       "dayPadded": "15",
-      "title": "Rambunctious Recitation",
+      "title": "Day 15",
       "status": "complete",
       "symbol": "\u2b50",
       "part1Complete": true,
       "part2Complete": true,
       "ktPart1": false,
       "ktPart2": false,
-      "setup": "You catch the airport shuttle and try to book a new flight to your vacation island. Due to the storm, all direct flights have been cancelled, but a route is available to get around the storm. You take it.\n\nWhile you wait for your flight, you decide to check in with the Elves back at the North Pole. They're playing a **memory game** and are ever so excited to explain the rules!\n\nIn this game, the players take turns saying **numbers**. They begin by taking turns reading from a list of **starting numbers** (your puzzle input). Then, each turn consists of considering the **most recently spoken number**:\n\n- If that was the **first** time the number has been spoken, the current player says **`0`**.\n\n- Otherwise, the number had been spoken before; the current player announces **how many turns apart** the number is from when it was previously spoken.\n\nSo, after the starting numbers, each turn results in that player speaking aloud either **`0`** (if the last number is new) or an **age** (if the last number is a repeat).\n\nFor example, suppose the starting numbers are `0,3,6`:\n\n- **Turn 1**: The `1`st number spoken is a starting number, **`0`**.\n\n- **Turn 2**: The `2`nd number spoken is a starting number, **`3`**.\n\n- **Turn 3**: The `3`rd number spoken is a starting number, **`6`**.\n\n- **Turn 4**: Now, consider the last number spoken, `6`. Since that was the first time the number had been spoken, the `4`th number spoken is **`0`**.\n\n- **Turn 5**: Next, again consider the last number spoken, `0`. Since it **had** been spoken before, the next number to speak is the difference between the turn number when it was last spoken (the previous turn, `4`) and the turn number of the time it was most recently spoken before then (turn `1`). Thus, the `5`th number spoken is `4 - 1`, **`3`**.\n\n- **Turn 6**: The last number spoken, `3` had also been spoken before, most recently on turns `5` and `2`. So, the `6`th number spoken is `5 - 2`, **`3`**.\n\n- **Turn 7**: Since `3` was just spoken twice in a row, and the last two turns are `1` turn apart, the `7`th number spoken is **`1`**.\n\n- **Turn 8**: Since `1` is new, the `8`th number spoken is **`0`**.\n\n- **Turn 9**: `0` was last spoken on turns `8` and `4`, so the `9`th number spoken is the difference between them, **`4`**.\n\n- **Turn 10**: `4` is new, so the `10`th number spoken is **`0`**.\n\n(The game ends when the Elves get sick of playing or dinner is ready, whichever comes first.)\n\nTheir question for you is: what will be the **`2020`th** number spoken? In the example above, the `2020`th number spoken will be `436`.\n\nHere are a few more examples:\n\n- Given the starting numbers `1,3,2`, the `2020`th number spoken is `1`.\n\n- Given the starting numbers `2,1,3`, the `2020`th number spoken is `10`.\n\n- Given the starting numbers `1,2,3`, the `2020`th number spoken is `27`.\n\n- Given the starting numbers `2,3,1`, the `2020`th number spoken is `78`.\n\n- Given the starting numbers `3,2,1`, the `2020`th number spoken is `438`.\n\n- Given the starting numbers `3,1,2`, the `2020`th number spoken is `1836`.\n\nGiven your starting numbers, **what will be the `2020`th number spoken?**\n\n---",
+      "setup": "Problem description pending. Run `python3 tools/fetch_problems.py` to download local records.",
       "part1Synopsis": "",
-      "part2Synopsis": "Impressed, the Elves issue you a challenge: determine the `30000000`th number spoken. For example, given the same starting numbers as above:\n\n- Given `0,3,6`, the `30000000`th number spoken is `175594`.\n\n- Given `1,3,2`, the `30000000`th number spoken is `2578`.\n\n- Given `2,1,3`, the `30000000`th number spoken is `3544142`.\n\n- Given `1,2,3`, the `30000000`th number spoken is `261214`.\n\n- Given `2,3,1`, the `30000000`th number spoken is `6895259`.\n\n- Given `3,2,1`, the `30000000`th number spoken is `18`.\n\n- Given `3,1,2`, the `30000000`th number spoken is `362`.\n\nGiven your starting numbers, **what will be the `30000000`th number spoken?**\n\n---\n\n## Your Accepted Answers\n- **Part 1:** `234`\n- **Part 2:** `8984`",
+      "part2Synopsis": "",
       "ktPath": null,
-      "probPath": "problems/2020/day15.md",
+      "probPath": null,
       "aocUrl": "https://adventofcode.com/2020/day/15"
     },
     {
       "year": 2020,
       "day": 16,
       "dayPadded": "16",
-      "title": "Ticket Translation",
+      "title": "Day 16",
       "status": "complete",
       "symbol": "\u2b50",
       "part1Complete": true,
       "part2Complete": true,
       "ktPart1": false,
       "ktPart2": false,
-      "setup": "As you're walking to yet another connecting flight, you realize that one of the legs of your re-routed trip coming up is on a high-speed train. However, the train ticket you were given is in a language you don't understand. You should probably figure out what it says before you get to the train station after the next flight.\n\nUnfortunately, you can't actually **read** the words on the ticket. You can, however, read the numbers, and so you figure out **the fields these tickets must have** and **the valid ranges** for values in those fields.\n\nYou collect the **rules for ticket fields**, the **numbers on your ticket**, and the **numbers on other nearby tickets** for the same train service (via the airport security cameras) together into a single document you can reference (your puzzle input).\n\nThe **rules for ticket fields** specify a list of fields that exist **somewhere** on the ticket and the **valid ranges of values** for each field. For example, a rule like `class: 1-3 or 5-7` means that one of the fields in every ticket is named `class` and can be any value in the ranges `1-3` or `5-7` (inclusive, such that `3` and `5` are both valid in this field, but `4` is not).\n\nEach ticket is represented by a single line of comma-separated values. The values are the numbers on the ticket in the order they appear; every ticket has the same format. For example, consider this ticket:\n\n```\n.--------------------------------------------------------.\n| ????: 101    ?????: 102   ??????????: 103     ???: 104 |\n|                                                        |\n| ??: 301  ??: 302             ???????: 303      ??????? |\n| ??: 401  ??: 402           ???? ????: 403    ????????? |\n'--------------------------------------------------------'\n\n```\n\nHere, `?` represents text in a language you don't understand. This ticket might be represented as `101,102,103,104,301,302,303,401,402,403`; of course, the actual train tickets you're looking at are **much** more complicated. In any case, you've extracted just the numbers in such a way that the first number is always the same specific field, the second number is always a different specific field, and so on - you just don't know what each position actually means!\n\nStart by determining which tickets are **completely invalid**; these are tickets that contain values which **aren't valid for any field**. Ignore **your ticket** for now.\n\nFor example, suppose you have the following notes:\n\n```\nclass: 1-3 or 5-7\nrow: 6-11 or 33-44\nseat: 13-40 or 45-50\n\nyour ticket:\n7,1,14\n\nnearby tickets:\n7,3,47\n40,**4**,50\n**55**,2,20\n38,6,**12**\n\n```\n\nIt doesn't matter which position corresponds to which field; you can identify invalid **nearby tickets** by considering only whether tickets contain **values that are not valid for any field**. In this example, the values on the first **nearby ticket** are all valid for at least one field. This is not true of the other three **nearby tickets**: the values `4`, `55`, and `12` are are not valid for any field. Adding together all of the invalid values produces your **ticket scanning error rate**: `4 + 55 + 12` = **`71`**.\n\nConsider the validity of the **nearby tickets** you scanned. **What is your ticket scanning error rate?**\n\n---",
+      "setup": "Problem description pending. Run `python3 tools/fetch_problems.py` to download local records.",
       "part1Synopsis": "",
-      "part2Synopsis": "Now that you've identified which tickets contain invalid values, **discard those tickets entirely**. Use the remaining valid tickets to determine which field is which.\n\nUsing the valid ranges for each field, determine what order the fields appear on the tickets. The order is consistent between all tickets: if `seat` is the third field, it is the third field on every ticket, including **your ticket**.\n\nFor example, suppose you have the following notes:\n\n```\nclass: 0-1 or 4-19\nrow: 0-5 or 8-19\nseat: 0-13 or 16-19\n\nyour ticket:\n11,12,13\n\nnearby tickets:\n3,9,18\n15,1,5\n5,14,9\n\n```\n\nBased on the **nearby tickets** in the above example, the first position must be `row`, the second position must be `class`, and the third position must be `seat`; you can conclude that in **your ticket**, `class` is `12`, `row` is `11`, and `seat` is `13`.\n\nOnce you work out which field is which, look for the six fields on **your ticket** that start with the word `departure`. **What do you get if you multiply those six values together?**\n\n---\n\n## Your Accepted Answers\n- **Part 1:** `25059`\n- **Part 2:** `3253972369789`",
+      "part2Synopsis": "",
       "ktPath": null,
-      "probPath": "problems/2020/day16.md",
+      "probPath": null,
       "aocUrl": "https://adventofcode.com/2020/day/16"
     },
     {
       "year": 2020,
       "day": 17,
       "dayPadded": "17",
-      "title": "Conway Cubes",
+      "title": "Day 17",
       "status": "complete",
       "symbol": "\u2b50",
       "part1Complete": true,
       "part2Complete": true,
       "ktPart1": false,
       "ktPart2": false,
-      "setup": "As your flight slowly drifts through the sky, the Elves at the Mythical Information Bureau at the North Pole contact you. They'd like some help debugging a malfunctioning experimental energy source aboard one of their super-secret imaging satellites.\n\nThe experimental energy source is based on cutting-edge technology: a set of Conway Cubes contained in a pocket dimension! When you hear it's having problems, you can't help but agree to take a look.\n\nThe pocket dimension contains an infinite 3-dimensional grid. At every integer 3-dimensional coordinate (`x,y,z`), there exists a single cube which is either **active** or **inactive**.\n\nIn the initial state of the pocket dimension, almost all cubes start **inactive**. The only exception to this is a small flat region of cubes (your puzzle input); the cubes in this region start in the specified **active** (`#`) or **inactive** (`.`) state.\n\nThe energy source then proceeds to boot up by executing six **cycles**.\n\nEach cube only ever considers its **neighbors**: any of the 26 other cubes where any of their coordinates differ by at most `1`. For example, given the cube at `x=1,y=2,z=3`, its neighbors include the cube at `x=2,y=2,z=2`, the cube at `x=0,y=2,z=3`, and so on.\n\nDuring a cycle, **all** cubes **simultaneously** change their state according to the following rules:\n\n- If a cube is **active** and **exactly `2` or `3`** of its neighbors are also active, the cube remains **active**. Otherwise, the cube becomes **inactive**.\n\n- If a cube is **inactive** but **exactly `3`** of its neighbors are active, the cube becomes **active**. Otherwise, the cube remains **inactive**.\n\nThe engineers responsible for this experimental energy source would like you to simulate the pocket dimension and determine what the configuration of cubes should be at the end of the six-cycle boot process.\n\nFor example, consider the following initial state:\n\n```\n.#.\n..#\n###\n\n```\n\nEven though the pocket dimension is 3-dimensional, this initial state represents a small 2-dimensional slice of it. (In particular, this initial state defines a 3x3x1 region of the 3-dimensional space.)\n\nSimulating a few cycles from this initial state produces the following configurations, where the result of each cycle is shown layer-by-layer at each given `z` coordinate (and the frame of view follows the active cells in each cycle):\n\n```\nBefore any cycles:\n\nz=0\n.#.\n..#\n###\n\nAfter 1 cycle:\n\nz=-1\n#..\n..#\n.#.\n\nz=0\n#.#\n.##\n.#.\n\nz=1\n#..\n..#\n.#.\n\nAfter 2 cycles:\n\nz=-2\n.....\n.....\n..#..\n.....\n.....\n\nz=-1\n..#..\n.#..#\n....#\n.#...\n.....\n\nz=0\n##...\n##...\n#....\n....#\n.###.\n\nz=1\n..#..\n.#..#\n....#\n.#...\n.....\n\nz=2\n.....\n.....\n..#..\n.....\n.....\n\nAfter 3 cycles:\n\nz=-2\n.......\n.......\n..##...\n..###..\n.......\n.......\n.......\n\nz=-1\n..#....\n...#...\n#......\n.....##\n.#...#.\n..#.#..\n...#...\n\nz=0\n...#...\n.......\n#......\n.......\n.....##\n.##.#..\n...#...\n\nz=1\n..#....\n...#...\n#......\n.....##\n.#...#.\n..#.#..\n...#...\n\nz=2\n.......\n.......\n..##...\n..###..\n.......\n.......\n.......\n\n```\n\nAfter the full six-cycle boot process completes, **`112`** cubes are left in the **active** state.\n\nStarting with your given initial configuration, simulate six cycles. **How many cubes are left in the active state after the sixth cycle?**\n\n---",
+      "setup": "Problem description pending. Run `python3 tools/fetch_problems.py` to download local records.",
       "part1Synopsis": "",
-      "part2Synopsis": "For some reason, your simulated results don't match what the experimental energy source engineers expected. Apparently, the pocket dimension actually has **four spatial dimensions**, not three.\n\nThe pocket dimension contains an infinite 4-dimensional grid. At every integer 4-dimensional coordinate (`x,y,z,w`), there exists a single cube (really, a **hypercube**) which is still either **active** or **inactive**.\n\nEach cube only ever considers its **neighbors**: any of the 80 other cubes where any of their coordinates differ by at most `1`. For example, given the cube at `x=1,y=2,z=3,w=4`, its neighbors include the cube at `x=2,y=2,z=3,w=3`, the cube at `x=0,y=2,z=3,w=4`, and so on.\n\nThe initial state of the pocket dimension still consists of a small flat region of cubes. Furthermore, the same rules for cycle updating still apply: during each cycle, consider the **number of active neighbors** of each cube.\n\nFor example, consider the same initial state as in the example above. Even though the pocket dimension is 4-dimensional, this initial state represents a small 2-dimensional slice of it. (In particular, this initial state defines a 3x3x1x1 region of the 4-dimensional space.)\n\nSimulating a few cycles from this initial state produces the following configurations, where the result of each cycle is shown layer-by-layer at each given `z` and `w` coordinate:\n\n```\nBefore any cycles:\n\nz=0, w=0\n.#.\n..#\n###\n\nAfter 1 cycle:\n\nz=-1, w=-1\n#..\n..#\n.#.\n\nz=0, w=-1\n#..\n..#\n.#.\n\nz=1, w=-1\n#..\n..#\n.#.\n\nz=-1, w=0\n#..\n..#\n.#.\n\nz=0, w=0\n#.#\n.##\n.#.\n\nz=1, w=0\n#..\n..#\n.#.\n\nz=-1, w=1\n#..\n..#\n.#.\n\nz=0, w=1\n#..\n..#\n.#.\n\nz=1, w=1\n#..\n..#\n.#.\n\nAfter 2 cycles:\n\nz=-2, w=-2\n.....\n.....\n..#..\n.....\n.....\n\nz=-1, w=-2\n.....\n.....\n.....\n.....\n.....\n\nz=0, w=-2\n###..\n##.##\n#...#\n.#..#\n.###.\n\nz=1, w=-2\n.....\n.....\n.....\n.....\n.....\n\nz=2, w=-2\n.....\n.....\n..#..\n.....\n.....\n\nz=-2, w=-1\n.....\n.....\n.....\n.....\n.....\n\nz=-1, w=-1\n.....\n.....\n.....\n.....\n.....\n\nz=0, w=-1\n.....\n.....\n.....\n.....\n.....\n\nz=1, w=-1\n.....\n.....\n.....\n.....\n.....\n\nz=2, w=-1\n.....\n.....\n.....\n.....\n.....\n\nz=-2, w=0\n###..\n##.##\n#...#\n.#..#\n.###.\n\nz=-1, w=0\n.....\n.....\n.....\n.....\n.....\n\nz=0, w=0\n.....\n.....\n.....\n.....\n.....\n\nz=1, w=0\n.....\n.....\n.....\n.....\n.....\n\nz=2, w=0\n###..\n##.##\n#...#\n.#..#\n.###.\n\nz=-2, w=1\n.....\n.....\n.....\n.....\n.....\n\nz=-1, w=1\n.....\n.....\n.....\n.....\n.....\n\nz=0, w=1\n.....\n.....\n.....\n.....\n.....\n\nz=1, w=1\n.....\n.....\n.....\n.....\n.....\n\nz=2, w=1\n.....\n.....\n.....\n.....\n.....\n\nz=-2, w=2\n.....\n.....\n..#..\n.....\n.....\n\nz=-1, w=2\n.....\n.....\n.....\n.....\n.....\n\nz=0, w=2\n###..\n##.##\n#...#\n.#..#\n.###.\n\nz=1, w=2\n.....\n.....\n.....\n.....\n.....\n\nz=2, w=2\n.....\n.....\n..#..\n.....\n.....\n\n```\n\nAfter the full six-cycle boot process completes, **`848`** cubes are left in the **active** state.\n\nStarting with your given initial configuration, simulate six cycles in a 4-dimensional space. **How many cubes are left in the active state after the sixth cycle?**\n\n---\n\n## Your Accepted Answers\n- **Part 1:** `215`\n- **Part 2:** `1728`",
+      "part2Synopsis": "",
       "ktPath": null,
-      "probPath": "problems/2020/day17.md",
+      "probPath": null,
       "aocUrl": "https://adventofcode.com/2020/day/17"
     },
     {
       "year": 2020,
       "day": 18,
       "dayPadded": "18",
-      "title": "Operation Order",
+      "title": "Day 18",
       "status": "complete",
       "symbol": "\u2b50",
       "part1Complete": true,
       "part2Complete": true,
       "ktPart1": false,
       "ktPart2": false,
-      "setup": "As you look out the window and notice a heavily-forested continent slowly appear over the horizon, you are interrupted by the child sitting next to you. They're curious if you could help them with their math homework.\n\nUnfortunately, it seems like this \"math\" [follows different rules](https://www.youtube.com/watch?v=3QtRK7Y2pPU&t=15) than you remember.\n\nThe homework (your puzzle input) consists of a series of expressions that consist of addition (`+`), multiplication (`*`), and parentheses (`(...)`). Just like normal math, parentheses indicate that the expression inside must be evaluated before it can be used by the surrounding expression. Addition still finds the sum of the numbers on both sides of the operator, and multiplication still finds the product.\n\nHowever, the rules of **operator precedence** have changed. Rather than evaluating multiplication before addition, the operators have the **same precedence**, and are evaluated left-to-right regardless of the order in which they appear.\n\nFor example, the steps to evaluate the expression `1 + 2 * 3 + 4 * 5 + 6` are as follows:\n\n```\n**1 + 2** * 3 + 4 * 5 + 6\n  **3   * 3** + 4 * 5 + 6\n      **9   + 4** * 5 + 6\n         **13   * 5** + 6\n             **65   + 6**\n                 **71**\n\n```\n\nParentheses can override this order; for example, here is what happens if parentheses are added to form `1 + (2 * 3) + (4 * (5 + 6))`:\n\n```\n1 + **(2 * 3)** + (4 * (5 + 6))\n**1 +    6**    + (4 * (5 + 6))\n     7      + (4 * **(5 + 6)**)\n     7      + **(4 *   11   )**\n     **7      +     44**\n            **51**\n\n```\n\nHere are a few more examples:\n\n- `2 * 3 + (4 * 5)` becomes **`26`**.\n\n- `5 + (8 * 3 + 9 + 3 * 4 * 3)` becomes **`437`**.\n\n- `5 * 9 * (7 * 3 * 3 + 9 * 3 + (8 + 6 * 4))` becomes **`12240`**.\n\n- `((2 + 4 * 9) * (6 + 9 * 8 + 6) + 6) + 2 + 4 * 2` becomes **`13632`**.\n\nBefore you can help with the homework, you need to understand it yourself. **Evaluate the expression on each line of the homework; what is the sum of the resulting values?**\n\n---",
+      "setup": "Problem description pending. Run `python3 tools/fetch_problems.py` to download local records.",
       "part1Synopsis": "",
-      "part2Synopsis": "You manage to answer the child's questions and they finish part 1 of their homework, but get stuck when they reach the next section: **advanced** math.\n\nNow, addition and multiplication have **different** precedence levels, but they're not the ones you're familiar with. Instead, addition is evaluated **before** multiplication.\n\nFor example, the steps to evaluate the expression `1 + 2 * 3 + 4 * 5 + 6` are now as follows:\n\n```\n**1 + 2** * 3 + 4 * 5 + 6\n  3   * **3 + 4** * 5 + 6\n  3   *   7   * **5 + 6**\n  **3   *   7**   *  11\n     **21       *  11**\n         **231**\n\n```\n\nHere are the other examples from above:\n\n- `1 + (2 * 3) + (4 * (5 + 6))` still becomes **`51`**.\n\n- `2 * 3 + (4 * 5)` becomes **`46`**.\n\n- `5 + (8 * 3 + 9 + 3 * 4 * 3)` becomes **`1445`**.\n\n- `5 * 9 * (7 * 3 * 3 + 9 * 3 + (8 + 6 * 4))` becomes **`669060`**.\n\n- `((2 + 4 * 9) * (6 + 9 * 8 + 6) + 6) + 2 + 4 * 2` becomes **`23340`**.\n\n**What do you get if you add up the results of evaluating the homework problems using these new rules?**\n\n---\n\n## Your Accepted Answers\n- **Part 1:** `24650385570008`\n- **Part 2:** `158183007916215`",
+      "part2Synopsis": "",
       "ktPath": null,
-      "probPath": "problems/2020/day18.md",
+      "probPath": null,
       "aocUrl": "https://adventofcode.com/2020/day/18"
     },
     {
       "year": 2020,
       "day": 19,
       "dayPadded": "19",
-      "title": "Monster Messages",
+      "title": "Day 19",
       "status": "complete",
       "symbol": "\u2b50",
       "part1Complete": true,
       "part2Complete": true,
       "ktPart1": false,
       "ktPart2": false,
-      "setup": "You land in an airport surrounded by dense forest. As you walk to your high-speed train, the Elves at the Mythical Information Bureau contact you again. They think their satellite has collected an image of a **sea monster**! Unfortunately, the connection to the satellite is having problems, and many of the messages sent back from the satellite have been corrupted.\n\nThey sent you a list of **the rules valid messages should obey** and a list of **received messages** they've collected so far (your puzzle input).\n\nThe **rules for valid messages** (the top part of your puzzle input) are numbered and build upon each other. For example:\n\n```\n0: 1 2\n1: \"a\"\n2: 1 3 | 3 1\n3: \"b\"\n\n```\n\nSome rules, like `3: \"b\"`, simply match a single character (in this case, `b`).\n\nThe remaining rules list the sub-rules that must be followed; for example, the rule `0: 1 2` means that to match rule `0`, the text being checked must match rule `1`, and the text after the part that matched rule `1` must then match rule `2`.\n\nSome of the rules have multiple lists of sub-rules separated by a pipe (`|`). This means that **at least one** list of sub-rules must match. (The ones that match might be different each time the rule is encountered.) For example, the rule `2: 1 3 | 3 1` means that to match rule `2`, the text being checked must match rule `1` followed by rule `3` **or** it must match rule `3` followed by rule `1`.\n\nFortunately, there are no loops in the rules, so the list of possible matches will be finite. Since rule `1` matches `a` and rule `3` matches `b`, rule `2` matches either `ab` or `ba`. Therefore, rule `0` matches `aab` or `aba`.\n\nHere's a more interesting example:\n\n```\n0: 4 1 5\n1: 2 3 | 3 2\n2: 4 4 | 5 5\n3: 4 5 | 5 4\n4: \"a\"\n5: \"b\"\n\n```\n\nHere, because rule `4` matches `a` and rule `5` matches `b`, rule `2` matches two letters that are the same (`aa` or `bb`), and rule `3` matches two letters that are different (`ab` or `ba`).\n\nSince rule `1` matches rules `2` and `3` once each in either order, it must match two pairs of letters, one pair with matching letters and one pair with different letters. This leaves eight possibilities: `aaab`, `aaba`, `bbab`, `bbba`, `abaa`, `abbb`, `baaa`, or `babb`.\n\nRule `0`, therefore, matches `a` (rule `4`), then any of the eight options from rule `1`, then `b` (rule `5`): `aaaabb`, `aaabab`, `abbabb`, `abbbab`, `aabaab`, `aabbbb`, `abaaab`, or `ababbb`.\n\nThe **received messages** (the bottom part of your puzzle input) need to be checked against the rules so you can determine which are valid and which are corrupted. Including the rules and the messages together, this might look like:\n\n```\n0: 4 1 5\n1: 2 3 | 3 2\n2: 4 4 | 5 5\n3: 4 5 | 5 4\n4: \"a\"\n5: \"b\"\n\nababbb\nbababa\nabbbab\naaabbb\naaaabbb\n\n```\n\nYour goal is to determine **the number of messages that completely match rule `0`**. In the above example, `ababbb` and `abbbab` match, but `bababa`, `aaabbb`, and `aaaabbb` do not, producing the answer **`2`**. The whole message must match all of rule `0`; there can't be extra unmatched characters in the message. (For example, `aaaabbb` might appear to match rule `0` above, but it has an extra unmatched `b` on the end.)\n\n**How many messages completely match rule `0`?**\n\n---",
+      "setup": "Problem description pending. Run `python3 tools/fetch_problems.py` to download local records.",
       "part1Synopsis": "",
-      "part2Synopsis": "As you look over the list of messages, you realize your matching rules aren't quite right. To fix them, completely replace rules `8: 42` and `11: 42 31` with the following:\n\n```\n8: 42 | 42 8\n11: 42 31 | 42 11 31\n\n```\n\nThis small change has a big impact: now, the rules **do** contain loops, and the list of messages they could hypothetically match is infinite. You'll need to determine how these changes affect which messages are valid.\n\nFortunately, many of the rules are unaffected by this change; it might help to start by looking at which rules always match the same set of values and how **those** rules (especially rules `42` and `31`) are used by the new versions of rules `8` and `11`.\n\n(Remember, **you only need to handle the rules you have**; building a solution that could handle any hypothetical combination of rules would be [significantly more difficult](https://en.wikipedia.org/wiki/Formal_grammar).)\n\nFor example:\n\n```\n42: 9 14 | 10 1\n9: 14 27 | 1 26\n10: 23 14 | 28 1\n1: \"a\"\n11: 42 31\n5: 1 14 | 15 1\n19: 14 1 | 14 14\n12: 24 14 | 19 1\n16: 15 1 | 14 14\n31: 14 17 | 1 13\n6: 14 14 | 1 14\n2: 1 24 | 14 4\n0: 8 11\n13: 14 3 | 1 12\n15: 1 | 14\n17: 14 2 | 1 7\n23: 25 1 | 22 14\n28: 16 1\n4: 1 1\n20: 14 14 | 1 15\n3: 5 14 | 16 1\n27: 1 6 | 14 18\n14: \"b\"\n21: 14 1 | 1 14\n25: 1 1 | 1 14\n22: 14 14\n8: 42\n26: 14 22 | 1 20\n18: 15 15\n7: 14 5 | 1 21\n24: 14 1\n\nabbbbbabbbaaaababbaabbbbabababbbabbbbbbabaaaa\nbbabbbbaabaabba\nbabbbbaabbbbbabbbbbbaabaaabaaa\naaabbbbbbaaaabaababaabababbabaaabbababababaaa\nbbbbbbbaaaabbbbaaabbabaaa\nbbbababbbbaaaaaaaabbababaaababaabab\nababaaaaaabaaab\nababaaaaabbbaba\nbaabbaaaabbaaaababbaababb\nabbbbabbbbaaaababbbbbbaaaababb\naaaaabbaabaaaaababaa\naaaabbaaaabbaaa\naaaabbaabbaaaaaaabbbabbbaaabbaabaaa\nbabaaabbbaaabaababbaabababaaab\naabbbbbaabbbaaaaaabbbbbababaaaaabbaaabba\n\n```\n\nWithout updating rules `8` and `11`, these rules only match three messages: `bbabbbbaabaabba`, `ababaaaaaabaaab`, and `ababaaaaabbbaba`.\n\nHowever, after updating rules `8` and `11`, a total of **`12`** messages match:\n\n- `bbabbbbaabaabba`\n\n- `babbbbaabbbbbabbbbbbaabaaabaaa`\n\n- `aaabbbbbbaaaabaababaabababbabaaabbababababaaa`\n\n- `bbbbbbbaaaabbbbaaabbabaaa`\n\n- `bbbababbbbaaaaaaaabbababaaababaabab`\n\n- `ababaaaaaabaaab`\n\n- `ababaaaaabbbaba`\n\n- `baabbaaaabbaaaababbaababb`\n\n- `abbbbabbbbaaaababbbbbbaaaababb`\n\n- `aaaaabbaabaaaaababaa`\n\n- `aaaabbaabbaaaaaaabbbabbbaaabbaabaaa`\n\n- `aabbbbbaabbbaaaaaabbbbbababaaaaabbaaabba`\n\n**After updating rules `8` and `11`, how many messages completely match rule `0`?**\n\n---\n\n## Your Accepted Answers\n- **Part 1:** `226`\n- **Part 2:** `355`",
+      "part2Synopsis": "",
       "ktPath": null,
-      "probPath": "problems/2020/day19.md",
+      "probPath": null,
       "aocUrl": "https://adventofcode.com/2020/day/19"
     },
     {
       "year": 2020,
       "day": 20,
       "dayPadded": "20",
-      "title": "Jurassic Jigsaw",
+      "title": "Day 20",
       "status": "complete",
       "symbol": "\u2b50",
       "part1Complete": true,
       "part2Complete": true,
       "ktPart1": false,
       "ktPart2": false,
-      "setup": "The high-speed train leaves the forest and quickly carries you south. You can even see a desert in the distance! Since you have some spare time, you might as well see if there was anything interesting in the image the Mythical Information Bureau satellite captured.\n\nAfter decoding the satellite messages, you discover that the data actually contains many small images created by the satellite's **camera array**. The camera array consists of many cameras; rather than produce a single square image, they produce many smaller square image **tiles** that need to be **reassembled back into a single image**.\n\nEach camera in the camera array returns a single monochrome **image tile** with a random unique **ID number**.  The tiles (your puzzle input) arrived in a random order.\n\nWorse yet, the camera array appears to be malfunctioning: each image tile has been **rotated and flipped to a random orientation**. Your first task is to reassemble the original image by orienting the tiles so they fit together.\n\nTo show how the tiles should be reassembled, each tile's image data includes a border that should line up exactly with its adjacent tiles. All tiles have this border, and the border lines up exactly when the tiles are both oriented correctly. Tiles at the edge of the image also have this border, but the outermost edges won't line up with any other tiles.\n\nFor example, suppose you have the following nine tiles:\n\n```\nTile 2311:\n..##.#..#.\n##..#.....\n#...##..#.\n####.#...#\n##.##.###.\n##...#.###\n.#.#.#..##\n..#....#..\n###...#.#.\n..###..###\n\nTile 1951:\n#.##...##.\n#.####...#\n.....#..##\n#...######\n.##.#....#\n.###.#####\n###.##.##.\n.###....#.\n..#.#..#.#\n#...##.#..\n\nTile 1171:\n####...##.\n#..##.#..#\n##.#..#.#.\n.###.####.\n..###.####\n.##....##.\n.#...####.\n#.##.####.\n####..#...\n.....##...\n\nTile 1427:\n###.##.#..\n.#..#.##..\n.#.##.#..#\n#.#.#.##.#\n....#...##\n...##..##.\n...#.#####\n.#.####.#.\n..#..###.#\n..##.#..#.\n\nTile 1489:\n##.#.#....\n..##...#..\n.##..##...\n..#...#...\n#####...#.\n#..#.#.#.#\n...#.#.#..\n##.#...##.\n..##.##.##\n###.##.#..\n\nTile 2473:\n#....####.\n#..#.##...\n#.##..#...\n######.#.#\n.#...#.#.#\n.#########\n.###.#..#.\n########.#\n##...##.#.\n..###.#.#.\n\nTile 2971:\n..#.#....#\n#...###...\n#.#.###...\n##.##..#..\n.#####..##\n.#..####.#\n#..#.#..#.\n..####.###\n..#.#.###.\n...#.#.#.#\n\nTile 2729:\n...#.#.#.#\n####.#....\n..#.#.....\n....#..#.#\n.##..##.#.\n.#.####...\n####.#.#..\n##.####...\n##..#.##..\n#.##...##.\n\nTile 3079:\n#.#.#####.\n.#..######\n..#.......\n######....\n####.#..#.\n.#...#.##.\n#.#####.##\n..#.###...\n..#.......\n..#.###...\n\n```\n\nBy rotating, flipping, and rearranging them, you can find a square arrangement that causes all adjacent borders to line up:\n\n```\n#...##.#.. ..###..### #.#.#####.\n..#.#..#.# ###...#.#. .#..######\n.###....#. ..#....#.. ..#.......\n###.##.##. .#.#.#..## ######....\n.###.##### ##...#.### ####.#..#.\n.##.#....# ##.##.###. .#...#.##.\n#...###### ####.#...# #.#####.##\n.....#..## #...##..#. ..#.###...\n#.####...# ##..#..... ..#.......\n#.##...##. ..##.#..#. ..#.###...\n\n#.##...##. ..##.#..#. ..#.###...\n##..#.##.. ..#..###.# ##.##....#\n##.####... .#.####.#. ..#.###..#\n####.#.#.. ...#.##### ###.#..###\n.#.####... ...##..##. .######.##\n.##..##.#. ....#...## #.#.#.#...\n....#..#.# #.#.#.##.# #.###.###.\n..#.#..... .#.##.#..# #.###.##..\n####.#.... .#..#.##.. .######...\n...#.#.#.# ###.##.#.. .##...####\n\n...#.#.#.# ###.##.#.. .##...####\n..#.#.###. ..##.##.## #..#.##..#\n..####.### ##.#...##. .#.#..#.##\n#..#.#..#. ...#.#.#.. .####.###.\n.#..####.# #..#.#.#.# ####.###..\n.#####..## #####...#. .##....##.\n##.##..#.. ..#...#... .####...#.\n#.#.###... .##..##... .####.##.#\n#...###... ..##...#.. ...#..####\n..#.#....# ##.#.#.... ...##.....\n\n```\n\nFor reference, the IDs of the above tiles are:\n\n```\n**1951**    2311    **3079**\n2729    1427    2473\n**2971**    1489    **1171**\n\n```\n\nTo check that you've assembled the image correctly, multiply the IDs of the four corner tiles together. If you do this with the assembled tiles from the example above, you get `1951 * 3079 * 2971 * 1171` = **`20899048083289`**.\n\nAssemble the tiles into an image. **What do you get if you multiply together the IDs of the four corner tiles?**\n\n---",
+      "setup": "Problem description pending. Run `python3 tools/fetch_problems.py` to download local records.",
       "part1Synopsis": "",
-      "part2Synopsis": "Now, you're ready to **check the image for sea monsters**.\n\nThe borders of each tile are not part of the actual image; start by removing them.\n\nIn the example above, the tiles become:\n\n```\n.#.#..#. ##...#.# #..#####\n###....# .#....#. .#......\n##.##.## #.#.#..# #####...\n###.#### #...#.## ###.#..#\n##.#.... #.##.### #...#.##\n...##### ###.#... .#####.#\n....#..# ...##..# .#.###..\n.####... #..#.... .#......\n\n#..#.##. .#..###. #.##....\n#.####.. #.####.# .#.###..\n###.#.#. ..#.#### ##.#..##\n#.####.. ..##..## ######.#\n##..##.# ...#...# .#.#.#..\n...#..#. .#.#.##. .###.###\n.#.#.... #.##.#.. .###.##.\n###.#... #..#.##. ######..\n\n.#.#.### .##.##.# ..#.##..\n.####.## #.#...## #.#..#.#\n..#.#..# ..#.#.#. ####.###\n#..####. ..#.#.#. ###.###.\n#####..# ####...# ##....##\n#.##..#. .#...#.. ####...#\n.#.###.. ##..##.. ####.##.\n...###.. .##...#. ..#..###\n\n```\n\nRemove the gaps to form the actual image:\n\n```\n.#.#..#.##...#.##..#####\n###....#.#....#..#......\n##.##.###.#.#..######...\n###.#####...#.#####.#..#\n##.#....#.##.####...#.##\n...########.#....#####.#\n....#..#...##..#.#.###..\n.####...#..#.....#......\n#..#.##..#..###.#.##....\n#.####..#.####.#.#.###..\n###.#.#...#.######.#..##\n#.####....##..########.#\n##..##.#...#...#.#.#.#..\n...#..#..#.#.##..###.###\n.#.#....#.##.#...###.##.\n###.#...#..#.##.######..\n.#.#.###.##.##.#..#.##..\n.####.###.#...###.#..#.#\n..#.#..#..#.#.#.####.###\n#..####...#.#.#.###.###.\n#####..#####...###....##\n#.##..#..#...#..####...#\n.#.###..##..##..####.##.\n...###...##...#...#..###\n\n```\n\nNow, you're ready to search for sea monsters! Because your image is monochrome, a sea monster will look like this:\n\n```\n                  # \n#    ##    ##    ###\n #  #  #  #  #  #   \n\n```\n\nWhen looking for this pattern in the image, **the spaces can be anything**; only the `#` need to match. Also, you might need to rotate or flip your image before it's oriented correctly to find sea monsters. In the above image, **after flipping and rotating it** to the appropriate orientation, there are **two** sea monsters (marked with `**O**`):\n\n```\n.####...#####..#...###..\n#####..#..#.#.####..#.#.\n.#.#...#.###...#.##.**O**#..\n#.**O**.##.**O****O**#.#.**O****O**.##.**O****O****O**##\n..#**O**.#**O**#.**O**##**O**..**O**.#**O**##.##\n...#.#..##.##...#..#..##\n#.##.#..#.#..#..##.#.#..\n.###.##.....#...###.#...\n#.####.#.#....##.#..#.#.\n##...#..#....#..#...####\n..#.##...###..#.#####..#\n....#.##.#.#####....#...\n..##.##.###.....#.##..#.\n#...#...###..####....##.\n.#.##...#.##.#.#.###...#\n#.###.#..####...##..#...\n#.###...#.##...#.##**O**###.\n.**O**##.#**O****O**.###**O****O**##..**O****O****O**##.\n..**O**#.**O**..**O**..**O**.#**O**##**O**##.###\n#.#..##.########..#..##.\n#.#####..#.#...##..#....\n#....##..#.#########..##\n#...#.....#..##...###.##\n#..###....##.#...##.##.#\n\n```\n\nDetermine how rough the waters are in the sea monsters' habitat by counting the number of `#` that are **not** part of a sea monster. In the above example, the habitat's water roughness is **`273`**.\n\n**How many `#` are not part of a sea monster?**\n\n---\n\n## Your Accepted Answers\n- **Part 1:** `5966506063747`\n- **Part 2:** `1714`",
+      "part2Synopsis": "",
       "ktPath": null,
-      "probPath": "problems/2020/day20.md",
+      "probPath": null,
       "aocUrl": "https://adventofcode.com/2020/day/20"
     },
     {
       "year": 2020,
       "day": 21,
       "dayPadded": "21",
-      "title": "Allergen Assessment",
+      "title": "Day 21",
       "status": "complete",
       "symbol": "\u2b50",
       "part1Complete": true,
       "part2Complete": true,
       "ktPart1": false,
       "ktPart2": false,
-      "setup": "You reach the train's last stop and the closest you can get to your vacation island without getting wet. There aren't even any boats here, but nothing can stop you now: you build a raft. You just need a few days' worth of food for your journey.\n\nYou don't speak the local language, so you can't read any ingredients lists. However, sometimes, allergens are listed in a language you **do** understand. You should be able to use this information to determine which ingredient contains which allergen and work out which foods are safe to take with you on your trip.\n\nYou start by compiling a list of foods (your puzzle input), one food per line. Each line includes that food's **ingredients list** followed by some or all of the allergens the food contains.\n\nEach allergen is found in exactly one ingredient. Each ingredient contains zero or one allergen. **Allergens aren't always marked**; when they're listed (as in `(contains nuts, shellfish)` after an ingredients list), the ingredient that contains each listed allergen will be **somewhere in the corresponding ingredients list**. However, even if an allergen isn't listed, the ingredient that contains that allergen could still be present: maybe they forgot to label it, or maybe it was labeled in a language you don't know.\n\nFor example, consider the following list of foods:\n\n```\nmxmxvkd kfcds sqjhc nhms (contains dairy, fish)\ntrh fvjkl sbzzf mxmxvkd (contains dairy)\nsqjhc fvjkl (contains soy)\nsqjhc mxmxvkd sbzzf (contains fish)\n\n```\n\nThe first food in the list has four ingredients (written in a language you don't understand): `mxmxvkd`, `kfcds`, `sqjhc`, and `nhms`. While the food might contain other allergens, a few allergens the food definitely contains are listed afterward: `dairy` and `fish`.\n\nThe first step is to determine which ingredients **can't possibly** contain any of the allergens in any food in your list. In the above example, none of the ingredients `kfcds`, `nhms`, `sbzzf`, or `trh` can contain an allergen. Counting the number of times any of these ingredients appear in any ingredients list produces **`5`**: they all appear once each except `sbzzf`, which appears twice.\n\nDetermine which ingredients cannot possibly contain any of the allergens in your list. **How many times do any of those ingredients appear?**\n\n---",
+      "setup": "Problem description pending. Run `python3 tools/fetch_problems.py` to download local records.",
       "part1Synopsis": "",
-      "part2Synopsis": "Now that you've isolated the inert ingredients, you should have enough information to figure out which ingredient contains which allergen.\n\nIn the above example:\n\n- `mxmxvkd` contains `dairy`.\n\n- `sqjhc` contains `fish`.\n\n- `fvjkl` contains `soy`.\n\nArrange the ingredients **alphabetically by their allergen** and separate them by commas to produce your **canonical dangerous ingredient list**. (There should **not be any spaces** in your canonical dangerous ingredient list.) In the above example, this would be **`mxmxvkd,sqjhc,fvjkl`**.\n\nTime to stock your raft with supplies. **What is your canonical dangerous ingredient list?**\n\n---\n\n## Your Accepted Answers\n- **Part 1:** `2595`\n- **Part 2:** `thvm,jmdg,qrsczjv,hlmvqh,zmb,mrfxh,ckqq,zrgzf`",
+      "part2Synopsis": "",
       "ktPath": null,
-      "probPath": "problems/2020/day21.md",
+      "probPath": null,
       "aocUrl": "https://adventofcode.com/2020/day/21"
     },
     {
       "year": 2020,
       "day": 22,
       "dayPadded": "22",
-      "title": "Crab Combat",
+      "title": "Day 22",
       "status": "complete",
       "symbol": "\u2b50",
       "part1Complete": true,
       "part2Complete": true,
       "ktPart1": false,
       "ktPart2": false,
-      "setup": "It only takes a few hours of sailing the ocean on a raft for boredom to sink in. Fortunately, you brought a small deck of [space cards](/2019/day/22)! You'd like to play a game of **Combat**, and there's even an opponent available: a small crab that climbed aboard your raft before you left.\n\nFortunately, it doesn't take long to teach the crab the rules.\n\nBefore the game starts, split the cards so each player has their own deck (your puzzle input). Then, the game consists of a series of **rounds**: both players draw their top card, and the player with the higher-valued card wins the round. The winner keeps both cards, placing them on the bottom of their own deck so that the winner's card is above the other card. If this causes a player to have all of the cards, they win, and the game ends.\n\nFor example, consider the following starting decks:\n\n```\nPlayer 1:\n9\n2\n6\n3\n1\n\nPlayer 2:\n5\n8\n4\n7\n10\n\n```\n\nThis arrangement means that player 1's deck contains 5 cards, with `9` on top and `1` on the bottom; player 2's deck also contains 5 cards, with `5` on top and `10` on the bottom.\n\nThe first round begins with both players drawing the top card of their decks: `9` and `5`. Player 1 has the higher card, so both cards move to the bottom of player 1's deck such that `9` is above `5`. In total, it takes 29 rounds before a player has all of the cards:\n\n```\n-- Round 1 --\nPlayer 1's deck: 9, 2, 6, 3, 1\nPlayer 2's deck: 5, 8, 4, 7, 10\nPlayer 1 plays: 9\nPlayer 2 plays: 5\nPlayer 1 wins the round!\n\n-- Round 2 --\nPlayer 1's deck: 2, 6, 3, 1, 9, 5\nPlayer 2's deck: 8, 4, 7, 10\nPlayer 1 plays: 2\nPlayer 2 plays: 8\nPlayer 2 wins the round!\n\n-- Round 3 --\nPlayer 1's deck: 6, 3, 1, 9, 5\nPlayer 2's deck: 4, 7, 10, 8, 2\nPlayer 1 plays: 6\nPlayer 2 plays: 4\nPlayer 1 wins the round!\n\n-- Round 4 --\nPlayer 1's deck: 3, 1, 9, 5, 6, 4\nPlayer 2's deck: 7, 10, 8, 2\nPlayer 1 plays: 3\nPlayer 2 plays: 7\nPlayer 2 wins the round!\n\n-- Round 5 --\nPlayer 1's deck: 1, 9, 5, 6, 4\nPlayer 2's deck: 10, 8, 2, 7, 3\nPlayer 1 plays: 1\nPlayer 2 plays: 10\nPlayer 2 wins the round!\n\n...several more rounds pass...\n\n-- Round 27 --\nPlayer 1's deck: 5, 4, 1\nPlayer 2's deck: 8, 9, 7, 3, 2, 10, 6\nPlayer 1 plays: 5\nPlayer 2 plays: 8\nPlayer 2 wins the round!\n\n-- Round 28 --\nPlayer 1's deck: 4, 1\nPlayer 2's deck: 9, 7, 3, 2, 10, 6, 8, 5\nPlayer 1 plays: 4\nPlayer 2 plays: 9\nPlayer 2 wins the round!\n\n-- Round 29 --\nPlayer 1's deck: 1\nPlayer 2's deck: 7, 3, 2, 10, 6, 8, 5, 9, 4\nPlayer 1 plays: 1\nPlayer 2 plays: 7\nPlayer 2 wins the round!\n\n== Post-game results ==\nPlayer 1's deck: \nPlayer 2's deck: 3, 2, 10, 6, 8, 5, 9, 4, 7, 1\n\n```\n\nOnce the game ends, you can calculate the winning player's **score**. The bottom card in their deck is worth the value of the card multiplied by 1, the second-from-the-bottom card is worth the value of the card multiplied by 2, and so on. With 10 cards, the top card is worth the value on the card multiplied by 10. In this example, the winning player's score is:\n\n```\n   3 * 10\n+  2 *  9\n+ 10 *  8\n+  6 *  7\n+  8 *  6\n+  5 *  5\n+  9 *  4\n+  4 *  3\n+  7 *  2\n+  1 *  1\n= 306\n\n```\n\nSo, once the game ends, the winning player's score is **`306`**.\n\nPlay the small crab in a game of Combat using the two decks you just dealt. **What is the winning player's score?**\n\n---",
+      "setup": "Problem description pending. Run `python3 tools/fetch_problems.py` to download local records.",
       "part1Synopsis": "",
-      "part2Synopsis": "You lost to the small crab! Fortunately, crabs aren't very good at recursion. To defend your honor as a Raft Captain, you challenge the small crab to a game of **Recursive Combat**.\n\nRecursive Combat still starts by splitting the cards into two decks (you offer to play with the same starting decks as before - it's only fair). Then, the game consists of a series of **rounds** with a few changes:\n\n- Before either player deals a card, if there was a previous round in this game that had exactly the same cards in the same order in the same players' decks, the **game** instantly ends in a win for player 1. Previous rounds from other games are not considered. (This prevents infinite games of Recursive Combat, which everyone agrees is a bad idea.)\n\n- Otherwise, this round's cards must be in a new configuration; the players begin the round by each drawing the top card of their deck as normal.\n\n- If both players have at least as many cards remaining in their deck as the value of the card they just drew, the winner of the round is determined by playing a new game of Recursive Combat (see below).\n\n- Otherwise, at least one player must not have enough cards left in their deck to recurse; the winner of the round is the player with the higher-value card.\n\nAs in regular Combat, the winner of the round (even if they won the round by winning a sub-game) takes the two cards dealt at the beginning of the round and places them on the bottom of their own deck (again so that the winner's card is above the other card). Note that the winner's card might be **the lower-valued of the two cards** if they won the round due to winning a sub-game. If collecting cards by winning the round causes a player to have all of the cards, they win, and the game ends.\n\nHere is an example of a small game that would loop forever without the infinite game prevention rule:\n\n```\nPlayer 1:\n43\n19\n\nPlayer 2:\n2\n29\n14\n\n```\n\nDuring a round of Recursive Combat, if both players have at least as many cards in their own decks as the number on the card they just dealt, the winner of the round is determined by recursing into a sub-game of Recursive Combat. (For example, if player 1 draws the `3` card, and player 2 draws the `7` card, this would occur if player 1 has at least 3 cards left and player 2 has at least 7 cards left, not counting the `3` and `7` cards that were drawn.)\n\nTo play a sub-game of Recursive Combat, each player creates a new deck by making a **copy** of the next cards in their deck (the quantity of cards copied is equal to the number on the card they drew to trigger the sub-game). During this sub-game, the game that triggered it is on hold and completely unaffected; no cards are removed from players' decks to form the sub-game. (For example, if player 1 drew the `3` card, their deck in the sub-game would be **copies** of the next three cards in their deck.)\n\nHere is a complete example of gameplay, where `Game 1` is the primary game of Recursive Combat:\n\n```\n=== Game 1 ===\n\n-- Round 1 (Game 1) --\nPlayer 1's deck: 9, 2, 6, 3, 1\nPlayer 2's deck: 5, 8, 4, 7, 10\nPlayer 1 plays: 9\nPlayer 2 plays: 5\nPlayer 1 wins round 1 of game 1!\n\n-- Round 2 (Game 1) --\nPlayer 1's deck: 2, 6, 3, 1, 9, 5\nPlayer 2's deck: 8, 4, 7, 10\nPlayer 1 plays: 2\nPlayer 2 plays: 8\nPlayer 2 wins round 2 of game 1!\n\n-- Round 3 (Game 1) --\nPlayer 1's deck: 6, 3, 1, 9, 5\nPlayer 2's deck: 4, 7, 10, 8, 2\nPlayer 1 plays: 6\nPlayer 2 plays: 4\nPlayer 1 wins round 3 of game 1!\n\n-- Round 4 (Game 1) --\nPlayer 1's deck: 3, 1, 9, 5, 6, 4\nPlayer 2's deck: 7, 10, 8, 2\nPlayer 1 plays: 3\nPlayer 2 plays: 7\nPlayer 2 wins round 4 of game 1!\n\n-- Round 5 (Game 1) --\nPlayer 1's deck: 1, 9, 5, 6, 4\nPlayer 2's deck: 10, 8, 2, 7, 3\nPlayer 1 plays: 1\nPlayer 2 plays: 10\nPlayer 2 wins round 5 of game 1!\n\n-- Round 6 (Game 1) --\nPlayer 1's deck: 9, 5, 6, 4\nPlayer 2's deck: 8, 2, 7, 3, 10, 1\nPlayer 1 plays: 9\nPlayer 2 plays: 8\nPlayer 1 wins round 6 of game 1!\n\n-- Round 7 (Game 1) --\nPlayer 1's deck: 5, 6, 4, 9, 8\nPlayer 2's deck: 2, 7, 3, 10, 1\nPlayer 1 plays: 5\nPlayer 2 plays: 2\nPlayer 1 wins round 7 of game 1!\n\n-- Round 8 (Game 1) --\nPlayer 1's deck: 6, 4, 9, 8, 5, 2\nPlayer 2's deck: 7, 3, 10, 1\nPlayer 1 plays: 6\nPlayer 2 plays: 7\nPlayer 2 wins round 8 of game 1!\n\n-- Round 9 (Game 1) --\nPlayer 1's deck: 4, 9, 8, 5, 2\nPlayer 2's deck: 3, 10, 1, 7, 6\nPlayer 1 plays: 4\nPlayer 2 plays: 3\nPlaying a sub-game to determine the winner...\n\n=== Game 2 ===\n\n-- Round 1 (Game 2) --\nPlayer 1's deck: 9, 8, 5, 2\nPlayer 2's deck: 10, 1, 7\nPlayer 1 plays: 9\nPlayer 2 plays: 10\nPlayer 2 wins round 1 of game 2!\n\n-- Round 2 (Game 2) --\nPlayer 1's deck: 8, 5, 2\nPlayer 2's deck: 1, 7, 10, 9\nPlayer 1 plays: 8\nPlayer 2 plays: 1\nPlayer 1 wins round 2 of game 2!\n\n-- Round 3 (Game 2) --\nPlayer 1's deck: 5, 2, 8, 1\nPlayer 2's deck: 7, 10, 9\nPlayer 1 plays: 5\nPlayer 2 plays: 7\nPlayer 2 wins round 3 of game 2!\n\n-- Round 4 (Game 2) --\nPlayer 1's deck: 2, 8, 1\nPlayer 2's deck: 10, 9, 7, 5\nPlayer 1 plays: 2\nPlayer 2 plays: 10\nPlayer 2 wins round 4 of game 2!\n\n-- Round 5 (Game 2) --\nPlayer 1's deck: 8, 1\nPlayer 2's deck: 9, 7, 5, 10, 2\nPlayer 1 plays: 8\nPlayer 2 plays: 9\nPlayer 2 wins round 5 of game 2!\n\n-- Round 6 (Game 2) --\nPlayer 1's deck: 1\nPlayer 2's deck: 7, 5, 10, 2, 9, 8\nPlayer 1 plays: 1\nPlayer 2 plays: 7\nPlayer 2 wins round 6 of game 2!\nThe winner of game 2 is player 2!\n\n...anyway, back to game 1.\nPlayer 2 wins round 9 of game 1!\n\n-- Round 10 (Game 1) --\nPlayer 1's deck: 9, 8, 5, 2\nPlayer 2's deck: 10, 1, 7, 6, 3, 4\nPlayer 1 plays: 9\nPlayer 2 plays: 10\nPlayer 2 wins round 10 of game 1!\n\n-- Round 11 (Game 1) --\nPlayer 1's deck: 8, 5, 2\nPlayer 2's deck: 1, 7, 6, 3, 4, 10, 9\nPlayer 1 plays: 8\nPlayer 2 plays: 1\nPlayer 1 wins round 11 of game 1!\n\n-- Round 12 (Game 1) --\nPlayer 1's deck: 5, 2, 8, 1\nPlayer 2's deck: 7, 6, 3, 4, 10, 9\nPlayer 1 plays: 5\nPlayer 2 plays: 7\nPlayer 2 wins round 12 of game 1!\n\n-- Round 13 (Game 1) --\nPlayer 1's deck: 2, 8, 1\nPlayer 2's deck: 6, 3, 4, 10, 9, 7, 5\nPlayer 1 plays: 2\nPlayer 2 plays: 6\nPlaying a sub-game to determine the winner...\n\n=== Game 3 ===\n\n-- Round 1 (Game 3) --\nPlayer 1's deck: 8, 1\nPlayer 2's deck: 3, 4, 10, 9, 7, 5\nPlayer 1 plays: 8\nPlayer 2 plays: 3\nPlayer 1 wins round 1 of game 3!\n\n-- Round 2 (Game 3) --\nPlayer 1's deck: 1, 8, 3\nPlayer 2's deck: 4, 10, 9, 7, 5\nPlayer 1 plays: 1\nPlayer 2 plays: 4\nPlaying a sub-game to determine the winner...\n\n=== Game 4 ===\n\n-- Round 1 (Game 4) --\nPlayer 1's deck: 8\nPlayer 2's deck: 10, 9, 7, 5\nPlayer 1 plays: 8\nPlayer 2 plays: 10\nPlayer 2 wins round 1 of game 4!\nThe winner of game 4 is player 2!\n\n...anyway, back to game 3.\nPlayer 2 wins round 2 of game 3!\n\n-- Round 3 (Game 3) --\nPlayer 1's deck: 8, 3\nPlayer 2's deck: 10, 9, 7, 5, 4, 1\nPlayer 1 plays: 8\nPlayer 2 plays: 10\nPlayer 2 wins round 3 of game 3!\n\n-- Round 4 (Game 3) --\nPlayer 1's deck: 3\nPlayer 2's deck: 9, 7, 5, 4, 1, 10, 8\nPlayer 1 plays: 3\nPlayer 2 plays: 9\nPlayer 2 wins round 4 of game 3!\nThe winner of game 3 is player 2!\n\n...anyway, back to game 1.\nPlayer 2 wins round 13 of game 1!\n\n-- Round 14 (Game 1) --\nPlayer 1's deck: 8, 1\nPlayer 2's deck: 3, 4, 10, 9, 7, 5, 6, 2\nPlayer 1 plays: 8\nPlayer 2 plays: 3\nPlayer 1 wins round 14 of game 1!\n\n-- Round 15 (Game 1) --\nPlayer 1's deck: 1, 8, 3\nPlayer 2's deck: 4, 10, 9, 7, 5, 6, 2\nPlayer 1 plays: 1\nPlayer 2 plays: 4\nPlaying a sub-game to determine the winner...\n\n=== Game 5 ===\n\n-- Round 1 (Game 5) --\nPlayer 1's deck: 8\nPlayer 2's deck: 10, 9, 7, 5\nPlayer 1 plays: 8\nPlayer 2 plays: 10\nPlayer 2 wins round 1 of game 5!\nThe winner of game 5 is player 2!\n\n...anyway, back to game 1.\nPlayer 2 wins round 15 of game 1!\n\n-- Round 16 (Game 1) --\nPlayer 1's deck: 8, 3\nPlayer 2's deck: 10, 9, 7, 5, 6, 2, 4, 1\nPlayer 1 plays: 8\nPlayer 2 plays: 10\nPlayer 2 wins round 16 of game 1!\n\n-- Round 17 (Game 1) --\nPlayer 1's deck: 3\nPlayer 2's deck: 9, 7, 5, 6, 2, 4, 1, 10, 8\nPlayer 1 plays: 3\nPlayer 2 plays: 9\nPlayer 2 wins round 17 of game 1!\nThe winner of game 1 is player 2!\n\n== Post-game results ==\nPlayer 1's deck: \nPlayer 2's deck: 7, 5, 6, 2, 4, 1, 10, 8, 9, 3\n\n```\n\nAfter the game, the winning player's score is calculated from the cards they have in their original deck using the same rules as regular Combat. In the above game, the winning player's score is **`291`**.\n\nDefend your honor as Raft Captain by playing the small crab in a game of Recursive Combat using the same two decks as before. **What is the winning player's score?**\n\n---\n\n## Your Accepted Answers\n- **Part 1:** `32413`\n- **Part 2:** `31596`",
+      "part2Synopsis": "",
       "ktPath": null,
-      "probPath": "problems/2020/day22.md",
+      "probPath": null,
       "aocUrl": "https://adventofcode.com/2020/day/22"
     },
     {
       "year": 2020,
       "day": 23,
       "dayPadded": "23",
-      "title": "Crab Cups",
+      "title": "Day 23",
       "status": "complete",
       "symbol": "\u2b50",
       "part1Complete": true,
       "part2Complete": true,
       "ktPart1": false,
       "ktPart2": false,
-      "setup": "The small crab challenges **you** to a game! The crab is going to mix up some cups, and you have to predict where they'll end up.\n\nThe cups will be arranged in a circle and labeled **clockwise** (your puzzle input). For example, if your labeling were `32415`, there would be five cups in the circle; going clockwise around the circle from the first cup, the cups would be labeled `3`, `2`, `4`, `1`, `5`, and then back to `3` again.\n\nBefore the crab starts, it will designate the first cup in your list as the **current cup**. The crab is then going to do **100 moves**.\n\nEach **move**, the crab does the following actions:\n\n- The crab picks up the **three cups** that are immediately **clockwise** of the **current cup**. They are removed from the circle; cup spacing is adjusted as necessary to maintain the circle.\n\n- The crab selects a **destination cup**: the cup with a **label** equal to the **current cup's** label minus one. If this would select one of the cups that was just picked up, the crab will keep subtracting one until it finds a cup that wasn't just picked up. If at any point in this process the value goes below the lowest value on any cup's label, it **wraps around** to the highest value on any cup's label instead.\n\n- The crab places the cups it just picked up so that they are **immediately clockwise** of the destination cup. They keep the same order as when they were picked up.\n\n- The crab selects a new **current cup**: the cup which is immediately clockwise of the current cup.\n\nFor example, suppose your cup labeling were `389125467`. If the crab were to do merely 10 moves, the following changes would occur:\n\n```\n-- move 1 --\ncups: (3) 8  9  1  2  5  4  6  7 \npick up: 8, 9, 1\ndestination: 2\n\n-- move 2 --\ncups:  3 (2) 8  9  1  5  4  6  7 \npick up: 8, 9, 1\ndestination: 7\n\n-- move 3 --\ncups:  3  2 (5) 4  6  7  8  9  1 \npick up: 4, 6, 7\ndestination: 3\n\n-- move 4 --\ncups:  7  2  5 (8) 9  1  3  4  6 \npick up: 9, 1, 3\ndestination: 7\n\n-- move 5 --\ncups:  3  2  5  8 (4) 6  7  9  1 \npick up: 6, 7, 9\ndestination: 3\n\n-- move 6 --\ncups:  9  2  5  8  4 (1) 3  6  7 \npick up: 3, 6, 7\ndestination: 9\n\n-- move 7 --\ncups:  7  2  5  8  4  1 (9) 3  6 \npick up: 3, 6, 7\ndestination: 8\n\n-- move 8 --\ncups:  8  3  6  7  4  1  9 (2) 5 \npick up: 5, 8, 3\ndestination: 1\n\n-- move 9 --\ncups:  7  4  1  5  8  3  9  2 (6)\npick up: 7, 4, 1\ndestination: 5\n\n-- move 10 --\ncups: (5) 7  4  1  8  3  9  2  6 \npick up: 7, 4, 1\ndestination: 3\n\n-- final --\ncups:  5 (8) 3  7  4  1  9  2  6 \n\n```\n\nIn the above example, the cups' values are the labels as they appear moving clockwise around the circle; the **current cup** is marked with `( )`.\n\nAfter the crab is done, what order will the cups be in? Starting **after the cup labeled `1`**, collect the other cups' labels clockwise into a single string with no extra characters; each number except `1` should appear exactly once. In the above example, after 10 moves, the cups clockwise from `1` are labeled `9`, `2`, `6`, `5`, and so on, producing **`92658374`**. If the crab were to complete all 100 moves, the order after cup `1` would be **`67384529`**.\n\nUsing your labeling, simulate 100 moves. **What are the labels on the cups after cup `1`?**\n\n---",
+      "setup": "Problem description pending. Run `python3 tools/fetch_problems.py` to download local records.",
       "part1Synopsis": "",
-      "part2Synopsis": "Due to what you can only assume is a mistranslation (you're not exactly fluent in Crab), you are quite surprised when the crab starts arranging **many** cups in a circle on your raft - **one million** (`1000000`) in total.\n\nYour labeling is still correct for the first few cups; after that, the remaining cups are just numbered in an increasing fashion starting from the number after the highest number in your list and proceeding one by one until one million is reached. (For example, if your labeling were `54321`, the cups would be numbered `5`, `4`, `3`, `2`, `1`, and then start counting up from `6` until one million is reached.) In this way, every number from one through one million is used exactly once.\n\nAfter discovering where you made the mistake in translating Crab Numbers, you realize the small crab isn't going to do merely 100 moves; the crab is going to do **ten million** (`10000000`) moves!\n\nThe crab is going to hide your **stars** - one each - under the **two cups that will end up immediately clockwise of cup `1`**. You can have them if you predict what the labels on those cups will be when the crab is finished.\n\nIn the above example (`389125467`), this would be `934001` and then `159792`; multiplying these together produces **`149245887792`**.\n\nDetermine which two cups will end up immediately clockwise of cup `1`. **What do you get if you multiply their labels together?**\n\n---\n\n## Your Accepted Answers\n- **Part 1:** `32658947`\n- **Part 2:** `683486010900`",
+      "part2Synopsis": "",
       "ktPath": null,
-      "probPath": "problems/2020/day23.md",
+      "probPath": null,
       "aocUrl": "https://adventofcode.com/2020/day/23"
     },
     {
       "year": 2020,
       "day": 24,
       "dayPadded": "24",
-      "title": "Lobby Layout",
+      "title": "Day 24",
       "status": "complete",
       "symbol": "\u2b50",
       "part1Complete": true,
       "part2Complete": true,
       "ktPart1": false,
       "ktPart2": false,
-      "setup": "Your raft makes it to the tropical island; it turns out that the small crab was an excellent navigator. You make your way to the resort.\n\nAs you enter the lobby, you discover a small problem: the floor is being renovated. You can't even reach the check-in desk until they've finished installing the **new tile floor**.\n\nThe tiles are all **hexagonal**; they need to be arranged in a [hex grid](https://en.wikipedia.org/wiki/Hexagonal_tiling) with a very specific color pattern. Not in the mood to wait, you offer to help figure out the pattern.\n\nThe tiles are all **white** on one side and **black** on the other. They start with the white side facing up. The lobby is large enough to fit whatever pattern might need to appear there.\n\nA member of the renovation crew gives you a **list of the tiles that need to be flipped over** (your puzzle input). Each line in the list identifies a single tile that needs to be flipped by giving a series of steps starting from a **reference tile** in the very center of the room. (Every line starts from the same reference tile.)\n\nBecause the tiles are hexagonal, every tile has **six neighbors**: east, southeast, southwest, west, northwest, and northeast. These directions are given in your list, respectively, as `e`, `se`, `sw`, `w`, `nw`, and `ne`. A tile is identified by a series of these directions with **no delimiters**; for example, `esenee` identifies the tile you land on if you start at the reference tile and then move one tile east, one tile southeast, one tile northeast, and one tile east.\n\nEach time a tile is identified, it flips from white to black or from black to white. Tiles might be flipped more than once. For example, a line like `esew` flips a tile immediately adjacent to the reference tile, and a line like `nwwswee` flips the reference tile itself.\n\nHere is a larger example:\n\n```\nsesenwnenenewseeswwswswwnenewsewsw\nneeenesenwnwwswnenewnwwsewnenwseswesw\nseswneswswsenwwnwse\nnwnwneseeswswnenewneswwnewseswneseene\nswweswneswnenwsewnwneneseenw\neesenwseswswnenwswnwnwsewwnwsene\nsewnenenenesenwsewnenwwwse\nwenwwweseeeweswwwnwwe\nwsweesenenewnwwnwsenewsenwwsesesenwne\nneeswseenwwswnwswswnw\nnenwswwsewswnenenewsenwsenwnesesenew\nenewnwewneswsewnwswenweswnenwsenwsw\nsweneswneswneneenwnewenewwneswswnese\nswwesenesewenwneswnwwneseswwne\nenesenwswwswneneswsenwnewswseenwsese\nwnwnesenesenenwwnenwsewesewsesesew\nnenewswnwewswnenesenwnesewesw\neneswnwswnwsenenwnwnwwseeswneewsenese\nneswnwewnwnwseenwseesewsenwsweewe\nwseweeenwnesenwwwswnew\n\n```\n\nIn the above example, 10 tiles are flipped once (to black), and 5 more are flipped twice (to black, then back to white). After all of these instructions have been followed, a total of **`10`** tiles are **black**.\n\nGo through the renovation crew's list and determine which tiles they need to flip. After all of the instructions have been followed, **how many tiles are left with the black side up?**\n\n---",
+      "setup": "Problem description pending. Run `python3 tools/fetch_problems.py` to download local records.",
       "part1Synopsis": "",
-      "part2Synopsis": "The tile floor in the lobby is meant to be a living art exhibit. Every day, the tiles are all flipped according to the following rules:\n\n- Any **black** tile with **zero** or **more than 2** black tiles immediately adjacent to it is flipped to **white**.\n\n- Any **white** tile with **exactly 2** black tiles immediately adjacent to it is flipped to **black**.\n\nHere, **tiles immediately adjacent** means the six tiles directly touching the tile in question.\n\nThe rules are applied **simultaneously** to every tile; put another way, it is first determined which tiles need to be flipped, then they are all flipped at the same time.\n\nIn the above example, the number of black tiles that are facing up after the given number of days has passed is as follows:\n\n```\nDay 1: 15\nDay 2: 12\nDay 3: 25\nDay 4: 14\nDay 5: 23\nDay 6: 28\nDay 7: 41\nDay 8: 37\nDay 9: 49\nDay 10: 37\n\nDay 20: 132\nDay 30: 259\nDay 40: 406\nDay 50: 566\nDay 60: 788\nDay 70: 1106\nDay 80: 1373\nDay 90: 1844\nDay 100: 2208\n\n```\n\nAfter executing this process a total of 100 times, there would be **`2208`** black tiles facing up.\n\n**How many tiles will be black after 100 days?**\n\n---\n\n## Your Accepted Answers\n- **Part 1:** `307`\n- **Part 2:** `3787`",
+      "part2Synopsis": "",
       "ktPath": null,
-      "probPath": "problems/2020/day24.md",
+      "probPath": null,
       "aocUrl": "https://adventofcode.com/2020/day/24"
     },
     {
       "year": 2020,
       "day": 25,
       "dayPadded": "25",
-      "title": "Combo Breaker",
+      "title": "Day 25",
       "status": "complete",
       "symbol": "\u2b50",
       "part1Complete": true,
       "part2Complete": true,
       "ktPart1": false,
       "ktPart2": false,
-      "setup": "You finally reach the check-in desk. Unfortunately, their registration systems are currently offline, and they cannot check you in. Noticing the look on your face, they quickly add that tech support is already on the way! They even created all the room keys this morning; you can take yours now and give them your room deposit once the registration system comes back online.\n\nThe room key is a small [RFID](https://en.wikipedia.org/wiki/Radio-frequency_identification) card. Your room is on the 25th floor and the elevators are also temporarily out of service, so it takes what little energy you have left to even climb the stairs and navigate the halls. You finally reach the door to your room, swipe your card, and - **beep** - the light turns red.\n\nExamining the card more closely, you discover a phone number for tech support.\n\n\"Hello! How can we help you today?\" You explain the situation.\n\n\"Well, it sounds like the card isn't sending the right command to unlock the door. If you go back to the check-in desk, surely someone there can reset it for you.\" Still catching your breath, you describe the status of the elevator and the exact number of stairs you just had to climb.\n\n\"I see! Well, your only other option would be to reverse-engineer the cryptographic handshake the card does with the door and then inject your own commands into the data stream, but that's definitely impossible.\" You thank them for their time.\n\nUnfortunately for the door, you know a thing or two about cryptographic handshakes.\n\nThe handshake used by the card and the door involves an operation that **transforms** a **subject number**. To transform a subject number, start with the value `1`. Then, a number of times called the **loop size**, perform the following steps:\n\n- Set the value to itself multiplied by the **subject number**.\n\n- Set the value to the remainder after dividing the value by **`20201227`**.\n\nThe card always uses a specific, secret **loop size** when it transforms a subject number. The door always uses a different, secret loop size.\n\nThe cryptographic handshake works like this:\n\n- The **card** transforms the subject number of **`7`** according to the **card's** secret loop size. The result is called the **card's public key**.\n\n- The **door** transforms the subject number of **`7`** according to the **door's** secret loop size. The result is called the **door's public key**.\n\n- The card and door use the wireless RFID signal to transmit the two public keys (your puzzle input) to the other device. Now, the **card** has the **door's** public key, and the **door** has the **card's** public key. Because you can eavesdrop on the signal, you have both public keys, but neither device's loop size.\n\n- The **card** transforms the subject number of **the door's public key** according to the **card's** loop size. The result is the **encryption key**.\n\n- The **door** transforms the subject number of **the card's public key** according to the **door's** loop size. The result is the same **encryption key** as the **card** calculated.\n\nIf you can use the two public keys to determine each device's loop size, you will have enough information to calculate the secret **encryption key** that the card and door use to communicate; this would let you send the `unlock` command directly to the door!\n\nFor example, suppose you know that the card's public key is `5764801`. With a little trial and error, you can work out that the card's loop size must be **`8`**, because transforming the initial subject number of `7` with a loop size of `8` produces `5764801`.\n\nThen, suppose you know that the door's public key is `17807724`. By the same process, you can determine that the door's loop size is **`11`**, because transforming the initial subject number of `7` with a loop size of `11` produces `17807724`.\n\nAt this point, you can use either device's loop size with the other device's public key to calculate the **encryption key**. Transforming the subject number of `17807724` (the door's public key) with a loop size of `8` (the card's loop size) produces the encryption key, **`14897079`**. (Transforming the subject number of `5764801` (the card's public key) with a loop size of `11` (the door's loop size) produces the same encryption key: **`14897079`**.)\n\n**What encryption key is the handshake trying to establish?**\n\n---",
+      "setup": "Problem description pending. Run `python3 tools/fetch_problems.py` to download local records.",
       "part1Synopsis": "",
-      "part2Synopsis": "The light turns green and the door unlocks. As you collapse onto the bed in your room, your pager goes off!\n\n\"It's an emergency!\" the Elf calling you explains. \"The [soft serve](https://en.wikipedia.org/wiki/Soft_serve) machine in the cafeteria on sub-basement 7 just failed and you're the only one that knows how to fix it! We've already dispatched a reindeer to your location to pick you up.\"\n\nYou hear the sound of hooves landing on your balcony.\n\nThe reindeer carefully explores the contents of your room while you figure out how you're going to pay the **50 stars** you owe the resort before you leave. Noticing that you look concerned, the reindeer wanders over to you; you see that it's carrying a small pouch.\n\n\"Sorry for the trouble,\" a note in the pouch reads. Sitting at the bottom of the pouch is a gold coin with a little picture of a starfish on it.\n\nLooks like you only needed **49 stars** after all.\n\n---\n\n## Your Accepted Answers\n- **Part 1:** `181800`",
+      "part2Synopsis": "",
       "ktPath": null,
-      "probPath": "problems/2020/day25.md",
+      "probPath": null,
       "aocUrl": "https://adventofcode.com/2020/day/25"
     },
     {
@@ -4737,7 +4737,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2025/day08/Day08.kt",
-      "probPath": null,
+      "probPath": "problems/2025/day08.md",
       "aocUrl": "https://adventofcode.com/2025/day/8"
     },
     {
@@ -4755,7 +4755,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2025/day09/Day09.kt",
-      "probPath": null,
+      "probPath": "problems/2025/day09.md",
       "aocUrl": "https://adventofcode.com/2025/day/9"
     },
     {
@@ -4773,7 +4773,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2025/day10/Day10.kt",
-      "probPath": null,
+      "probPath": "problems/2025/day10.md",
       "aocUrl": "https://adventofcode.com/2025/day/10"
     },
     {
@@ -4791,7 +4791,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2025/day11/Day11.kt",
-      "probPath": null,
+      "probPath": "problems/2025/day11.md",
       "aocUrl": "https://adventofcode.com/2025/day/11"
     },
     {
@@ -4809,7 +4809,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2025/day12/Day12.kt",
-      "probPath": null,
+      "probPath": "problems/2025/day12.md",
       "aocUrl": "https://adventofcode.com/2025/day/12"
     },
     {
@@ -4845,7 +4845,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2026/day02/Day02.kt",
-      "probPath": "problems/2026/day02.md",
+      "probPath": null,
       "aocUrl": "https://adventofcode.com/2026/day/2"
     },
     {
@@ -4863,7 +4863,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2026/day03/Day03.kt",
-      "probPath": "problems/2026/day03.md",
+      "probPath": null,
       "aocUrl": "https://adventofcode.com/2026/day/3"
     },
     {
@@ -4877,11 +4877,11 @@
       "part2Complete": true,
       "ktPart1": true,
       "ktPart2": true,
-      "setup": "[< Day 03](../day03/README.md) | [AoC 2026 >](../README.md)\n\n[View Problem on Advent of Code](https://adventofcode.com/2026/day/4)\n\n\nThe Christmas train rolls up to the North Pole container port where the Elves are searching for a shipment of **parabolas**. Storm damage has left the shipping container barcodes (`r`, `o`, `y`, `g`, `b`, `v`) partially illegible (`?`), and the barcode printer charges per color instruction\u2014repeating whatever sequence you provide until the desired length is reached.",
+      "setup": "[< Day 03](../day03/README.md) | [AoC 2026](../README.md) | [Day 05 >](../day05/README.md)\n\n[View Problem on Advent of Code](https://adventofcode.com/2026/day/4)\n\n\nThe Christmas train rolls up to the North Pole container port where the Elves are searching for a shipment of **parabolas**. Storm damage has left the shipping container barcodes (`r`, `o`, `y`, `g`, `b`, `v`) partially illegible (`?`), and the barcode printer charges per color instruction\u2014repeating whatever sequence you provide until the desired length is reached.",
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2026/day04/Day04.kt",
-      "probPath": "problems/2026/day04.md",
+      "probPath": null,
       "aocUrl": "https://adventofcode.com/2026/day/4"
     },
     {
@@ -4889,17 +4889,17 @@
       "day": 5,
       "dayPadded": "05",
       "title": "Day 5",
-      "status": "unsolved",
-      "symbol": "\u2b55",
-      "part1Complete": false,
-      "part2Complete": false,
+      "status": "complete",
+      "symbol": "\u2b50",
+      "part1Complete": true,
+      "part2Complete": true,
       "ktPart1": true,
-      "ktPart2": false,
-      "setup": "Problem description pending. Run `python3 tools/fetch_problems.py` to download local records.",
+      "ktPart2": true,
+      "setup": "[< Day 04](../day04/README.md) | [AoC 2026 >](../README.md)\n\n[View Problem on Advent of Code](https://adventofcode.com/2026/day/5)\n\n\nAfter exiting the mountain pass, the Christmas train arrives at a large manufacturing facility to load tanks of **magic smoke**. Inside, a group of Elves is trying to heat up their lunch on a **fancy microwave** whose display starts at `0` and offers unusual buttons: digit append (`[A]`), multiply (`[*A]`), floor divide (`[/A]`), digit replacement (`[A->B]`), octal conversion (`[oct]`), and backspace (`[bksp]`).",
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2026/day05/Day05.kt",
-      "probPath": null,
+      "probPath": "problems/2026/day05.md",
       "aocUrl": "https://adventofcode.com/2026/day/5"
     },
     {

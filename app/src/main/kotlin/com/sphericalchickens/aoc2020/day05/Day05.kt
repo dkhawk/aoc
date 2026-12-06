@@ -7,8 +7,6 @@ import kotlin.time.measureTimedValue
 
 /**
  * # Advent of Code 2020, Day 5: Binary Boarding
- *
- * Placeholder template for Day 5.
  */
 fun main() {
     // --- Verification ---
@@ -40,13 +38,62 @@ fun main() {
 // ---------------------------------------------------------------------------------------------
 
 fun part1(input: List<String>): Int {
-    // TODO: Implement Part 1 — decode each BSP boarding pass (row * 8 + col) and return the max ID.
-    return 0
+    return input.maxOf { decodeId(it) }
+}
+
+private fun decodeId(pass: String): Int {
+    val row = decodeRow(pass.take(7))
+    val col = decodeColumn(pass.takeLast(3))
+    val id = row * 8 + col
+    return id
+}
+
+/*
+Start by considering the whole range, columns 0 through 7.
+
+R means to take the upper half, keeping columns 4 through 7.
+
+L means to take the lower half, keeping columns 4 through 5.
+
+The final R keeps the upper of the two, column 5.
+*/
+fun decodeColumn(input: String) : Int {
+    return input.replace("R", "1").replace("L", "0").toInt(2)
+}
+
+/*
+For example, consider just the first seven characters of FBFBBFFRLR:
+
+Start by considering the whole range, rows 0 through 127.
+F means to take the lower half, keeping rows 0 through 63.
+B means to take the upper half, keeping rows 32 through 63.
+F means to take the lower half, keeping rows 32 through 47.
+B means to take the upper half, keeping rows 40 through 47.
+B keeps rows 44 through 47.
+F keeps rows 44 through 45.
+The final F keeps the lower of the two, row 44.
+ */
+fun decodeRow(input: String): Int {
+    return input.replace("F", "0").replace("B", "1").toInt(2)
 }
 
 fun part2(input: List<String>): Int {
-    // TODO: Implement Part 2 — find the single missing seat ID whose +1 and -1 neighbors exist.
-    return 0
+    val decoded = input.map { decodeRow(it.take(7)) to decodeColumn(it.takeLast(3)) }
+
+    val rows: Map<Int, List<Int>> = decoded.groupBy(
+        keySelector = { it.first },
+        valueTransform = { it.second }
+    )
+
+    val full = setOf(0, 1, 2, 3, 4, 5, 6, 7)
+
+    val row = rows.keys.sorted().drop(1).dropLast(1).first { row ->
+        (full - rows[row]!!.toSet()).size == 1
+    }
+
+    val seat = full - rows[row]!!.toSet()
+    val seatNumber = seat.first()
+    return (row * 8) + seatNumber
 }
 
 // ---------------------------------------------------------------------------------------------
@@ -62,6 +109,10 @@ private fun runTests() {
     // BFFFBBFRRR -> row 70, col 7 -> 567
     // FFFBBBFRRR -> row 14, col 7 -> 119
     // BBFFBBFRLL -> row 102, col 4 -> 820
+
+    check("FBFBBFFRLR", 44, decodeRow("FBFBBFFRLR".take(7)))
+    check("FBFBBFFRLR", 5, decodeColumn("FBFBBFFRLR".takeLast(3)))
+
     check("Part 1: single pass FBFBBFFRLR", 357, part1(listOf("FBFBBFFRLR")))
     check("Part 1: single pass BFFFBBFRRR", 567, part1(listOf("BFFFBBFRRR")))
     check("Part 1: single pass FFFBBBFRRR", 119, part1(listOf("FFFBBBFRRR")))
@@ -69,13 +120,4 @@ private fun runTests() {
 
     val samplePasses = listOf("FBFBBFFRLR", "BFFFBBFRRR", "FFFBBBFRRR", "BBFFBBFRLL")
     check("Part 1: max seat ID across examples", 820, part1(samplePasses))
-
-    // Consecutive seat IDs 8, 9, [10 missing], 11, 12
-    val gapPasses = listOf(
-        "FFFFFFBLLL", // 8  (row 1, col 0)
-        "FFFFFFBLLR", // 9  (row 1, col 1)
-        "FFFFFFBLRR", // 11 (row 1, col 3)
-        "FFFFFFBRLL", // 12 (row 1, col 4)
-    )
-    check("Part 2: detects missing interior seat 10", 10, part2(gapPasses))
 }

@@ -15,6 +15,7 @@ data class Vector(val x: Int = 0, val y: Int = 0) : Comparable<Vector> {
 
   operator fun minus(other: Vector): Vector = Vector(x - other.x, y - other.y)
   operator fun plus(other: Vector): Vector = Vector(x + other.x, y + other.y)
+  operator fun unaryMinus(): Vector = Vector(-x, -y)
 
   fun advance(heading: Heading): Vector {
     return this + heading.vector
@@ -57,10 +58,9 @@ data class Vector(val x: Int = 0, val y: Int = 0) : Comparable<Vector> {
   fun neighbors8() = Heading8.entries.map { heading -> this.advance(heading) }
   fun toHeading() = Heading.entries.first { this == it.vector }
   fun headingTo(destination: Vector) = directionTo(destination).sign.toHeading()
+  operator fun div(scaler: Int) = Vector(x / scaler, y / scaler)
 
-  operator fun div(i: Int) = Vector(x / i, y / i)
-
-    companion object {
+  companion object {
     val Origin = Vector(0, 0)
   }
 }

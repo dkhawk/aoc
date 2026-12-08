@@ -12,6 +12,7 @@ Here you can find the solutions, explanations, and art for each day.
 | 03 | Foggy Forest | 7.7ms | 75ms | 82ms | [Readme](day03/README.md) / [Code](day03/Day03.kt) |
 | 04 | Perilous Pier | 4.0ms | 1.7ms | 5.7ms | [Readme](day04/README.md) / [Code](day04/Day04.kt) |
 | 05 | Rhythmic Factory | <1ms | 4.0ms | 4.0ms | [Readme](day05/README.md) / [Code](day05/Day05.kt) |
+| 08 | Word Pass | <1ms | <1ms | <1ms | [Readme](day08/README.md) / [Code](day08/Day08.kt) |
 
 ## Gallery
 
@@ -21,4 +22,5 @@ Here you can find the solutions, explanations, and art for each day.
   <a href="day03/README.md"><img src="day03/day03_art.png" width="200" alt="Day 3 Art" /></a>
   <a href="day04/README.md"><img src="day04/day04_art.png" width="200" alt="Day 4 Art" /></a>
   <a href="day05/README.md"><img src="day05/day05_art.png" width="200" alt="Day 5 Art" /></a>
+  <a href="day08/README.md"><img src="day08/day08_art.png" width="200" alt="Day 8 Art" /></a>
 </p>

@@ -1,7 +1,7 @@
 {
   "stats": {
-    "totalStars": 479,
-    "totalCompletedDays": 232,
+    "totalStars": 481,
+    "totalCompletedDays": 233,
     "totalDays": 274,
     "yearsCount": 12,
     "yearStats": {
@@ -61,7 +61,7 @@
         "maxDays": 12
       },
       "2026": {
-        "stars": 10,
+        "stars": 12,
         "maxStars": 24,
         "maxDays": 12
       }
@@ -2433,7 +2433,7 @@
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2020/day05/Day05.kt",
-      "probPath": null,
+      "probPath": "problems/2020/day05.md",
       "aocUrl": "https://adventofcode.com/2020/day/5"
     },
     {
@@ -4906,36 +4906,36 @@
       "year": 2026,
       "day": 6,
       "dayPadded": "06",
-      "title": "Day 6",
+      "title": "Obscured Airfield",
       "status": "unsolved",
       "symbol": "\u2b55",
       "part1Complete": false,
       "part2Complete": false,
       "ktPart1": true,
       "ktPart2": false,
-      "setup": "Problem description pending. Run `python3 tools/fetch_problems.py` to download local records.",
+      "setup": "Visibility from the storms is so bad that you don't even notice the towering [control tower](https://en.wikipedia.org/wiki/Air_traffic_control#Airport_traffic_control_tower) until you're almost right next to it. Although there haven't been any planes in or out recently, an entire delivery of **pixie dust** is still here from one of the last planes that made it in. Since it's not a very safe substance to handle, the Elves shoo you away while they transfer it to the train.\n\nBecause no planes are flying, the airfield staff are taking this opportunity to install a completely new airfield lighting system. The lighting system is a **large, square grid of lights**; each light is connected to the orthogonally (not diagonally) adjacent lights by **wires**.\n\nThere's just one problem: the lighting system is currently **all tangled up**, and the Elves are having trouble untangling it. Fortunately, it comes with an **instruction manual** (your puzzle input) which describes **which lights are connected** to which other lights.\n\nFor example, suppose you had the following instruction manual:\n\n```\n7-8\n6-9,8\n1-4,6\n5-7,6,2\n9-2,4\n3-1\n8-3\n\n```\n\nEach line of text contains the ID of a light, a dash, and then a comma-separated list of other light IDs that the first light is connected to. So, the line `7-8` means \"light `7` is connected to light `8`\", while the line `5-7,6,2` means \"light `5` is connected to light `7`, light `6`, and light `2`\" (but says nothing about whether lights `7`, `6`, or `2` are connected with each other). Connections aren't directional; `1-2` means the same thing as `2-1`.\n\nVisually, the above example unfolds into the following shape:\n\n```\n4--9--2\n|  |  |\n1--**6**--5\n|  |  |\n3--8--7\n\n```\n\nTo begin, the Elves would like to know the ID of the light which is **exactly in the middle of the grid**. In the above example, the ID of the light in the middle of the grid is `**6**`.\n\nAnalyze the wire connections described in the instruction manual. **What is the ID of the light which is exactly in the middle of the grid?**",
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2026/day06/Day06.kt",
-      "probPath": null,
+      "probPath": "problems/2026/day06.md",
       "aocUrl": "https://adventofcode.com/2026/day/6"
     },
     {
       "year": 2026,
       "day": 7,
       "dayPadded": "07",
-      "title": "Day 7",
+      "title": "Lava Flows",
       "status": "unsolved",
       "symbol": "\u2b55",
       "part1Complete": false,
       "part2Complete": false,
       "ktPart1": true,
       "ktPart2": false,
-      "setup": "Problem description pending. Run `python3 tools/fetch_problems.py` to download local records.",
+      "setup": "The Elves bring the train to a stop at the base of a large volcano. An entire barrel of **quantum uncertainty** has been buried here under the ash and volcanic rock for security reasons.\n\nFor additional security reasons (and definitely not just because the Elf responsible for bringing the shovel forgot to bring the shovel), the Elves didn't bring the shovel.\n\nFortunately, there is an emergency backup shovel nearby, which can be found by following the very convenient emergency backup shovel **location instructions** (your puzzle input) that one of the Elves keeps taped to the inside of his hat at all times.\n\nThe location instructions describe a set of 2D **locations**, each named by a unique sequence of capital letters. The locations are described in the following ways:\n\n- **`X is at 123,456`** means that location `X` is at coordinates `123,456`.\n\n- **`Y is -2,+8 from X`** means that location `Y`'s coordinates can be found by starting at location `X` and then going `-2,+8` from there. (So, if `X` were at `123,456`, then `Y` would be at `121,464`.)\n\n- **`Z is between X and Y`** means that location `Z` is **exactly halfway between** locations `X` and `Y`. (So, if `X` were at `123,456` and `Y` were at `121,464`, then `Z` would be at `122,460`.)\n\nFor example:\n\n```\nA is at 10606,13707\nB is +17,-161 from A\nC is -91,+60 from D\nE is at 10379,13888\nG is +0,-0 from H\nSHOVEL is between F and C\nF is at 9960,13817\nD is between E and B\n\n```\n\nYou can find the `SHOVEL` by following the instructions as necessary:\n\n- `SHOVEL` is between `F` and `C`. `F` is at `9960,13817`, but `C` is unknown.\n\n- `C` is `-91,+60` from `D`, but the location of `D` is unknown.\n\n- `D` is between `E` (at `10379,13888`) and `B` (unknown).\n\n- `B` is `+17,-161` from `A` (which is at `10606,13707`). So, `B` must be at `10623,13546`.\n\n- Now that `B` and `E` are known, `D` must be exactly halfway between them at `10501,13717`.\n\n- That means `C` must be at `10410,13777` (`-91,+60` from `D`).\n\n- Since `SHOVEL` is exactly halfway between `F` (`9960,13817`) and `C`, `SHOVEL` must be at `10185,13797`.\n\nSo, in this example, the `SHOVEL` is at `**10185,13797**`.\n\nAs he hands you the document from the inside of his hat, the Elf warns you to be careful; there are a lot of extra unrelated instructions in there for non-shovel things. **What are the coordinates of the `SHOVEL`?**",
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2026/day07/Day07.kt",
-      "probPath": null,
+      "probPath": "problems/2026/day07.md",
       "aocUrl": "https://adventofcode.com/2026/day/7"
     },
     {
@@ -4943,17 +4943,17 @@
       "day": 8,
       "dayPadded": "08",
       "title": "Day 8",
-      "status": "unsolved",
-      "symbol": "\u2b55",
-      "part1Complete": false,
-      "part2Complete": false,
+      "status": "complete",
+      "symbol": "\u2b50",
+      "part1Complete": true,
+      "part2Complete": true,
       "ktPart1": true,
-      "ktPart2": false,
-      "setup": "Problem description pending. Run `python3 tools/fetch_problems.py` to download local records.",
+      "ktPart2": true,
+      "setup": "[< Day 07](../day07/README.md) | [AoC 2026 >](../README.md)\n\n[View Problem on Advent of Code](https://adventofcode.com/2026/day/8)\n\n\nAt the mountain pass train station leading to an underground **neutrino collector**, the facility warden requires an anticryptographically generated password. Starting from a short `seed`, each step `N` (`1, 2, 3, ...`) copies the `N` letters starting from the `N`th letter in **reverse order** to the end of the string.",
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2026/day08/Day08.kt",
-      "probPath": null,
+      "probPath": "problems/2026/day08.md",
       "aocUrl": "https://adventofcode.com/2026/day/8"
     },
     {

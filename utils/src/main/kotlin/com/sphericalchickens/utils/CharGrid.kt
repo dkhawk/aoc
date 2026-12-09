@@ -49,16 +49,18 @@ data class Vector(val x: Int = 0, val y: Int = 0) : Comparable<Vector> {
     }
   }
 
-  fun neighbors() = Heading.values().map { heading -> this.advance(heading) }
+  fun neighbors() = Heading.entries.map { heading -> this.advance(heading) }
 
   fun magnitude(): Int = abs(x) + abs(y)
   fun cityDistanceTo(beacon: Vector): Int = abs(beacon.x - x) + abs(beacon.y - y)
   fun inBounds(min: Vector, max: Vector): Boolean = x in min.x..max.x && y in min.y..max.y
-  fun neighbors8() = Heading8.values().map { heading -> this.advance(heading) }
-  fun toHeading() = Heading.values().first { this == it.vector }
+  fun neighbors8() = Heading8.entries.map { heading -> this.advance(heading) }
+  fun toHeading() = Heading.entries.first { this == it.vector }
   fun headingTo(destination: Vector) = directionTo(destination).sign.toHeading()
 
-  companion object {
+  operator fun div(i: Int) = Vector(x / i, y / i)
+
+    companion object {
     val Origin = Vector(0, 0)
   }
 }

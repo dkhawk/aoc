@@ -1,4 +1,4 @@
-[< Day 07](../day07/README.md) | [AoC 2026 >](../README.md)
+[< Day 07](../day07/README.md) | [AoC 2026](../README.md) | [Day 09 >](../day09/README.md)
 
 [View Problem on Advent of Code](https://adventofcode.com/2026/day/8)
 

@@ -55,7 +55,7 @@ data class Bounds(
     val min: Vector,
     val max: Vector,
 ) {
-    fun contains(vector: Vector): Boolean {
+    operator fun contains(vector: Vector): Boolean {
         return vector.x in min.x..(max.x) && vector.y in min.y..(max.y)
     }
 

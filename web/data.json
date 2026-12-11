@@ -1,7 +1,7 @@
 {
   "stats": {
-    "totalStars": 486,
-    "totalCompletedDays": 234,
+    "totalStars": 487,
+    "totalCompletedDays": 235,
     "totalDays": 274,
     "yearsCount": 12,
     "yearStats": {
@@ -61,7 +61,7 @@
         "maxDays": 12
       },
       "2026": {
-        "stars": 17,
+        "stars": 18,
         "maxStars": 24,
         "maxDays": 12
       }
@@ -4979,13 +4979,13 @@
       "day": 10,
       "dayPadded": "10",
       "title": "Day 10",
-      "status": "part1_only",
-      "symbol": "\ud83d\udd39",
+      "status": "complete",
+      "symbol": "\u2b50",
       "part1Complete": true,
-      "part2Complete": false,
+      "part2Complete": true,
       "ktPart1": true,
-      "ktPart2": false,
-      "setup": "[< Day 09](../day09/README.md) | [AoC 2026 >](../README.md)\n\n[View Problem on Advent of Code](https://adventofcode.com/2026/day/10)\n\n\nAlongside a frozen lakebed of **time crystals** (`#`), isolated labyrinth regions contain harvesting robots (`@`) that must be guided along paths (`.`) into specially shielded shelters (`S`) with minimum instructions.",
+      "ktPart2": true,
+      "setup": "[< Day 09](../day09/README.md) | [AoC 2026 >](../README.md)\n\n[View Problem on Advent of Code](https://adventofcode.com/2026/day/10)\n\n\nAlongside a frozen lakebed of **time crystals** (`#`), isolated labyrinth regions contain harvesting robots (`@`) that must be guided along paths (`.`) into specially shielded shelters (`S`) with minimum instructions\u2014first individually (Part 1), then simultaneously via **broadcast mode** (Part 2).",
       "part1Synopsis": "",
       "part2Synopsis": "",
       "ktPath": "app/src/main/kotlin/com/sphericalchickens/aoc2026/day10/Day10.kt",

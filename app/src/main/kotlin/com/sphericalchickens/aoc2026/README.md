@@ -16,7 +16,7 @@ Here you can find the solutions, explanations, and art for each day.
 | 07 | Lava Flows | 14ms | N/A | 14ms | [Readme](day07/README.md) / [Code](day07/Day07.kt) |
 | 08 | Word Pass | <1ms | <1ms | <1ms | [Readme](day08/README.md) / [Code](day08/Day08.kt) |
 | 09 | Peaceful Parlor | 15ms | 7.3ms | 22ms | [Readme](day09/README.md) / [Code](day09/Day09.kt) |
-| 10 | Icy Expanse | 5.0ms | N/A | 5.0ms | [Readme](day10/README.md) / [Code](day10/Day10.kt) |
+| 10 | Icy Expanse | 5.0ms | 61ms | 66ms | [Readme](day10/README.md) / [Code](day10/Day10.kt) |
 
 ## Gallery
 
@@ -30,4 +30,5 @@ Here you can find the solutions, explanations, and art for each day.
   <a href="day07/README.md"><img src="day07/day07_art.png" width="200" alt="Day 7 Art" /></a>
   <a href="day08/README.md"><img src="day08/day08_art.png" width="200" alt="Day 8 Art" /></a>
   <a href="day09/README.md"><img src="day09/day09_art.png" width="200" alt="Day 9 Art" /></a>
+  <a href="day10/README.md"><img src="day10/day10_art.png" width="200" alt="Day 10 Art" /></a>
 </p>
